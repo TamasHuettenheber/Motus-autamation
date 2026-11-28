@@ -1052,3 +1052,21 @@ Vorheriger Snapshot 06:08Z lag vor Fälligkeit. Queued/in_progress jeweils 0; ak
 | 6b0a041341454797eacbbf4d | 2026-11-29T21:00:00.000Z | scheduled | null |
 
 #120/#121 geschlossen, je ein exakter Tagesauftrag in aktueller Issuesuche; Original-QC-Kommentare 7204332621/7229376294; acht positive MP4-Blobs im nicht abgeschnittenen Git-Tree bestätigt. Nach-05:00-Nachweis 46105619799 / 140857581958 erneut gelesen: ALREADY_EXISTS 121 closed; Batch-Run 46132642614 / 140940981663 NO_OPEN_MOTUS_DAY_BATCH. AgentMail-Tagesprüfung nach 11 Uhr MEZ: 16 Nachrichten seit Tagesbeginn, ausschließlich Frantic/Jori-CI, Delta nach 07:41:53Z fünf Frantic-Nachrichten, jüngste 11:02:49Z; keine inhaltliche Behördenantwort, kein Versand. Desktop-Commander-Liste ausschließlich Backoffice-PC/Rezeption, beide nicht benutzt; kein eindeutig autorisierter Workstation-Eintrag dieses Zugangs, kein Rückschluss auf allgemeine Workstation-Verbindung. Fach-APIs erfolgreich. Bekannte Scheduler-Ursache nicht neu belegt. D+2 (30.11.) vor 22:37 MEZ nicht geprüft. Keine Recovery, Produktions-, Code-, Stimmen- oder Poständerung; nächste fällige Veröffentlichung 18:30 MEZ.
+
+
+## MOTUS-T-20261128-1923-LIVE1830
+**Besitzer:** MOTUS – Technik & Reparatur. **Status:** LIVE_NACHWEIS_18:30_BESTÄTIGT. **checked_at_utc:** 2026-11-28T18:23:20.598058+00:00.
+Voriger Snapshot 11:15Z lag vor Fälligkeit. Queued/in_progress je 0, aktuelle und Run-Ref-Workflow-Blobs identisch dcb9d6c6e33ff1b0a8015b53ea659e2aa1c3b73c. Bestehenden ausschließlich lesenden [Buffer-Monitor 46134088081](https://github.com/TamasHuettenheber/Motus-autamation/actions/runs/46134088081), Job 140960683041, erneut ausgeführt; neuer Job 141073362807 completed/success, tatsächliche Marker BUFFER_GATE_TESTS_OK, BUFFER_GATE_QUERY snapshot_age_12h, BUFFER_STATUS_ONE_REQUEST, BUFFER_STATUS_COMMIT_OK. Der Gate-Grund bezieht sich auf den Checkout des ursprünglichen Run-Refs, nicht auf den zuvor aktuell gelesenen Snapshot; wegen neuer Fälligkeit war der einzelne Live-Abruf dennoch erforderlich. Snapshot 95df42572618eb877f2959d9a27282ddd8275473; Restkontingent 15m=149, 24h=580, 30d=1776. 18:30 sentAt=17:32:34.913Z.
+
+| postId | dueAt UTC | status | externalLink |
+|---|---|---|---|
+| 6b08accd860e3591ea341366 | 2026-11-28T06:00:00.000Z | sent | https://tiktok.com/@motus614/video/7713098250777120033 |
+| 6b08acd9de5162ee91b46ee0 | 2026-11-28T11:00:00.000Z | sent | https://tiktok.com/@motus614/video/7713175942323096871 |
+| 6b08acd069a72ce42056510d | 2026-11-28T17:30:00.000Z | sent | https://tiktok.com/@motus614/video/7713276358918524199 |
+| 6b08accf2b711838a8bcb1e9 | 2026-11-28T21:00:00.000Z | scheduled | null |
+| 6b0a03fd41454797eacbb8d9 | 2026-11-29T06:00:00.000Z | scheduled | null |
+| 6b0a045270e80ae8f1ae8b03 | 2026-11-29T11:00:00.000Z | scheduled | null |
+| 6b0a042523fb5b7700f92dd4 | 2026-11-29T17:30:00.000Z | scheduled | null |
+| 6b0a041341454797eacbbf4d | 2026-11-29T21:00:00.000Z | scheduled | null |
+
+Acht eindeutige IDs/dueAt, fünf zukünftige korrekte MP4-Quellen; aktueller nicht abgeschnittener Git-Tree bestätigt acht positive unveränderte MP4-Blobs. #120/#121 je einmal in der 20-Issue-Liste, geschlossen; Original-QC-Kommentare 7204332621/7229376294 erfolgreich zurückgelesen. Aktueller Batch-Run 46173404376 / Job 141066673201 NO_OPEN_MOTUS_DAY_BATCH; Nach-05:00-Duplikatprüfung bereits dokumentiert. Keine laufende oder fehlgeschlagene MOTUS-Produktion im aktuellen Run-Abruf. AgentMail-Delta nach 11:02:49Z elf ausschließlich fachfremde Frantic-Meldungen, jüngste 18:13:39Z; Behörden-Tagesprüfung nach 11 Uhr bereits erfolgt. Kein Versand. Nur Fach-APIs und Library-Lesezugriff benutzt; kein Zugriff auf Workstation, Backoffice oder Rezeption erforderlich oder ausgeführt. Bekannte Scheduler-Verzögerung ohne neue Ursachenbelege; D+2 (30.11.) vor 22:37 MEZ nicht geprüft. Keine Recovery, Produktions-, Post-, Code- oder Stimmenänderung. Nächster fälliger Publikationsnachweis nach 22:00 MEZ.
