@@ -1070,3 +1070,21 @@ Voriger Snapshot 11:15Z lag vor Fälligkeit. Queued/in_progress je 0, aktuelle u
 | 6b0a041341454797eacbbf4d | 2026-11-29T21:00:00.000Z | scheduled | null |
 
 Acht eindeutige IDs/dueAt, fünf zukünftige korrekte MP4-Quellen; aktueller nicht abgeschnittener Git-Tree bestätigt acht positive unveränderte MP4-Blobs. #120/#121 je einmal in der 20-Issue-Liste, geschlossen; Original-QC-Kommentare 7204332621/7229376294 erfolgreich zurückgelesen. Aktueller Batch-Run 46173404376 / Job 141066673201 NO_OPEN_MOTUS_DAY_BATCH; Nach-05:00-Duplikatprüfung bereits dokumentiert. Keine laufende oder fehlgeschlagene MOTUS-Produktion im aktuellen Run-Abruf. AgentMail-Delta nach 11:02:49Z elf ausschließlich fachfremde Frantic-Meldungen, jüngste 18:13:39Z; Behörden-Tagesprüfung nach 11 Uhr bereits erfolgt. Kein Versand. Nur Fach-APIs und Library-Lesezugriff benutzt; kein Zugriff auf Workstation, Backoffice oder Rezeption erforderlich oder ausgeführt. Bekannte Scheduler-Verzögerung ohne neue Ursachenbelege; D+2 (30.11.) vor 22:37 MEZ nicht geprüft. Keine Recovery, Produktions-, Post-, Code- oder Stimmenänderung. Nächster fälliger Publikationsnachweis nach 22:00 MEZ.
+
+
+## MOTUS-T-20261128-2243-LIVE2200
+**Besitzer:** MOTUS – Technik & Reparatur. **Status:** LIVE_NACHWEIS_22:00_BESTÄTIGT; D+2 ERZEUGUNGSNACHWEIS_OFFEN (bekannte Triggerverzögerung). **checked_at_utc:** 2026-11-28T21:43:47.613372+00:00.
+Voriger Snapshot 18:23Z lag vor Fälligkeit. Queued/in_progress vor Eingriff je 0; aktueller und Run-Ref-Monitor-Blob identisch dcb9d6c6e33ff1b0a8015b53ea659e2aa1c3b73c. Bestehenden ausschließlich lesenden [Buffer-Monitor 46178031014](https://github.com/TamasHuettenheber/Motus-autamation/actions/runs/46178031014), Job 141081059952, erneut ausgeführt; neuer Job 141128002590 completed/success, tatsächliche Marker BUFFER_GATE_TESTS_OK, BUFFER_GATE_QUERY scheduled_post_now_due, BUFFER_STATUS_ONE_REQUEST, BUFFER_STATUS_COMMIT_OK. Snapshot 1f6b64b3706e31a78059603328b459d17b7630dc; Restkontingent 15m=149, 24h=579, 30d=1775. 22:00 sentAt=21:03:03.706Z. Keine Postmutation.
+
+| postId | dueAt UTC | status | externalLink |
+|---|---|---|---|
+| 6b08accd860e3591ea341366 | 2026-11-28T06:00:00.000Z | sent | https://tiktok.com/@motus614/video/7713098250777120033 |
+| 6b08acd9de5162ee91b46ee0 | 2026-11-28T11:00:00.000Z | sent | https://tiktok.com/@motus614/video/7713175942323096871 |
+| 6b08acd069a72ce42056510d | 2026-11-28T17:30:00.000Z | sent | https://tiktok.com/@motus614/video/7713276358918524199 |
+| 6b08accf2b711838a8bcb1e9 | 2026-11-28T21:00:00.000Z | sent | https://tiktok.com/@motus614/video/7713330576937291041 |
+| 6b0a03fd41454797eacbb8d9 | 2026-11-29T06:00:00.000Z | scheduled | null |
+| 6b0a045270e80ae8f1ae8b03 | 2026-11-29T11:00:00.000Z | scheduled | null |
+| 6b0a042523fb5b7700f92dd4 | 2026-11-29T17:30:00.000Z | scheduled | null |
+| 6b0a041341454797eacbbf4d | 2026-11-29T21:00:00.000Z | scheduled | null |
+
+D/D+1: acht eindeutige IDs/dueAt; vier künftige MP4-Quellen passend. #120/#121 geschlossen, je ein Titel im aktuellen Issue-Abruf, Original-QC-Kommentare 7204332621/7229376294; acht positive MP4-Blobs im vollständigen Git-Tree bestätigt. Nach-05:00-Prüfung bereits dokumentiert. D+2 (30.11.): exakte Issuesuche leer, kein MP4 im vollständigen Tree und kein Post im frischen Snapshot. Letzter Night-Run 46187461886 / Job 141110467730 success mit ALREADY_EXISTS 121 closed um 20:38:35Z (D+1-Reconciliation vor 22:37 MEZ); Handoff 46188102516 / 141112461597 WAIT_FOR_EVENING. Erst ca. 7 Minuten nach regulärem Erzeugungszeitpunkt noch kein neuer Night-Run sichtbar. Workflow enthält unverändert 20:37/21:37 UTC sowie idempotente Folgeversuche; keine neue Ursache oder gescheiterte Produktionsstufe belegt. Keine vorzeitige Recovery, D+1 vollständig eingeplant. Nächster Lauf: tatsächlichen regulären Run bzw. Auftrag prüfen und nur bei belegter Fehlstufe/Fristrisiko bestehende Recovery nutzen. AgentMail-Delta nach 18:13:39Z eine fachfremde Frantic-Meldung (21:00:30Z), keine relevante Antwort; Behörden-Tagesprüfung bereits erfolgt. Geräteübersicht ausschließlich Backoffice-PC und Rezeption, beide nicht benutzt; keine eindeutig autorisierte Workstation in dieser Liste, kein Rückschluss auf allgemeine Verbindung. Fach-APIs/Library-Lesezugriff erfolgreich. Keine Code-, Stimmen- oder Produktionsänderung.
