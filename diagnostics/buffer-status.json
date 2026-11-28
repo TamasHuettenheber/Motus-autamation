@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-11-28T18:23:20.598058+00:00",
+  "checked_at_utc": "2026-11-28T21:43:47.613372+00:00",
   "organization": {
     "id": "6ab500dfc949088b0ba1e58f",
     "name": "My organization"
@@ -73,15 +73,15 @@
     {
       "id": "6b08accf2b711838a8bcb1e9",
       "text": "Du liegst im Bett und denkst an einen ungeschickten Satz von heute Nachmittag zurück, während du dich leise ärgerst. Diese Gedankenschleife bringt dich keinen Zentimeter weiter. Prüfe stattdessen sachlich, ob morgen noch eine kurze Klärung nötig ist, oder hake es ab. Endlose Selbstvorwürfe rauben dir nur wertvolle Kraft und verändern nichts mehr am vergangenen Moment. Speichere dir diese Erinnerung für den nächsten Abend, an dem du gedanklich nicht abschalten kannst.\n\n#motus #abendroutine #innereruhe #mentaleklarheit #selbstentwicklung\n\nMusik: Tanner Helland – Hidden Tears (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-11-28T21:00:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-11-28T21:03:03.706Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7713330576937291041",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-11-28-2200.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b08accf2b711838a8bcb1e9_video.mp4"
         }
       ]
     },
