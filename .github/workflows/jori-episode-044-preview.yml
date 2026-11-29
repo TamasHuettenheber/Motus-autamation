@@ -60,8 +60,8 @@ jobs:
           base=Path('kids/jori-flimm/relaunch-v2')
           e=json.loads((base/'episode_044_story_draft.json').read_text(encoding='utf-8'))
           prev=json.loads((base/'episode_043_story_draft.json').read_text(encoding='utf-8'))
-          assert e['episode_number']==43 and e['title']=='Der Spiegel mit der violetten Spur'
-          assert prev['episode_number']==42 and 'schwarze Glasschlüssel' in prev['cliff'] and 'Spiegelbild' in prev['cliff']
+          assert e['episode_number']==44 and e['title']=='Der Spiegel mit der violetten Spur'
+          assert prev['episode_number']==43 and 'größten Spiegel' in prev['cliff'] and 'kein Spiegelbild' in prev['cliff']
           assert e['previous_cliffhanger']==prev['cliff']
           assert e['hook'].startswith('Flimm stand direkt vor dem größten Spiegel.')
           assert e['riddle']['type']=='mirror_reveals_hidden_trace' and e['riddle']['pause_seconds']==7
@@ -89,7 +89,7 @@ jobs:
           assert "MarginL,MarginR" in renderer and "2,60,180,277" in renderer
           # Concrete evidence from yesterday's successful production: same secret/model,
           # Free Tier confirmed and no billing-mode change. The TTS script enforces 22 s spacing and at most four requests.
-          status=(base.parent/'docs/production-status-2026-11-27-e043.md').read_text(encoding='utf-8')
+          status=(base.parent/'docs/production-status-2026-11-28-e043.md').read_text(encoding='utf-8')
           assert 'gemini-3.8-flash-lite-tts' in status and 'Free-Tier-Anfragen' in status
           assert 'kein Paid-Fallback' in status
           # Prevent the blue side-bar defect reported on episode 037: every source image must be full 9:16 with detailed right-edge content.
@@ -123,7 +123,7 @@ jobs:
       - name: Render and QC the actual MP4
         run: |
           set -euo pipefail
-          python3 kids/jori-flimm/relaunch-v2/scripts/github_followup_renderer_e044.py --episode 43
+          python3 kids/jori-flimm/relaunch-v2/scripts/github_followup_renderer_e044.py --episode 44
           python3 - <<'PY'
           import json,re,subprocess,wave
           from pathlib import Path
@@ -175,7 +175,7 @@ jobs:
             git push origin HEAD:feature/jori-flimm-neustart-folge001
           fi
 
-# Start E044 production on 2026-11-28 after live Buffer precheck run 46236420963; next free slot 2026-12-04 14:00 Europe/Berlin.
+# Start E044 production on 2026-11-29 after live Buffer precheck run 46236420963; next free slot 2026-12-04 14:00 Europe/Berlin.
 
 
 
