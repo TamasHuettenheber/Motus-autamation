@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-11-29T00:29:06.964588+00:00",
+  "checked_at_utc": "2026-11-29T06:17:05.200909+00:00",
   "organization": {
     "id": "6ab500dfc949088b0ba1e58f",
     "name": "My organization"
@@ -118,15 +118,15 @@
     {
       "id": "6b0a03fd41454797eacbb8d9",
       "text": "Eine Absage trifft ein und du zweifelst an deinen Fähigkeiten. Frag nach einer konkreten Rückmeldung. Eine Entscheidung anderer ist kein Urteil über deine Zukunft. Eine Absage kann schmerzen, ohne dein Können vollständig abzubilden. Eine Rückmeldung eröffnet dir neue Handlungsmöglichkeiten, ohne dass du den vergangenen Ausgang noch verändern musst. So bleibt dein Blick auf neue Chancen offen. Folge MOTUS, wenn du bewusste Entscheidungen im Alltag stärken willst.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Wild Waters (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-11-29T06:00:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-11-29T06:02:17.391Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7713469307581140257",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-11-29-0700.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b0a03fd41454797eacbb8d9_video.mp4"
         }
       ]
     },
