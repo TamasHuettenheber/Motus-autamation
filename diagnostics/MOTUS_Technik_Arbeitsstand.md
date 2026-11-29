@@ -1194,3 +1194,21 @@ Regulärer read-only Buffer-Monitor [46290988015](https://github.com/TamasHuette
 | 6b0b65fb1a50ad405077f7c9 | 2026-11-30T21:00:00.000Z | scheduled | null |
 
 #121/#122 geschlossen und je einmal in der jüngsten 10-Issue-Liste; Original-QC-Abschlusskommentare 7229376294/7247569606 erneut gelesen. Vollständiger Git-Tree 72753a91cd0a2cafd4d04c4143f5d1f37eefd029 mit acht positiven MP4-Blobs, unveränderte SHAs. Jüngste 25 Runs beendet; kein neuer Night-Run und keine offene Fehlstufe. AgentMail-Delta seit 10:35:06Z zwei fachfremde Frantic-Meldungen bis 14:39:07Z; tägliche Behördenprüfung bereits dokumentiert, kein Versand. Desktop-Commander-Inventar nur Backoffice-PC/Rezeption, beide nicht genutzt; autorisierte Workstation in diesem Zugang nicht identifiziert, keine allgemeine Verbindungsaussage. Fach-APIs und Library-Lesezugriff erfolgreich. Keine neue Recovery, Produktion, Post-, Code- oder Stimmenänderung. D+2 01.12. vor regulärem Zeitpunkt nicht geprüft; nächste Fälligkeit 22:00 MEZ.
+
+
+## MOTUS-T-20261129-2217-LIVE2200
+**Besitzer:** MOTUS – Technik & Reparatur. **Status:** LIVE_NACHWEIS_22:00_BESTÄTIGT. **checked_at_utc:** 2026-11-29T21:17:43.959165+00:00.
+Vorheriger Snapshot 17:41Z vor Fälligkeit. Queued/in_progress vor Abruf je 0; Monitor-Blob dcb9d6c6e33ff1b0a8015b53ea659e2aa1c3b73c am aktuellen und ursprünglichen Run-Ref identisch. Bestehenden ausschließlich lesenden [Buffer-Monitor 46290988015](https://github.com/TamasHuettenheber/Motus-autamation/actions/runs/46290988015), Job 141434315727, einmal erneut ausgeführt; Job 141498153239 completed/success, tatsächliche Marker BUFFER_GATE_TESTS_OK, BUFFER_GATE_QUERY scheduled_post_now_due, BUFFER_STATUS_ONE_REQUEST, BUFFER_STATUS_OK, BUFFER_STATUS_COMMIT_OK. Restkontingent 15m=149, 24h=583, 30d=1732. Originalsnapshot f0f3ec14c6abb1803724561d21e100fa251d29c3. 22:00 sentAt 2026-11-29T21:02:24.207Z, unveränderte Post-ID. Acht eindeutige IDs/dueAt; vier fällige sent mit externem TikTok-Link, vier zukünftige scheduled mit korrekten MP4-Quellen.
+
+| postId | dueAt UTC | status | externalLink |
+|---|---|---|---|
+| 6b0a03fd41454797eacbb8d9 | 2026-11-29T06:00:00.000Z | sent | https://tiktok.com/@motus614/video/7713469307581140257 |
+| 6b0a045270e80ae8f1ae8b03 | 2026-11-29T11:00:00.000Z | sent | https://tiktok.com/@motus614/video/7713547044748676391 |
+| 6b0a042523fb5b7700f92dd4 | 2026-11-29T17:30:00.000Z | sent | https://tiktok.com/@motus614/video/7713647355962068263 |
+| 6b0a041341454797eacbbf4d | 2026-11-29T21:00:00.000Z | sent | https://tiktok.com/@motus614/video/7713701533287779617 |
+| 6b0b65ed64285fb3374728e2 | 2026-11-30T06:00:00.000Z | scheduled | null |
+| 6b0b65f76deb644351eafb03 | 2026-11-30T11:00:00.000Z | scheduled | null |
+| 6b0b65f464285fb337472b39 | 2026-11-30T17:30:00.000Z | scheduled | null |
+| 6b0b65fb1a50ad405077f7c9 | 2026-11-30T21:00:00.000Z | scheduled | null |
+
+#121/#122 geschlossen und je einmal in der jüngsten 10-Issue-Liste; Original-QC-Kommentare 7229376294/7247569606 erneut gelesen. Vollständiger Git-Tree e1f717eb63a7cae0326df009cba72193b6d67f22 mit acht positiven MP4-Blobs. Neuer Night-Run 46293999651, Job 141443726110, Original-Log 18:13:36Z DELAYED_SCHEDULE_D_PLUS_1_RECONCILIATION und ALREADY_EXISTS 122 closed; keine Doppelproduktion. Ursache der historischen Triggerverzögerung weiterhin nicht belegt. AgentMail-Delta nach 14:39:07Z vier fachfremde Frantic-Meldungen bis 20:51:33Z; tägliche Behördenprüfung bereits dokumentiert, kein Versand. Desktop-Commander-Inventar nur Backoffice-PC/Rezeption, beide nicht benutzt; autorisierte Workstation in diesem Zugang nicht eindeutig identifiziert, keine allgemeine Verbindungsaussage. Fach-APIs und Library-Lesezugriff erfolgreich. Keine Recovery, Produktions-, Post-, Code- oder Stimmenänderung. D+2 01.12. vor regulärem Erzeugungszeitpunkt nicht geprüft.
