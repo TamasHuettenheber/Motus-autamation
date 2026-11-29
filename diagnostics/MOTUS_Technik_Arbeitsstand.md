@@ -1212,3 +1212,22 @@ Vorheriger Snapshot 17:41Z vor Fälligkeit. Queued/in_progress vor Abruf je 0; M
 | 6b0b65fb1a50ad405077f7c9 | 2026-11-30T21:00:00.000Z | scheduled | null |
 
 #121/#122 geschlossen und je einmal in der jüngsten 10-Issue-Liste; Original-QC-Kommentare 7229376294/7247569606 erneut gelesen. Vollständiger Git-Tree e1f717eb63a7cae0326df009cba72193b6d67f22 mit acht positiven MP4-Blobs. Neuer Night-Run 46293999651, Job 141443726110, Original-Log 18:13:36Z DELAYED_SCHEDULE_D_PLUS_1_RECONCILIATION und ALREADY_EXISTS 122 closed; keine Doppelproduktion. Ursache der historischen Triggerverzögerung weiterhin nicht belegt. AgentMail-Delta nach 14:39:07Z vier fachfremde Frantic-Meldungen bis 20:51:33Z; tägliche Behördenprüfung bereits dokumentiert, kein Versand. Desktop-Commander-Inventar nur Backoffice-PC/Rezeption, beide nicht benutzt; autorisierte Workstation in diesem Zugang nicht eindeutig identifiziert, keine allgemeine Verbindungsaussage. Fach-APIs und Library-Lesezugriff erfolgreich. Keine Recovery, Produktions-, Post-, Code- oder Stimmenänderung. D+2 01.12. vor regulärem Erzeugungszeitpunkt nicht geprüft.
+
+
+## MOTUS-T-20261129-2313-NIGHT01DEC
+**Besitzer:** MOTUS – Technik & Reparatur. **Status:** D+2 ERZEUGUNGSVERZÖGERUNG / KEIN BELEGTER LAUFABBRUCH; keine akute Slotgefährdung. **checked_at_utc:** 2026-11-29T22:13:14.026266+00:00.
+Nach 22:37 MEZ erstmals D+2 (01.12.) geprüft. Exakte Issuesuche leer, jüngste Issue-Liste endet mit #122; vollständiger Git-Tree e3afdbbd8fbe70aaaeedc52e36bd0a8da87f6e47 ohne MP4 für 01.12.; aktuelle Night-Run-Liste zuletzt 46293999651 (18:13:33Z, success), kein neuer Night-Run seit dem regulären Zeitpunkt, queued/in_progress je 0 vor Monitorabruf. Workflow-spezifische Run-Liste via API 400 (nicht zugelassen), allgemeine Liste funktioniert. Kompatible Night-Recovery-Referenz 46293999651 / Job 141443726110, Night-Blob main und Run-Ref identisch 7fc52e3d4fb9d280bb5b0c39a9123bfd89cc23f6; noch nicht ausgelöst. Ursache der wiederkehrenden Scheduler-Verzögerung weiterhin nicht belegt; ca. 36 Minuten nach regulärem Zeitpunkt, erster Slot 01.12. noch über 31 Stunden entfernt. Bestehenden Watchdog respektieren; bei fortbestehender belegter Erzeugungslücke im bisherigen Recovery-Fenster nach erneuter Duplikat-/Aktivitätsprüfung nur kompatiblen Night-Job nutzen, keine zweite reguläre Produktion. Keine Codeänderung.
+Voriger Buffer-Snapshot lag vor 22:37; für D+2 erstmals frischer Nachweis über bestehenden ausschließlich lesenden Monitor [46290988015](https://github.com/TamasHuettenheber/Motus-autamation/actions/runs/46290988015), Workflow-Blob unverändert dcb9d6c6e33ff1b0a8015b53ea659e2aa1c3b73c, Job 141514589636 completed/success. Original-Log BUFFER_GATE_TESTS_OK, BUFFER_GATE_QUERY scheduled_post_now_due (alter Run-Checkout), BUFFER_STATUS_ONE_REQUEST, BUFFER_STATUS_OK, BUFFER_STATUS_COMMIT_OK. Snapshot 5ed35c2cfcfaaa974505a42637661970a9542fd0: keine Posts für 01.12.; acht eindeutige IDs/dueAt für D/D+1, vier sent mit TikTok-Link und vier scheduled.
+
+| postId | dueAt UTC | status | externalLink |
+|---|---|---|---|
+| 6b0a03fd41454797eacbb8d9 | 2026-11-29T06:00:00.000Z | sent | https://tiktok.com/@motus614/video/7713469307581140257 |
+| 6b0a045270e80ae8f1ae8b03 | 2026-11-29T11:00:00.000Z | sent | https://tiktok.com/@motus614/video/7713547044748676391 |
+| 6b0a042523fb5b7700f92dd4 | 2026-11-29T17:30:00.000Z | sent | https://tiktok.com/@motus614/video/7713647355962068263 |
+| 6b0a041341454797eacbbf4d | 2026-11-29T21:00:00.000Z | sent | https://tiktok.com/@motus614/video/7713701533287779617 |
+| 6b0b65ed64285fb3374728e2 | 2026-11-30T06:00:00.000Z | scheduled | null |
+| 6b0b65f76deb644351eafb03 | 2026-11-30T11:00:00.000Z | scheduled | null |
+| 6b0b65f464285fb337472b39 | 2026-11-30T17:30:00.000Z | scheduled | null |
+| 6b0b65fb1a50ad405077f7c9 | 2026-11-30T21:00:00.000Z | scheduled | null |
+
+#121/#122 geschlossen, Original-QC-Kommentare 7229376294/7247569606; acht positive MP4-Blobs im vollständigen Tree. Technisches AgentMail-Delta seit 20:51:34Z leer; Behördenprüfung nach 11 Uhr bereits dokumentiert, kein Versand. Desktop-Commander-Inventar ausschließlich Backoffice-PC/Rezeption, beide nicht benutzt; autorisierte Workstation in diesem Zugang nicht identifiziert, keine allgemeine Verbindungsaussage. Fach-APIs und Library-Lesezugriff erfolgreich. Keine Produktions-, Post-, Stimmen- oder redaktionelle Änderung. Nächster Prüfpunkt: regulären Night-/Watchdog-Run und tatsächlichen D+2-Zustand feststellen.
