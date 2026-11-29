@@ -1,0 +1,86 @@
+{
+  "series": "Jori & Flimm",
+  "season": "Neustart",
+  "episode_number": 44,
+  "series_version": "relaunch-v2",
+  "title": "Der Spiegel mit der violetten Spur",
+  "hook": "Flimm stand direkt vor dem größten Spiegel. Neben Joris Spiegelbild blieb seine Stelle leer, obwohl er dicht bei ihr wartete.",
+  "story": "Jori trat näher an die silberne Glasfläche. Flimms kleine runde Nase leuchtete besorgt, während Luma und Miro drei Spiegelbögen entdeckten. Spiegel A trug einen Mond und zeigte das alte, noch geschlossene Mondtor aus der Vergangenheit. Spiegel B trug einen Stern und zeigte die Gruppe in der Gegenwart, aber an Flimms Platz blieb das Glas leer. Spiegel C war von violetten Ranken umschlungen. Darin glomm eine dünne violette Spur, die hinter die Spiegelwand führte. Über den Bögen erschien der Hinweis: Suche dort, wo Verborgenes sichtbar wird.",
+  "question": "Welcher Spiegel kann Flimms verschwundenes Spiegelbild finden: A der Mondspiegel für die Vergangenheit, B der Sternspiegel für die Gegenwart oder C der Rankenspiegel für Verborgenes?",
+  "answer": "Spiegel C!",
+  "after": "Nur er zeigt die verborgene violette Spur. Jori legte ihre Hand an den Rankenspiegel. Sofort wurde die Spur hell und führte zu einer durchsichtigen Gestalt hinter dem Glas. Es war Flimms Spiegelbild, festgehalten von einer lebenden Ranke. Luma löste die Ranke, Miro zog sie zurück, und das Mondfüchslein stupste das Spiegelbild frei. Es glitt in Flimm zurück, und seine kleine runde Nase leuchtete wieder warm.",
+  "cliff": "Doch plötzlich hob das Spiegelbild eine Pfote, während Flimm ganz still blieb. Es zeigte nach oben. Dort erschien an der spiegelnden Decke eine Treppe, die kopfüber in den Himmel führte. Wohin wollte Flimms Spiegelbild sie locken?",
+  "riddle": {
+    "type": "mirror_reveals_hidden_trace",
+    "question": "Welcher Spiegel kann Flimms verschwundenes Spiegelbild finden: A der Mondspiegel für die Vergangenheit, B der Sternspiegel für die Gegenwart oder C der Rankenspiegel für Verborgenes?",
+    "answer": "Spiegel C",
+    "evidence_in_story": "Der Hinweis verlangt den Spiegel, in dem Verborgenes sichtbar wird. A zeigt Vergangenes, B die Gegenwart; nur C zeigt die verborgene violette Spur.",
+    "pause_seconds": 7
+  },
+  "clue_mode": "match_inscription_to_hidden_trace",
+  "clues": [
+    "A: Mondspiegel – Vergangenheit",
+    "B: Sternspiegel – Gegenwart",
+    "C: Rankenspiegel – Verborgenes"
+  ],
+  "correct": 2,
+  "puzzle_visual": "Ein TikTok-sicheres Rätselschild zeigt die drei Spiegel A, B und C mit ihren Bedeutungen. Alle Texte liegen zwischen x=60 und x=540, beginnen unter y=180; rechter Bereich ab x=560 und unterer Beschriftungsbereich bleiben frei.",
+  "continuity": "Setzt ohne Zeitsprung in der Spiegelrankenhalle aus Folge 043 an. Flimms Spiegelbild fehlt. Jori, Luma, Miro, das Mondfüchslein und der Wassergeist suchen es mithilfe dreier Spiegel und einer violetten Spur.",
+  "narration": "Flimm stand direkt vor dem größten Spiegel. Neben Joris Spiegelbild blieb seine Stelle leer, obwohl er dicht bei ihr wartete. [[SEGMENT]] Jori trat näher an die silberne Glasfläche. Flimms kleine runde Nase leuchtete besorgt, während Luma und Miro drei Spiegelbögen entdeckten. Spiegel A trug einen Mond und zeigte das alte, noch geschlossene Mondtor aus der Vergangenheit. Spiegel B trug einen Stern und zeigte die Gruppe in der Gegenwart, aber an Flimms Platz blieb das Glas leer. Spiegel C war von violetten Ranken umschlungen. Darin glomm eine dünne violette Spur, die hinter die Spiegelwand führte. Über den Bögen erschien der Hinweis: Suche dort, wo Verborgenes sichtbar wird. [[SEGMENT]] Welcher Spiegel kann Flimms verschwundenes Spiegelbild finden: A der Mondspiegel für die Vergangenheit, B der Sternspiegel für die Gegenwart oder C der Rankenspiegel für Verborgenes? [[PAUSE:7]] Spiegel C! Nur er zeigt die verborgene violette Spur. Jori legte ihre Hand an den Rankenspiegel. Sofort wurde die Spur hell und führte zu einer durchsichtigen Gestalt hinter dem Glas. Es war Flimms Spiegelbild, festgehalten von einer lebenden Ranke. Luma löste die Ranke, Miro zog sie zurück, und das Mondfüchslein stupste das Spiegelbild frei. Es glitt in Flimm zurück, und seine kleine runde Nase leuchtete wieder warm. Doch plötzlich hob das Spiegelbild eine Pfote, während Flimm ganz still blieb. Es zeigte nach oben. Dort erschien an der spiegelnden Decke eine Treppe, die kopfüber in den Himmel führte. Wohin wollte Flimms Spiegelbild sie locken?",
+  "narration_tts": "Flimm stand direkt vor dem größten Spiegel. Neben Joris Spiegelbild blieb seine Stelle leer, obwohl er dicht bei ihr wartete. [[SEGMENT]] Jori trat näher an die silberne Glasfläche. Flimms kleine runde Nase leuchtete besorgt, während Luma und Miro drei Spiegelbögen entdeckten. Spiegel A trug einen Mond und zeigte das alte, noch geschlossene Mondtor aus der Vergangenheit. Spiegel B trug einen Stern und zeigte die Gruppe in der Gegenwart, aber an Flimms Platz blieb das Glas leer. Spiegel C war von violetten Ranken umschlungen. Darin glomm eine dünne violette Spur, die hinter die Spiegelwand führte. Über den Bögen erschien der Hinweis: Suche dort, wo Verborgenes sichtbar wird. [[SEGMENT]] Welcher Spiegel kann Flimms verschwundenes Spiegelbild finden: A der Mondspiegel für die Vergangenheit, B der Sternspiegel für die Gegenwart oder C der Rankenspiegel für Verborgenes? [[PAUSE:7]] Spiegel C! Nur er zeigt die verborgene violette Spur. Jori legte ihre Hand an den Rankenspiegel. Sofort wurde die Spur hell und führte zu einer durchsichtigen Gestalt hinter dem Glas. Es war Flimms Spiegelbild, festgehalten von einer lebenden Ranke. Luma löste die Ranke, Miro zog sie zurück, und das Mondfüchslein stupste das Spiegelbild frei. Es glitt in Flimm zurück, und seine kleine runde Nase leuchtete wieder warm. Doch plötzlich hob das Spiegelbild eine Pfote, während Flimm ganz still blieb. Es zeigte nach oben. Dort erschien an der spiegelnden Decke eine Treppe, die kopfüber in den Himmel führte. Wohin wollte Flimms Spiegelbild sie locken?",
+  "voice": {
+    "provider": "Gemini TTS 3.8",
+    "model": "gemini-3.8-flash-lite-tts",
+    "speaker_id": "Sulafat"
+  },
+  "tts_status": "pending_verified_free_tier",
+  "scene_briefs": [
+    "Direkter Anschluss: Flimm steht vor dem größten Spiegel, doch sein Spiegelbild fehlt neben Joris Spiegelbild.",
+    "Jori und die Gruppe entdecken drei unterschiedliche Spiegelbögen mit Mond, Stern und violetten Ranken.",
+    "Mondspiegel A zeigt das alte geschlossene Tor; Sternspiegel B zeigt die Gegenwart mit einer leeren Stelle für Flimm.",
+    "Rankenspiegel C zeigt eine dünne violette Spur hinter die Spiegelwand; ruhige Rätselszene.",
+    "Lösung: Jori berührt Rankenspiegel C, die verborgene Spur wird hell und enthüllt Flimms gefangenes Spiegelbild.",
+    "Luma, Miro und das Mondfüchslein lösen die lebende Ranke; das Spiegelbild gleitet in Flimm zurück.",
+    "Cliffhanger: Flimms Spiegelbild hebt selbstständig eine Pfote und zeigt auf eine kopfüber an der Spiegeldecke erscheinende Himmelstreppe."
+  ],
+  "visuals": [
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-044-v1/scene-01.jpg",
+      "scene": 1,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-044-v1/scene-02.jpg",
+      "scene": 2,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-044-v1/scene-03.jpg",
+      "scene": 3,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-044-v1/scene-04.jpg",
+      "scene": 4,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-044-v1/scene-05.jpg",
+      "scene": 5,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-044-v1/scene-06.jpg",
+      "scene": 6,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-044-v1/scene-07.jpg",
+      "scene": 7,
+      "generated": true
+    }
+  ],
+  "created_at": "2026-11-29T08:10:00+01:00",
+  "status": "STORY_AND_SEVEN_NEW_IMAGES_READY_TTS_PENDING",
+  "previous_cliffhanger": "Dann blieb Flimm vor dem größten Spiegel stehen. Jori sah Flimm direkt neben sich, doch im Spiegel war an seiner Stelle nur leere Luft. Warum hatte Flimm plötzlich kein Spiegelbild?"
+}
