@@ -206,7 +206,7 @@ jobs:
           set -euo pipefail
           python3 kids/jori-flimm/relaunch-v2/scripts/github_followup_voice_e044.py | tee /tmp/voice.log
           grep -q 'JORI_E044_SULAFAT_CACHE_REUSED; no TTS request' /tmp/voice.log
-          python3 kids/jori-flimm/relaunch-v2/scripts/github_followup_renderer_e044.py --episode 43
+          python3 kids/jori-flimm/relaunch-v2/scripts/github_followup_renderer_e044.py --episode 44
           python3 - <<'PY'
           import hashlib,json,re,subprocess,wave
           from pathlib import Path
