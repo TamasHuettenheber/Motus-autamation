@@ -1,0 +1,42 @@
+{
+  "items": [
+    {
+      "kind": "speech",
+      "text": "Flimm stand direkt vor dem größten Spiegel. Neben Joris Spiegelbild blieb seine Stelle leer, obwohl er dicht bei ihr wartete.",
+      "start": 0.0,
+      "end": 10.61,
+      "duration": 10.61
+    },
+    {
+      "kind": "speech",
+      "text": "Jori trat näher an die silberne Glasfläche. Flimms kleine runde Nase leuchtete besorgt, während Luma und Miro drei Spiegelbögen entdeckten. Spiegel A trug einen Mond und zeigte das alte, noch geschlossene Mondtor aus der Vergangenheit. Spiegel B trug einen Stern und zeigte die Gruppe in der Gegenwart, aber an Flimms Platz blieb das Glas leer. Spiegel C war von violetten Ranken umschlungen. Darin glomm eine dünne violette Spur, die hinter die Spiegelwand führte. Über den Bögen erschien der Hinweis: Suche dort, wo Verborgenes sichtbar wird.",
+      "start": 10.61,
+      "end": 55.01,
+      "duration": 44.4
+    },
+    {
+      "kind": "speech",
+      "text": "Welcher Spiegel kann Flimms verschwundenes Spiegelbild finden: A der Mondspiegel für die Vergangenheit, B der Sternspiegel für die Gegenwart oder C der Rankenspiegel für Verborgenes?",
+      "start": 55.01,
+      "end": 71.47,
+      "duration": 16.46
+    },
+    {
+      "kind": "pause",
+      "text": "",
+      "start": 71.47,
+      "end": 78.47,
+      "duration": 7.0
+    },
+    {
+      "kind": "speech",
+      "text": "Spiegel C! Nur er zeigt die verborgene violette Spur. Jori legte ihre Hand an den Rankenspiegel. Sofort wurde die Spur hell und führte zu einer durchsichtigen Gestalt hinter dem Glas. Es war Flimms Spiegelbild, festgehalten von einer lebenden Ranke. Luma löste die Ranke, Miro zog sie zurück, und das Mondfüchslein stupste das Spiegelbild frei. Es glitt in Flimm zurück, und seine kleine runde Nase leuchtete wieder warm. Doch plötzlich hob das Spiegelbild eine Pfote, während Flimm ganz still blieb. Es zeigte nach oben. Dort erschien an der spiegelnden Decke eine Treppe, die kopfüber in den Himmel führte. Wohin wollte Flimms Spiegelbild sie locken?",
+      "start": 78.47,
+      "end": 128.92,
+      "duration": 50.45
+    }
+  ],
+  "duration": 128.92,
+  "provider": "Gemini TTS 3.8",
+  "speaker_id": "Sulafat"
+}
