@@ -1,27 +1,27 @@
 {
   "series": "Jori & Flimm",
   "branch": "feature/jori-flimm-neustart-folge001",
-  "updated_at": "2026-11-28T08:46:00+01:00",
-  "latest_fully_qc_episode": 43,
-  "latest_scheduled_episode": 43,
-  "next_episode_number": 44,
-  "latest_title": "Der Schlüssel ohne Spiegelbild",
-  "next_continuity_anchor": "Dann blieb Flimm vor dem größten Spiegel stehen. Jori sah Flimm direkt neben sich, doch im Spiegel war an seiner Stelle nur leere Luft. Warum hatte Flimm plötzlich kein Spiegelbild?",
-  "video_path": "published/jori-flimm-2026-12-03-e043-v1.mp4",
+  "updated_at": "2026-11-29T08:36:00+01:00",
+  "latest_fully_qc_episode": 44,
+  "latest_scheduled_episode": 44,
+  "next_episode_number": 45,
+  "latest_title": "Der Spiegel mit der violetten Spur",
+  "next_continuity_anchor": "Doch plötzlich hob das Spiegelbild eine Pfote, während Flimm ganz still blieb. Es zeigte nach oben. Dort erschien an der spiegelnden Decke eine Treppe, die kopfüber in den Himmel führte. Wohin wollte Flimms Spiegelbild sie locken?",
+  "video_path": "published/jori-flimm-2026-12-04-e044-v1.mp4",
   "buffer": {
-    "post_id": "6b0a862cd089f54571993fcf",
+    "post_id": "6b0bd5e45d4376bde312e6d1",
     "status": "scheduled",
     "channel": "@jori.flimm",
     "channel_id": "6ad948ea778b240e2f839607",
-    "due_at": "2026-12-03T13:00:00.000Z",
-    "local_time": "2026-12-03T14:00:00+01:00"
+    "due_at": "2026-12-04T13:00:00.000Z",
+    "local_time": "2026-12-04T14:00:00+01:00"
   },
   "evidence": {
-    "queue_precheck_run_id": 46119895338,
-    "preview_run_id": 46121271240,
-    "final_qc_run_id": 46121946544,
-    "release_run_id": 46122268314,
-    "postcheck_run_id": 46122615300
+    "queue_precheck_run_id": 46236420963,
+    "preview_run_id": 46237395002,
+    "final_qc_run_id": 46238499070,
+    "release_run_id": 46238693643,
+    "postcheck_run_id": null
   },
   "warning": "Do not infer the next episode from reset series-state.json or episode-ledger.json; use this verified state plus GitHub MP4s, Action logs and live Buffer evidence."
 }
