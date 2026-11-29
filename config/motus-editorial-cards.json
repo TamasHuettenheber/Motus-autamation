@@ -137,10 +137,10 @@
         "motif": "unsicherheit"
       },
       {
-        "topic": "Eigene Arbeit sichtbar machen",
-        "hook": "Ein anderer erhält Anerkennung für eine gemeinsame Leistung und du fühlst dich übersehen.",
-        "action": "Sprich sachlich über deinen Beitrag, ohne den Erfolg des anderen kleinzureden.",
-        "motif": "anerkennung"
+        "topic": "Wissen praktisch weitergeben",
+        "hook": "Eine neue Kollegin fragt dich zum dritten Mal nach demselben Arbeitsschritt.",
+        "action": "Zeig ihr den Ablauf und lass sie ihn anschließend selbst erklären. So erkennst du, welche Information noch fehlt.",
+        "motif": "wissenstransfer"
       },
       {
         "topic": "Verärgerte Menschen verstehen",
@@ -223,10 +223,10 @@
         "motif": "grenzen"
       },
       {
-        "topic": "Gemeinsamen Fortschritt sehen",
-        "hook": "Ein Gespräch dreht sich nur um Probleme und niemand erwähnt, was bereits gelungen ist.",
-        "action": "Frage nach einem echten kleinen Fortschritt. Hoffnung beginnt bei überprüfbaren Verbesserungen.",
-        "motif": "fortschritt"
+        "topic": "Vertrauliches schützen",
+        "hook": "Ein Freund erzählt dir etwas Persönliches, das du am liebsten mit anderen besprechen würdest.",
+        "action": "Frag ihn zuerst, ob du darüber sprechen darfst. Vertraulichkeit zeigt sich gerade dann, wenn niemand kontrolliert, was du erzählst.",
+        "motif": "vertraulichkeit"
       },
       {
         "topic": "Andere Perspektiven verstehen",
@@ -538,6 +538,18 @@
       "Vielleicht hilft dir dabei ein kurzer Spaziergang, ein Stück Musik oder ein Gespräch über etwas völlig anderes.",
       "Dein Feierabend braucht kein weiteres Arbeitsergebnis.",
       "Wenn dir später doch noch eine Aufgabe einfällt, leg sie zu deiner Notiz, ohne sie sofort zu bearbeiten."
+    ],
+    "wissenstransfer": [
+      "Eine kurze Vorführung macht oft sichtbar, welche Zwischenschritte du bisher für selbstverständlich gehalten hast.",
+      "Bitte die Kollegin, den nächsten Durchgang selbst zu übernehmen, während du nur bei Bedarf unterstützt.",
+      "Eine gute Anleitung schafft Selbstständigkeit.",
+      "Notiere mit ihr die entscheidenden Schritte in einer einfachen Übersicht, auf die sie beim nächsten Mal eigenständig zurückgreifen kann."
+    ],
+    "vertraulichkeit": [
+      "Manche Informationen gehören nicht in die nächste Gesprächsrunde, selbst wenn du sie in guter Absicht weitergeben möchtest.",
+      "Wenn du selbst Unterstützung brauchst, kannst du nach einer Erlaubnis fragen, ohne persönliche Einzelheiten vorwegzunehmen.",
+      "Vertrauen braucht einen geschützten Raum.",
+      "Eine klare Vereinbarung darüber, was privat bleibt, kann euch beiden Sicherheit geben und vermeidet spätere Missverständnisse."
     ]
   }
 }
