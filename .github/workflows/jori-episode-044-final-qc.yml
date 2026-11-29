@@ -59,7 +59,7 @@ jobs:
           for p in paths:
               art=Image.open(p).convert('RGB');assert art.size==(720,1280)
               assert sum(ImageStat.Stat(art.crop((640,0,720,1280))).stddev)/3>8,p
-          old={hashlib.sha256(p.read_bytes()).hexdigest() for d in (base/'assets').glob('episode-*-v*') if d.name!='episode-043-v1' for p in d.glob('scene-*')};assert not set(hashes)&old
+          old={hashlib.sha256(p.read_bytes()).hexdigest() for d in (base/'assets').glob('episode-*-v*') if d.name!='episode-044-v1' for p in d.glob('scene-*')};assert not set(hashes)&old
           t=json.loads((work/'voice-timeline.json').read_text());pause=t['items'][3];assert pause['kind']=='pause' and abs(pause['duration']-7)<.001
           with wave.open(str(work/'narration_source.wav'),'rb') as w:
               w.setpos(round(pause['start']*w.getframerate()));s=w.readframes(round(7*w.getframerate()));assert not any(s)
