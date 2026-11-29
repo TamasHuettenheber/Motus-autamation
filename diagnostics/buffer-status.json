@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-11-29T17:41:22.498156+00:00",
+  "checked_at_utc": "2026-11-29T21:17:43.959165+00:00",
   "organization": {
     "id": "6ab500dfc949088b0ba1e58f",
     "name": "My organization"
@@ -73,15 +73,15 @@
     {
       "id": "6b0a041341454797eacbbf4d",
       "text": "Du liegst im Bett und siehst vor allem jene Aufgaben, die heute mal wieder liegen geblieben sind. Mach dir bewusst: Ein Tag muss nicht perfekt sein, um wertvoll zu sein. Das stärkt deinen Frieden. Teile diesen Gedanken.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Nevermore (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-11-29T21:00:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-11-29T21:02:24.207Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7713701533287779617",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-11-29-2200.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b0a041341454797eacbbf4d_video.mp4"
         }
       ]
     },
