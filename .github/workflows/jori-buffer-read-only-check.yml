@@ -51,3 +51,5 @@ jobs:
 # E043 live Buffer precheck before production on 2026-11-28.
 
 # E043 post-schedule verification 2026-11-28 after Buffer post 6b0a862cd089f54571993fcf.
+
+# E044 live Buffer precheck before production on 2026-11-29.
