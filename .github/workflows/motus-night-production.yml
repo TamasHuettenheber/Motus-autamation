@@ -395,6 +395,8 @@ jobs:
               roots=[{w[:7] for w in tokens(s)} for s in sentences]
               return sum(max(0,len(a & b)-1)**2
                          for i,a in enumerate(roots) for b in roots[i+1:])
+          def duplicate_against(actual, history, min_shared, threshold):
+              return any(len(actual&prev)>=min_shared and len(actual&prev)/max(1,len(actual|prev))>=threshold for prev in history)
           def fallback(t):
               card=editorial_today[t]
               slot_index=times_editorial.index(t)
@@ -425,6 +427,8 @@ jobs:
               valid=[value for value in options if low<=word_count(value)<=high]
               # Choose the length-compliant variant with the least duplicated substance.
               result=min(valid,key=lambda value:(
+                  duplicate_against(tokens(value),old_tokens,7,0.43),
+                  duplicate_against(tokens(value),current_day_tokens,6,0.32),
                   repetition_penalty(value,cta),
                   abs(word_count(value)-(40 if t in short_times else 70))
               )) if valid else None
@@ -561,7 +565,7 @@ jobs:
                   actual=tokens(value)
                   wc=word_count(value)
               overlap=len(expected&actual)
-              duplicate=any(len(actual&prev)>=7 and len(actual&prev)/max(1,len(actual|prev))>=0.43 for prev in old_tokens)
+              duplicate=duplicate_against(actual,old_tokens,7,0.43)
               problems=[]
               if overlap<2:problems.append("off_topic")
               if household.search(value):problems.append("household_chore")
@@ -577,13 +581,18 @@ jobs:
               if not low<=wc<=high:problems.append("length")
               if repetition_penalty(value)>=4:problems.append("intra_script_repeat")
               if duplicate:problems.append("14d_duplicate")
-              if any(len(actual&prior)>=6 and len(actual&prior)/max(1,len(actual|prior))>=0.32 for prior in current_day_tokens):
+              if duplicate_against(actual,current_day_tokens,6,0.32):
                   problems.append("same_day_duplicate")
               if problems:
                   replacement=fallback(t)
                   if not low<=word_count(replacement)<=high or not has_viewer_cta(replacement) or cta_kind(replacement)!=expected_cta:
                       raise SystemExit("EDITORIAL_FALLBACK_INVALID "+t)
                   slot["text"]=replacement
+                  replacement_tokens=tokens(replacement)
+                  if duplicate_against(replacement_tokens,old_tokens,7,0.43) or duplicate_against(replacement_tokens,current_day_tokens,6,0.32):
+                      # Do not silently report a repeated fallback as a diversity fix.
+                      # Preserve the existing batch contract when every valid variant repeats.
+                      print("EDITORIAL_FALLBACK_REPEAT_REMAINS",target,t,"topic",card["topic"])
                   print("EDITORIAL_QC_REPLACED",target,t,",".join(problems),
                         "original_words",wc,"fallback_words",word_count(replacement),
                         "topic",card["topic"])
