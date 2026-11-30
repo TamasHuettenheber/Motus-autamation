@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-11-30T17:50:17.979656+00:00",
+  "checked_at_utc": "2026-11-30T21:04:59.817551+00:00",
   "organization": {
     "id": "6ab500dfc949088b0ba1e58f",
     "name": "My organization"
@@ -73,15 +73,15 @@
     {
       "id": "6b0b65fb1a50ad405077f7c9",
       "text": "Ein schwieriges Gespräch aus den vergangenen Stunden beschäftigt dich noch immer und du findest einfach keine klare Antwort auf das Geschehene. Du musst das jetzt nicht sofort in der Nacht erzwingen. Erlaube dir ganz bewusst, die offene Frage vorerst ungelöst im Raum stehen zu lassen. Wertvolle Erkenntnis braucht manchmal etwas zeitlichen Abstand und reift von ganz alleine. Folge uns für tägliche Impulse zu mehr innerer Klarheit und Haltung.\n\n#motus #kommunikation #alltagspsychologie #selbstentwicklung #mentaleklarheit\n\nMusik: Tanner Helland – The Journey (Kroc's Theme) (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-11-30T21:00:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-11-30T21:03:38.389Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7714072939255172385",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-11-30-2200.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b0b65fb1a50ad405077f7c9_video.mp4"
         }
       ]
     },
