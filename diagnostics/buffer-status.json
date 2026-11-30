@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-11-29T23:30:43.906979+00:00",
+  "checked_at_utc": "2026-11-30T06:43:44.382719+00:00",
   "organization": {
     "id": "6ab500dfc949088b0ba1e58f",
     "name": "My organization"
@@ -118,15 +118,15 @@
     {
       "id": "6b0b65ed64285fb3374728e2",
       "text": "Du willst schon wieder Ja sagen, obwohl dein Kalender bereits voll ist und deine Belastung spürbar steigt. Prüfe zuerst deine echten Kapazitäten, bevor du antwortest. Ehrliche Zusagen sind wertvoller als reflexhafte Zustimmung. Wie oft hast du diese Woche schon überzogen? Schreib es in die Kommentare.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Daybreak (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-11-30T06:00:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-11-30T06:02:55.777Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7713840514100972839",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-11-30-0700.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b0b65ed64285fb3374728e2_video.mp4"
         }
       ]
     },
