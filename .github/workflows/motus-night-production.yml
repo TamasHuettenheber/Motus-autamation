@@ -80,7 +80,7 @@ jobs:
               raise SystemExit(0)
           key=os.environ.get("GEMINI_KEY","")
           if not key:raise SystemExit("GEMINI_KEY_MISSING")
-          # Load the 14-day editorial plan from the checked-in repository content via GitHub API.
+          # Load the editorial card pool from the checked-in repository content via GitHub API.
           # No new external AI calls and no mutation of already existing day issues.
           import base64
           editorial_file=gh("GET","/contents/config/motus-editorial-cards.json")
@@ -93,10 +93,10 @@ jobs:
           # Distinct slot-offsets prevent the same psychological motif in one day.
           # Existing finished day issues are left unchanged.
           editorial_offsets={"07:00":0,"12:00":0,"18:30":7,"22:00":6}
-          if any(len(editorial.get(t,[]))!=14 for t in times_editorial):
+          if any(len(editorial.get(t,[]))<14 for t in times_editorial):
               raise SystemExit("EDITORIAL_CONFIG_INVALID")
           # Select unused psychological situations before repeating a recent hook.
-          # The fixed 14-day rotation is the tie-breaker; historical matches win only
+          # The per-slot pool rotation is the tie-breaker; historical matches win only
           # when an alternative exists. No new issues/runs/calls to paid models.
           editorial_history=None
           past_editorial_texts=[]
@@ -157,13 +157,14 @@ jobs:
           editorial_today={}
           chosen_motifs=set()
           for t in times_editorial:
-              default_idx=(editorial_index+editorial_offsets[t])%14
+              pool_size=len(editorial[t])
+              default_idx=(editorial_ordinal+editorial_offsets[t])%pool_size
               ranked=[]
               for i,card in enumerate(editorial[t]):
                   motif=card.get("motif")
                   if motif in chosen_motifs:continue
                   recent,repeats,age=recent_hook_matches(card)
-                  distance=(i-default_idx)%14
+                  distance=(i-default_idx)%pool_size
                   ranked.append((recent,repeats>0,repeats,-age,distance,i,card))
               if not ranked:raise SystemExit("EDITORIAL_NO_DISTINCT_MOTIF "+t)
               recent,_,matches,negative_age,distance,chosen_idx,chosen=min(ranked,key=lambda x:x[:6])
@@ -508,7 +509,17 @@ jobs:
                           if low<=word_count(body+' '+cta)<=high and cta_kind(body+' '+cta)==kind and has_viewer_cta(body+' '+cta)]
               return min(candidates)[3] if candidates else value
 
-          def compact_generated(value,low,high,required_tokens):
+          def required_action_present(value,motif):
+              # Verified #123: a short training script lost the learner's own practice.
+              if motif!="wissenstransfer":return True
+              practice=r"\b(?:erklär\w*|beschreib\w*|wiederhol\w*|vormach\w*|vorführ\w*|durchführ\w*|übernehm\w*|ausführ\w*|zeig\w*)\b"
+              learner=r"\b(?:kollegin|kollege|sie|er)\b"
+              for sentence in re.split(r"(?<=[.!?])\s+",value.lower()):
+                  if re.search(r"\b(?:lass|bitte|fordere)\s+(?:sie|ihn|(?:die|deine)\s+kollegin|(?:den|deinen)\s+kollegen)\b[^.!?]*"+practice,sentence):return True
+                  if re.search(learner+r"[^.!?]*"+practice,sentence) and re.search(r"\b(?:selbst|eigenständig|eigenen worten|allein)\b",sentence):return True
+              return False
+
+          def compact_generated(value,low,high,required_tokens,motif):
               # Preserve the original hook and natural CTA; remove only ONE complete
               # middle sentence from a slightly oversized Gemini draft, without AI calls.
               # This keeps novel copy when it fits instead of recurring static fallback.
@@ -518,12 +529,15 @@ jobs:
               if len(sentences)<4 or not has_viewer_cta(sentences[-1]):
                   return value
               old_penalty=repetition_penalty(value)
+              original_anchors=tokens(value)&required_tokens
               choices=[]
               for i in range(1,len(sentences)-1):
                   candidate=" ".join(sentences[:i]+sentences[i+1:])
                   if not low <= word_count(candidate) <= high:
                       continue
-                  if len(tokens(candidate)&required_tokens)<2:
+                  if len(tokens(candidate)&required_tokens)<2 or not original_anchors<=tokens(candidate):
+                      continue
+                  if not required_action_present(candidate,motif):
                       continue
                   new_penalty=repetition_penalty(candidate)
                   if new_penalty>old_penalty:
@@ -546,7 +560,7 @@ jobs:
               wc=word_count(value)
               low,high=(35,45) if t in short_times else (65,75)
               if wc>high:
-                  compacted=compact_generated(value,low,high,tokens(card["action"]))
+                  compacted=compact_generated(value,low,high,tokens(card["action"]),card["motif"])
                   if compacted!=value:
                       print("EDITORIAL_QC_COMPACTED",target,t,
                             "original_words",wc,"final_words",word_count(compacted))
@@ -568,6 +582,7 @@ jobs:
               duplicate=duplicate_against(actual,old_tokens,7,0.43)
               problems=[]
               if overlap<2:problems.append("off_topic")
+              if not required_action_present(value,card["motif"]):problems.append("missing_core_action")
               if household.search(value):problems.append("household_chore")
               if safety.search(value):problems.append("unsafe_scenario")
               if malformed_german.search(value):problems.append("malformed_german")
@@ -585,7 +600,7 @@ jobs:
                   problems.append("same_day_duplicate")
               if problems:
                   replacement=fallback(t)
-                  if not low<=word_count(replacement)<=high or not has_viewer_cta(replacement) or cta_kind(replacement)!=expected_cta:
+                  if not low<=word_count(replacement)<=high or not has_viewer_cta(replacement) or cta_kind(replacement)!=expected_cta or not required_action_present(replacement,card["motif"]):
                       raise SystemExit("EDITORIAL_FALLBACK_INVALID "+t)
                   slot["text"]=replacement
                   replacement_tokens=tokens(replacement)
