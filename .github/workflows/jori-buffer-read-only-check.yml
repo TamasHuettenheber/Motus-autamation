@@ -55,3 +55,5 @@ jobs:
 # E044 live Buffer precheck before production on 2026-11-29.
 
 # E044 post-schedule exact-once verification 2026-11-29.
+
+# E045 live queue precheck 2026-11-30.
