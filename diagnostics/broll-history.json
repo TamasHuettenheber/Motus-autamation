@@ -1,12 +1,6 @@
 {
   "uses": [
     {
-      "output_name": "motus-2026-11-07-2200",
-      "clip_id": "night-city-13658220",
-      "source": "https://www.pexels.com/video/people-walking-in-city-at-night-13658220/",
-      "used_at_utc": "2026-11-05T22:29:39.596683+00:00"
-    },
-    {
       "output_name": "motus-2026-11-08-1200",
       "clip_id": "city-phone-13802094",
       "source": "https://www.pexels.com/video/a-man-in-a-suit-looking-at-his-phone-while-walking-in-the-city-13802094/",
@@ -599,6 +593,12 @@
       "clip_id": "work-laptop-8479274",
       "source": "https://www.pexels.com/video/man-using-laptop-at-work-8479274/",
       "used_at_utc": "2026-11-30T22:25:48.197889+00:00"
+    },
+    {
+      "output_name": "motus-2026-12-02-1200",
+      "clip_id": "desk-thinking-5704904",
+      "source": "https://www.pexels.com/video/woman-working-on-the-desk-5704904/",
+      "used_at_utc": "2026-11-30T22:26:38.673039+00:00"
     }
   ]
 }
