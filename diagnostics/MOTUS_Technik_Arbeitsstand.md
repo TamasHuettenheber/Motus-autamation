@@ -1348,3 +1348,22 @@ Voriger Snapshot 17:50Z vor Fälligkeit. Jüngste 30 Runs abgeschlossen. Bestehe
 | 6b0ca8ddfdca5b48940c8ee6 | 2026-12-01T21:00:00.000Z | scheduled | — |
 
 #122/#123 jeweils einmal und geschlossen in jüngster Issue-Liste, acht positive MP4-Blobs direkt in published-Verzeichnis nachgewiesen; frühere Original-QC-Endabnahmen unverändert. AgentMail-Delta seit 17:45:05Z vollständig: fünf fachfremde Frantic-Meldungen bis 20:19:59Z; kein Versand, Behörden-Tagesprüfung bereits abgeschlossen. START_HIER gelesen; Fachzugänge erfolgreich. Desktop-Commander-Inventar ausschließlich Backoffice-PC/Rezeption, beide nicht benutzt; autorisierte Workstation in diesem Zugang nicht identifiziert, keine allgemeine Verbindungsaussage. D+2 02.12. vor 22:37 nicht geprüft. Scheduler-Ursache nicht neu belegt, bestehender USCHI-Prüfweg unverändert. Keine Recovery, Produktions-, Post-, Code- oder Stimmenänderung.
+
+
+## MOTUS-T-20261130-2311-NIGHT02DEC
+**Besitzer:** MOTUS – Technik & Reparatur. **Status:** D+2 ERZEUGUNGSVERZÖGERUNG / KEIN BELEGTER LAUFABBRUCH; keine akute Slotgefährdung. **checked_at_utc:** 2026-11-30T22:11:02.763433+00:00.
+Erstmals nach 22:37 MEZ D+2 (02.12.) geprüft. Exakte Issuesuche total_count=0, jüngste Issue-Liste endet mit #123; published-Verzeichnis (282 Einträge) enthält keine MP4 für 02.12., aber acht positive MP4-Blobs für D/D+1. #122/#123 jeweils einmal und geschlossen; Original-QC-Kommentare 7247569606/7263810502. Jüngster Night-Run 46385993952 (08:56:29Z, success), kein neuer Night-Run seit dem regulären Zeitpunkt; queued/in_progress je 0 vor Monitorabruf, jüngste Run-Liste auch danach abgeschlossen. Kompatible Recovery-Referenz 46385993952 / Job 141736332593, Event schedule, aktueller und Run-Ref-Workflow-Blob identisch fe2f5aa60dc8a37e541b8cc640e17bb6009b79a3. Nicht ausgelöst: erst ca. 34 Minuten nach 22:37, erster Zielslot noch über 31 Stunden entfernt, kein belegter Laufabbruch; regulären Watchdog und bisheriges Recovery-Fenster respektieren. Bei fortbestehender Lücke erneut Issue/MP4/Buffer/aktive Runs und Versionsgleichheit prüfen, nur vorhandenen kompatiblen Night-Job nutzen. Scheduler-Ursache nicht neu belegt, USCHI-Prüfweg unverändert; keine konkurrierende redaktionelle Änderung.
+Neuer regulärer Buffer-Monitor 46514749373 / Job 142187214308 meldete vor 22:37 BUFFER_GATE_SKIP no_new_due_slot. Danach einmal bestehende ausschließlich lesende Monitor-Ausführung wiederholt, identischer Run-Ref/main-Blob dcb9d6c6e33ff1b0a8015b53ea659e2aa1c3b73c; neuer Job 142221594495 completed/success, tatsächliche Marker BUFFER_GATE_TESTS_OK, BUFFER_GATE_QUERY next_regular_batch_not_in_snapshot, BUFFER_STATUS_ONE_REQUEST, BUFFER_STATUS_OK, BUFFER_STATUS_COMMIT_OK. Restkontingent 149/582/1688. Originalsnapshot 80c87ae195d3fe8c55856b2744cf6e09f79237aa zurückgelesen; keine Posts für 02.12., 8 D/D+1-Post-IDs/dueAt eindeutig, vier sent mit TikTok-Link, vier zukünftige scheduled. Kein Produktions- oder Veröffentlichungsauftrag zusätzlich gestartet.
+
+| postId | dueAt UTC | status | externalLink |
+|---|---|---|---|
+| 6b0b65ed64285fb3374728e2 | 2026-11-30T06:00:00.000Z | sent | https://tiktok.com/@motus614/video/7713840514100972839 |
+| 6b0b65f76deb644351eafb03 | 2026-11-30T11:00:00.000Z | sent | https://tiktok.com/@motus614/video/7713918279257017633 |
+| 6b0b65f464285fb337472b39 | 2026-11-30T17:30:00.000Z | sent | https://tiktok.com/@motus614/video/7714018717591555361 |
+| 6b0b65fb1a50ad405077f7c9 | 2026-11-30T21:00:00.000Z | sent | https://tiktok.com/@motus614/video/7714072939255172385 |
+| 6b0ca8e17409e3e862ba7199 | 2026-12-01T06:00:00.000Z | scheduled | — |
+| 6b0ca8b2f3fb62025672d3a0 | 2026-12-01T11:00:00.000Z | scheduled | — |
+| 6b0ca8e2f3fb62025672e902 | 2026-12-01T17:30:00.000Z | scheduled | — |
+| 6b0ca8ddfdca5b48940c8ee6 | 2026-12-01T21:00:00.000Z | scheduled | — |
+
+AgentMail-Delta seit 20:20:00Z vollständig: zwei fachfremde Frantic-Meldungen bis 22:04:36Z, kein Versand; Behörden-Tagesprüfung bereits abgeschlossen. START_HIER gelesen. Desktop-Commander-Inventar ausschließlich Backoffice-PC/Rezeption, beide nicht benutzt; autorisierte Workstation in diesem Zugang nicht identifiziert, keine allgemeine Verbindungsaussage. Fach-APIs erfolgreich. Keine Recovery, Produktions-, Post-, Code- oder Stimmenänderung.
