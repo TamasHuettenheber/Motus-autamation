@@ -1312,3 +1312,21 @@ Voriger Snapshot 06:43Z vor 12:00 MEZ; jüngste Run-Liste beendet, queued/in_pro
 | 6b0ca8ddfdca5b48940c8ee6 | 2026-12-01T21:00:00.000Z | scheduled | — |
 
 #122/#123 jeweils einmal und geschlossen in jüngster Issue-Liste; Original-QC-Kommentare 7247569606/7263810502 bestätigen vier Slots je Tag, vollständiger Tree a7a9b7334db4a38208fa8545965ce91a4449ff78 acht positive MP4-Blobs. AgentMail-Delta nach 09:46:39Z: Buffer-Wochenreport 11:13:16Z (redaktionelle Kennzahlen, nicht technischer Ausfall) und Frantic 11:36:18Z, kein Versand; Behörden-Tagesprüfung bereits abgeschlossen. START_HIER gelesen; Fachzugänge erfolgreich. Desktop-Commander-Inventar ausschließlich Backoffice-PC/Rezeption, beide nicht benutzt; autorisierte Workstation in diesem Zugang nicht identifiziert, keine allgemeine Verbindungsaussage. D+2 02.12. vor 22:37 nicht geprüft. Keine Recovery, Produktions-, Post-, Code- oder Stimmenänderung. Nächster fälliger Publikationsnachweis nach 18:30 MEZ.
+
+
+## MOTUS-T-20261130-1850-LIVE1830
+**Besitzer:** MOTUS – Technik & Reparatur. **Status:** LIVE_NACHWEIS_18:30_BESTÄTIGT. **checked_at_utc:** 2026-11-30T17:50:17.979656+00:00.
+Voriger Snapshot 11:48Z vor Fälligkeit. Jüngste 30 Runs abgeschlossen, queued/in_progress je 0 vor Abruf. Ausschließlich bestehenden read-only [Buffer-Monitor 46377689426](https://github.com/TamasHuettenheber/Motus-autamation/actions/runs/46377689426), Job 141827430353, einmal erneut ausgeführt; aktueller und Run-Ref-Workflow-Blob identisch dcb9d6c6e33ff1b0a8015b53ea659e2aa1c3b73c. Neuer Job 142056224839 completed/success, tatsächliche Marker BUFFER_GATE_TESTS_OK, BUFFER_GATE_QUERY scheduled_post_now_due, BUFFER_STATUS_ONE_REQUEST, BUFFER_STATUS_OK, BUFFER_STATUS_COMMIT_OK. Originalsnapshot 2936e594ee7b2886086c3de3647a3036e1a4ed76 zurückgelesen; acht eindeutige IDs/dueAt, drei fällige sent mit TikTok-Link, fünf zukünftige scheduled mit korrekten MP4-Quellen. 18:30-Slot sentAt 17:34:02.193Z.
+
+| postId | dueAt UTC | status | externalLink |
+|---|---|---|---|
+| 6b0b65ed64285fb3374728e2 | 2026-11-30T06:00:00.000Z | sent | https://tiktok.com/@motus614/video/7713840514100972839 |
+| 6b0b65f76deb644351eafb03 | 2026-11-30T11:00:00.000Z | sent | https://tiktok.com/@motus614/video/7713918279257017633 |
+| 6b0b65f464285fb337472b39 | 2026-11-30T17:30:00.000Z | sent | https://tiktok.com/@motus614/video/7714018717591555361 |
+| 6b0b65fb1a50ad405077f7c9 | 2026-11-30T21:00:00.000Z | scheduled | — |
+| 6b0ca8e17409e3e862ba7199 | 2026-12-01T06:00:00.000Z | scheduled | — |
+| 6b0ca8b2f3fb62025672d3a0 | 2026-12-01T11:00:00.000Z | scheduled | — |
+| 6b0ca8e2f3fb62025672e902 | 2026-12-01T17:30:00.000Z | scheduled | — |
+| 6b0ca8ddfdca5b48940c8ee6 | 2026-12-01T21:00:00.000Z | scheduled | — |
+
+#122/#123 jeweils einmal und geschlossen in jüngster Issue-Liste, Original-Abschlusskommentare 7247569606/7263810502 bestätigt. Vollständiger Git-Tree 56cb9ca8056b3b531686a420b03425f03981f3ca mit acht positiven MP4-Blobs. Regulärer Reconcile 46424891893 / Job 141869207060 success; tatsächlicher Marker 13:05:34.3911980Z NO_OPEN_MOTUS_DAY_BATCH. Kein neuer Fehler mit belegtem Korrekturbedarf. AgentMail-Delta seit dokumentiertem 11:36:18Z sechs fachfremde Frantic-Meldungen bis 17:45:04Z, keine neue relevante Antwort, kein Versand; Behörden-Tagesprüfung bereits abgeschlossen. START_HIER gelesen; Fachzugänge erfolgreich. Desktop-Commander-Inventar ausschließlich Backoffice-PC/Rezeption, beide nicht benutzt; autorisierte Workstation in diesem Zugang nicht identifiziert, keine allgemeine Verbindungsaussage. D+2 02.12. vor 22:37 nicht geprüft. Scheduler-Ursache nicht neu belegt; keine konkurrierende Technikänderung an redaktionellem Workflow. Keine Recovery, Produktions-, Post-, Code- oder Stimmenänderung. Nächster fälliger Publikationsnachweis nach 22:00 MEZ.
