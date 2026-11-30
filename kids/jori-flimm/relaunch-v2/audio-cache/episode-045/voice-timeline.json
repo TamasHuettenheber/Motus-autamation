@@ -1,0 +1,42 @@
+{
+  "items": [
+    {
+      "kind": "speech",
+      "text": "Flimms Spiegelbild zeigte nach oben. Dort hing die Treppe kopfüber an der spiegelnden Decke, obwohl Flimm ganz still neben Jori stand.",
+      "start": 0.0,
+      "end": 11.31,
+      "duration": 11.31
+    },
+    {
+      "kind": "speech",
+      "text": "Das Spiegelbild setzte einen Fuß auf die erste Stufe. Jori hob Flimm hoch, und gemeinsam folgten sie. Mit jedem Schritt drehte sich die Halle, bis oben und unten ihre Plätze tauschten. Vor ihnen teilte sich die Treppe in drei Wege. Weg A trug eine Sonne und stieg steil hinauf. Weg B trug einen Mond und führte scheinbar nach unten. Weg C trug einen Stern und drehte sich im Kreis. Die Sonnentreppe stieg im Raum nach oben, doch ihr Spiegelbild sank. Die Mondtreppe führte im Raum nach unten, aber ihr Spiegelbild stieg direkt zur hellen Deckentür. Die Sternentreppe kreiste in beiden Welten ohne Ende. Über dem Geländer glomm der Hinweis: Im Spiegel führt das Gegenteil zum Ziel.",
+      "start": 11.31,
+      "end": 65.17,
+      "duration": 53.86
+    },
+    {
+      "kind": "speech",
+      "text": "Welche Treppe erreicht die Deckentür: A die Sonnentreppe nach oben, B die Mondtreppe nach unten oder C die Sternentreppe im Kreis?",
+      "start": 65.17,
+      "end": 79.01,
+      "duration": 13.84
+    },
+    {
+      "kind": "pause",
+      "text": "",
+      "start": 79.01,
+      "end": 86.01,
+      "duration": 7.0
+    },
+    {
+      "kind": "speech",
+      "text": "Weg B, die Mondtreppe! Nur ihr Spiegelbild steigt zur Tür. Jori setzte ihren Fuß auf die blaue Mondtreppe. Die Stufen kippten sanft, und was eben unten war, wurde oben. Luma hielt das Geländer, Miro hob seine Laterne, und das Mondfüchslein sprang neben Flimm von Stufe zu Stufe. Gemeinsam erreichten sie die leuchtende Deckentür. Hinter der Tür lag eine Terrasse über den Wolken. In einem Käfig aus dunklen, stillen Gewitterwolken saß ein winziger Sternenvogel. Ein Gitterstab fehlte, trotzdem blieb der Käfig fest verschlossen. Der Vogel flüsterte: Der fehlende Stab ist näher, als ihr denkt. Wo konnte er sein?",
+      "start": 86.01,
+      "end": 138.14,
+      "duration": 52.13
+    }
+  ],
+  "duration": 138.14,
+  "provider": "Gemini TTS 3.8",
+  "speaker_id": "Sulafat"
+}
