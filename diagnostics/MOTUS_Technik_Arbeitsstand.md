@@ -1294,3 +1294,21 @@ Buffer-Monitor [46377689426](https://github.com/TamasHuettenheber/Motus-autamati
 ## MOTUS-T-20261130-1153-MAIL
 **Besitzer:** MOTUS – Technik & Reparatur. **Prüfstand:** 30.11.2026 11:53 MEZ. **Status:** Behörden-Tagesprüfung abgeschlossen; kein neuer technischer Korrekturbedarf.
 AgentMail nach letztem Tagesprüfstand 29.11. 10:35:06Z bis 30.11. 09:46:39Z vollständig gelistet (keine weitere Seite): ausschließlich fachfremde Frantic-Meldungen und bereits abgeglichene Jori-Preview-Fehler. Seit letztem Delta 08:52:55Z drei Frantic-Meldungen; keine neue Finanz-/Gewerbeamtsantwort, kein Versand. Neuer Handoff-Run 46398975548 / Job 141780180651 success, tatsächlicher Log 10:19:58Z WAIT_FOR_EVENING. Jüngste 30 Runs abgeschlossen. #122/#123 jeweils einmal und geschlossen in jüngster Issue-Liste; Original-QC-Kommentare 7247569606/7263810502 und vollständiger Tree 7970c76545afe2ba4cf2be3d3b74c2a1f6b98ba1 mit acht positiven MP4-Blobs bestätigt. Buffer-Snapshot e471e2b0b2c70d15820a543e4a4417d5dfd930e6 (checked_at_utc 2026-11-30T06:43:44.382719+00:00) unverändert zur Tabelle 0743-LIVE0700; acht eindeutige IDs/dueAt, 07:00 sent mit TikTok-Link, nächste Fälligkeit 12:00 MEZ noch nicht erreicht. Kein zusätzlicher Abruf vor Fälligkeit, keine Recovery. D+2 02.12. vor 22:37 nicht geprüft. START_HIER gelesen; Fach-APIs erfolgreich, Desktop-Commander-Inventar ausschließlich Backoffice-PC/Rezeption, beide nicht benutzt; autorisierte Workstation in diesem Zugang nicht identifiziert, keine allgemeine Verbindungsaussage. Scheduler-Ursache nicht neu belegt, bestehende Zuständigkeit/USCHI-Prüfweg unverändert. Keine Produktions-, Post-, Code- oder Stimmenänderung.
+
+
+## MOTUS-T-20261130-1249-LIVE1200
+**Besitzer:** MOTUS – Technik & Reparatur. **Status:** ERLEDIGT (fälliger Publikationsnachweis; kein Produktionsausfall).
+Voriger Snapshot 06:43Z vor 12:00 MEZ; jüngste Run-Liste beendet, queued/in_progress je 0. Bestehenden ausschließlich lesenden [Buffer-Monitor 46377689426](https://github.com/TamasHuettenheber/Motus-autamation/actions/runs/46377689426), Job 141708992584 einmal erneut ausgeführt, aktueller und Run-Ref-Workflow-Blob identisch dcb9d6c6e33ff1b0a8015b53ea659e2aa1c3b73c. Neuer Job 141827430353 completed/success, tatsächliche Marker BUFFER_GATE_TESTS_OK, BUFFER_GATE_QUERY scheduled_post_now_due, BUFFER_STATUS_ONE_REQUEST, BUFFER_STATUS_OK, BUFFER_STATUS_COMMIT_OK; Restkontingent 149/585/1691. Originalsnapshot b1df0218d8ee6a0073913a07cdf3a16d20b65afc, checked_at_utc=2026-11-30T11:48:47.290540+00:00; 12:00 MEZ sentAt=2026-11-30T11:04:34.828Z, ursprüngliche Post-ID unverändert. Acht eindeutige IDs/dueAt, sechs zukünftige scheduled mit korrekten MP4-Quellen.
+
+| postId | dueAt UTC | status | externalLink |
+|---|---|---|---|
+| 6b0b65ed64285fb3374728e2 | 2026-11-30T06:00:00.000Z | sent | https://tiktok.com/@motus614/video/7713840514100972839 |
+| 6b0b65f76deb644351eafb03 | 2026-11-30T11:00:00.000Z | sent | https://tiktok.com/@motus614/video/7713918279257017633 |
+| 6b0b65f464285fb337472b39 | 2026-11-30T17:30:00.000Z | scheduled | — |
+| 6b0b65fb1a50ad405077f7c9 | 2026-11-30T21:00:00.000Z | scheduled | — |
+| 6b0ca8e17409e3e862ba7199 | 2026-12-01T06:00:00.000Z | scheduled | — |
+| 6b0ca8b2f3fb62025672d3a0 | 2026-12-01T11:00:00.000Z | scheduled | — |
+| 6b0ca8e2f3fb62025672e902 | 2026-12-01T17:30:00.000Z | scheduled | — |
+| 6b0ca8ddfdca5b48940c8ee6 | 2026-12-01T21:00:00.000Z | scheduled | — |
+
+#122/#123 jeweils einmal und geschlossen in jüngster Issue-Liste; Original-QC-Kommentare 7247569606/7263810502 bestätigen vier Slots je Tag, vollständiger Tree a7a9b7334db4a38208fa8545965ce91a4449ff78 acht positive MP4-Blobs. AgentMail-Delta nach 09:46:39Z: Buffer-Wochenreport 11:13:16Z (redaktionelle Kennzahlen, nicht technischer Ausfall) und Frantic 11:36:18Z, kein Versand; Behörden-Tagesprüfung bereits abgeschlossen. START_HIER gelesen; Fachzugänge erfolgreich. Desktop-Commander-Inventar ausschließlich Backoffice-PC/Rezeption, beide nicht benutzt; autorisierte Workstation in diesem Zugang nicht identifiziert, keine allgemeine Verbindungsaussage. D+2 02.12. vor 22:37 nicht geprüft. Keine Recovery, Produktions-, Post-, Code- oder Stimmenänderung. Nächster fälliger Publikationsnachweis nach 18:30 MEZ.
