@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-11-30T11:48:47.290540+00:00",
+  "checked_at_utc": "2026-11-30T17:50:17.979656+00:00",
   "organization": {
     "id": "6ab500dfc949088b0ba1e58f",
     "name": "My organization"
@@ -88,15 +88,15 @@
     {
       "id": "6b0b65f464285fb337472b39",
       "text": "Ein Gespräch dreht sich nur um Probleme und niemand erwähnt, was bereits gelungen ist. Frage nach einem echten kleinen Fortschritt. Hoffnung beginnt bei überprüfbaren Verbesserungen. Fortschritt darf auch unscheinbar sein. Kennst du jemanden in dieser Lage? Teile den Beitrag mit ihm.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Home (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-11-30T17:30:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-11-30T17:34:02.193Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7714018717591555361",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-11-30-1830.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b0b65f464285fb337472b39_video.mp4"
         }
       ]
     },
