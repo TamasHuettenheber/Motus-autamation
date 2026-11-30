@@ -343,6 +343,18 @@
         "hook": "Du denkst an jemanden, dem du heute zu wenig Aufmerksamkeit geschenkt hast.",
         "action": "Nimm dir vor, morgen bewusst zuzuhören. Beziehungen wachsen durch echte Begegnungen, nicht durch perfekte Tage.",
         "motif": "zuhoeren"
+      },
+      {
+        "topic": "Freude ohne Leistungsziel",
+        "hook": "Du hast am Abend noch etwas Zeit und willst sie sofort sinnvoll nutzen.",
+        "action": "Wähle etwas, das dir einfach Freude macht. Es muss heute keinen messbaren Nutzen haben.",
+        "motif": "zweckfreie_freude"
+      },
+      {
+        "topic": "Enttäuschung zulassen",
+        "hook": "Du hattest dich auf etwas gefreut, doch der Abend ist anders gelaufen als erhofft.",
+        "action": "Benenne ehrlich, was dich enttäuscht, ohne sofort nach einem positiven Aspekt zu suchen.",
+        "motif": "enttaeuschung_zulassen"
       }
     ]
   },
@@ -550,6 +562,18 @@
       "Wenn du selbst Unterstützung brauchst, kannst du nach einer Erlaubnis fragen, ohne persönliche Einzelheiten vorwegzunehmen.",
       "Vertrauen braucht einen geschützten Raum.",
       "Eine klare Vereinbarung darüber, was privat bleibt, kann euch beiden Sicherheit geben und vermeidet spätere Missverständnisse."
+    ],
+    "zweckfreie_freude": [
+      "Du darfst einen Abend genießen, ohne daraus gleich eine neue Gewohnheit oder ein Projekt zu machen.",
+      "Wer jede freie Minute bewertet, übersieht leicht, dass Freude einen eigenen Wert hat.",
+      "Nicht jede Stunde braucht ein Ziel.",
+      "Wenn du dich für ein Lied, eine Geschichte oder ein Spiel entscheidest, musst du dabei niemandem etwas beweisen."
+    ],
+    "enttaeuschung_zulassen": [
+      "Es ist möglich, eine Enttäuschung ernst zu nehmen, ohne den ganzen Tag deshalb schlecht zu bewerten.",
+      "Wenn du ein Gefühl nicht sofort wegargumentierst, kannst du besser verstehen, was dir wirklich wichtig war.",
+      "Nicht jedes Gefühl braucht eine Lösung.",
+      "Manchmal genügt es, einen Wunsch zu benennen und dir selbst Zeit zu geben, bevor du nach einem neuen Weg suchst."
     ]
   }
 }
