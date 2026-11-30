@@ -64,9 +64,9 @@ jobs:
           assert prev['episode_number']==44 and 'Spiegelbild' in prev['cliff'] and 'Treppe' in prev['cliff']
           assert e['previous_cliffhanger']==prev['cliff']
           assert e['hook'].startswith('Flimms Spiegelbild zeigte nach oben.')
-          assert e['riddle']['type']=='mirror_reveals_hidden_trace' and e['riddle']['pause_seconds']==7
+          assert e['riddle']['type']=='mirror_opposite_path' and e['riddle']['pause_seconds']==7
           assert e['question']==e['riddle']['question'] and e['answer']=='Weg B, die Mondtreppe!'
-          assert e['clues']==['A: Mondspiegel – Vergangenheit','B: Sternspiegel – Gegenwart','C: Rankenspiegel – Verborgenes'] and e['correct']==2
+          assert e['clues']==['A: Sonne – im Spiegel abwärts','B: Mond – im Spiegel zur Tür','C: Stern – im Kreis'] and e['correct']==1
           assert e['narration'].count('[[PAUSE:7]]')==1 and e['narration'].count('[[SEGMENT]]')==2
           assert not re.search(r'\bJori\b[^.!?]{0,75}\b(?:er|ihn|ihm)\b',e['narration'],re.I)
           clean=lambda s:re.sub(r'\[\[(?:PAUSE:[0-9.]+|SEGMENT)\]\]',' ',s)
@@ -83,13 +83,13 @@ jobs:
               hashes.append(hashlib.sha256(p.read_bytes()).hexdigest())
           assert len(set(hashes))==7
           old={hashlib.sha256(p.read_bytes()).hexdigest() for d in (base/'assets').glob('episode-*-v*') if d.name!='episode-045-v1' for p in d.glob('scene-*')}
-          assert not (set(hashes)&old),'episode 044 reused an earlier scene image'
+          assert not (set(hashes)&old),'episode 045 reused an earlier scene image'
           renderer=(base/'scripts/github_followup_renderer_e045.py').read_text()
           assert "(60,210,540,898)" in renderer and "fit_wrapped_title" in renderer and "(60,270,540,box_bottom)" in renderer
           assert "MarginL,MarginR" in renderer and "2,60,180,277" in renderer
           # Concrete evidence from yesterday's successful production: same secret/model,
           # Free Tier confirmed and no billing-mode change. The TTS script enforces 22 s spacing and at most four requests.
-          status=(base.parent/'docs/production-status-2026-11-28-e043.md').read_text(encoding='utf-8')
+          status=(base.parent/'docs/production-status-2026-11-29-e044.md').read_text(encoding='utf-8')
           assert 'gemini-3.8-flash-lite-tts' in status and 'Free-Tier-Anfragen' in status
           assert 'kein Paid-Fallback' in status
           # Prevent the blue side-bar defect reported on episode 037: every source image must be full 9:16 with detailed right-edge content.
@@ -115,7 +115,7 @@ jobs:
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
             git add --sparse "$cache_dir"
             if ! git diff --cached --quiet; then
-              git commit -m 'kids: cache Sulafat audio for Jori episode 044'
+              git commit -m 'kids: cache Sulafat audio for Jori episode 045'
               git pull --rebase origin feature/jori-flimm-neustart-folge001
               git push origin HEAD:feature/jori-flimm-neustart-folge001
             fi
@@ -157,7 +157,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: Jori-Episode-044-Preview
+          name: Jori-Episode-045-Preview
           path: |
             published/jori-flimm-2026-12-05-e045-v1.mp4
             work/episode_045/
@@ -170,7 +170,7 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add --sparse published/jori-flimm-2026-12-05-e045-v1.mp4
           if ! git diff --cached --quiet; then
-            git commit -m 'kids: add validated Jori episode 044 preview'
+            git commit -m 'kids: add validated Jori episode 045 preview'
             git pull --rebase origin feature/jori-flimm-neustart-folge001
             git push origin HEAD:feature/jori-flimm-neustart-folge001
           fi
