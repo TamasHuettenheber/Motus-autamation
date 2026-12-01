@@ -146,7 +146,7 @@
         "topic": "Verärgerte Menschen verstehen",
         "hook": "Ein Kunde ist verärgert und du möchtest sofort eine Ausrede anbieten.",
         "action": "Wiederhole zuerst sein Anliegen und erkläre dann den nächsten konkreten Schritt. Zuhören schafft Vertrauen.",
-        "motif": "zuhoeren"
+        "motif": "kundenklaerung"
       },
       {
         "topic": "Termine ehrlich korrigieren",
@@ -257,6 +257,18 @@
         "hook": "Ein Familienmitglied entscheidet anders, als du es selbst getan hättest.",
         "action": "Frag nach seinen Gründen, bevor du Ratschläge gibst. Unterstützung braucht nicht immer Zustimmung.",
         "motif": "respekt"
+      },
+      {
+        "topic": "Hilfe annehmen ohne Gegenleistung",
+        "hook": "Ein Freund bietet dir Hilfe an und du überlegst sofort, wie du dich revanchieren kannst.",
+        "action": "Nimm das Angebot dankbar an, ohne gleich eine Gegenleistung zu versprechen. Freundschaft ist kein Tauschgeschäft.",
+        "motif": "hilfe_annehmen"
+      },
+      {
+        "topic": "Erinnerungen dürfen verschieden sein",
+        "hook": "Ihr erinnert euch unterschiedlich an eine gemeinsame Reise und jeder hält seine Version für richtig.",
+        "action": "Erzähle, was dir in Erinnerung geblieben ist, und lass die Sicht des anderen daneben stehen. Erlebnisse sind persönlich.",
+        "motif": "erinnerung_perspektive"
       }
     ],
     "22:00": [
@@ -574,6 +586,24 @@
       "Wenn du ein Gefühl nicht sofort wegargumentierst, kannst du besser verstehen, was dir wirklich wichtig war.",
       "Nicht jedes Gefühl braucht eine Lösung.",
       "Manchmal genügt es, einen Wunsch zu benennen und dir selbst Zeit zu geben, bevor du nach einem neuen Weg suchst."
+    ],
+    "kundenklaerung": [
+      "Notiere den entscheidenden Punkt der Beschwerde, damit bei einer Übergabe nichts verloren geht.",
+      "Nenne eine realistische Frist für deine Rückmeldung, statt eine Lösung zu versprechen, die du nicht garantieren kannst.",
+      "Eine konkrete Rückmeldung schafft Verlässlichkeit.",
+      "Wenn du das Problem nicht selbst lösen kannst, erkläre dem Kunden, wer es übernimmt und bis wann er etwas hört."
+    ],
+    "hilfe_annehmen": [
+      "Wer Hilfe annimmt, lässt einen anderen Menschen erleben, dass sein Beitrag willkommen ist.",
+      "Bedanke dich für die konkrete Unterstützung, statt schon währenddessen eine passende Gegenleistung auszurechnen.",
+      "Dankbarkeit braucht keine sofortige Gegenleistung.",
+      "Eine gute Freundschaft hält aus, dass mal der eine und mal der andere mehr Zeit oder Kraft hat."
+    ],
+    "erinnerung_perspektive": [
+      "Vielleicht habt ihr damals auf ganz verschiedene Dinge geachtet und deshalb unterschiedliche Einzelheiten behalten.",
+      "Frag nach einem Moment, den dein Gegenüber besonders schön fand, statt seine Erinnerung mit deiner zu korrigieren.",
+      "Zwei Sichtweisen dürfen nebeneinander bestehen.",
+      "Ihr müsst euch nicht auf eine gemeinsame Fassung einigen, wenn es nur darum geht, ein Erlebnis miteinander zu teilen."
     ]
   }
 }
