@@ -7,7 +7,7 @@ from PIL import Image,ImageDraw,ImageFont
 ROOT=Path.cwd();BASE=ROOT/'kids/jori-flimm/relaunch-v2'
 p=argparse.ArgumentParser();p.add_argument('--episode',type=int,required=True,choices=[46]);a=p.parse_args();n=a.episode
 ART=BASE/'assets/episode-046-v1';W=ROOT/'work/episode_046';W.mkdir(parents=True,exist_ok=True)
-SCENES={'hook':1,'story_a':2,'story_b':3,'story_c':4,'puzzle':5,'answer':6,'cliff_transition':7,'cliff':7}
+SCENES={'hook':1,'story_a':2,'story_b':3,'story_c':4,'puzzle':5,'answer':6,'cliff_transition':6,'cliff':7}
 paths=[ART/f'scene-{i:02d}.jpg' for i in range(1,8)]
 assert all(x.is_file() for x in paths);assert len({x.read_bytes() for x in paths})==7
 print('JORI_SCENE_ART_READY episode=46 unique_scenes=7')
