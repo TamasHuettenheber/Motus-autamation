@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-01T11:27:20.791393+00:00",
+  "checked_at_utc": "2026-12-01T17:43:35.467690+00:00",
   "organization": {
     "id": "6ab500dfc949088b0ba1e58f",
     "name": "My organization"
@@ -88,15 +88,15 @@
     {
       "id": "6b0ca8e2f3fb62025672e902",
       "text": "Ein Mensch in deiner Nähe redet sich selbst ständig klein. Nenne eine konkrete Stärke, die du beobachtet hast. Ehrliche Ermutigung ist mehr als pauschaler Trost. Wer aufrichtigen Dank hört, versteht besser, welche Wirkung sein Beitrag für andere hatte. Achte darauf, auch unscheinbare Tätigkeiten wahrzunehmen, und gib einem Menschen eine Rückmeldung, der sonst selten im Mittelpunkt steht. Ehrliche Würdigung stärkt das Miteinander. Für weitere alltagstaugliche Gedanken über innere Stärke: Folge MOTUS.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Remember (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-01T17:30:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-01T17:33:28.650Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7714389798319820065",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-01-1830.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b0ca8e2f3fb62025672e902_video.mp4"
         }
       ]
     },
