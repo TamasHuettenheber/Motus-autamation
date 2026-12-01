@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-11-30T22:11:02.763433+00:00",
+  "checked_at_utc": "2026-12-01T00:11:23.546231+00:00",
   "organization": {
     "id": "6ab500dfc949088b0ba1e58f",
     "name": "My organization"
@@ -10,6 +10,66 @@
     "service": "tiktok"
   },
   "posts": [
+    {
+      "id": "6b0df8115cec921a104a3244",
+      "text": "Du hast am späten Abend noch etwas Freizeit und verspürst den Drang, diese Stunden sofort sinnvoll und produktiv zu nutzen. Widerstehe diesem Leistungsdruck und wähle bewusst eine Aktivität, die dir einfach reine Freude bereitet. Das Leben verlangt nicht, dass jede einzelne Minute messbaren Nutzen bringt. Manchmal ist echte Erholung der wertvollste Beitrag zu deinem Wohlbefinden. Speichere diesen Beitrag, um dich beim nächsten Mal daran zu erinnern.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Fate (CC BY 4.0)",
+      "status": "scheduled",
+      "dueAt": "2026-12-02T21:00:00.000Z",
+      "sentAt": null,
+      "externalLink": null,
+      "channelId": "6ab5124fea19ca0bded4aa0b",
+      "assets": [
+        {
+          "mimeType": "video/mp4",
+          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-02-2200.mp4"
+        }
+      ]
+    },
+    {
+      "id": "6b0df7dd5cec921a104a16fe",
+      "text": "Eine Einladung erreicht dich, doch du brauchst heute dringend Zeit für dich. Antworte der Person freundlich und absolut klar. Wahre Nähe bedeutet eben nicht, rund um die Uhr verfügbar zu sein. Wie setzt du deine Grenzen?\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Faith (CC BY 4.0)",
+      "status": "scheduled",
+      "dueAt": "2026-12-02T17:30:00.000Z",
+      "sentAt": null,
+      "externalLink": null,
+      "channelId": "6ab5124fea19ca0bded4aa0b",
+      "assets": [
+        {
+          "mimeType": "video/mp4",
+          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-02-1830.mp4"
+        }
+      ]
+    },
+    {
+      "id": "6b0df83acc1c975dc3632637",
+      "text": "Ein Kunde ist verärgert und du möchtest sofort eine Ausrede anbieten. Wiederhole zuerst sein Anliegen und erkläre dann den nächsten konkreten Schritt. Zuhören schafft Vertrauen. Eine offene Frage und ein kurzer Moment Stille können mehr Nähe schaffen als ein gut gemeinter Rat. Gerade in angespannten Situationen kann eine ehrliche Frage zeigen, dass du den anderen ernst nimmst. Zuhören ist eine bewusste Entscheidung. Für weitere alltagstaugliche Gedanken über innere Stärke: Folge MOTUS.\n\n#motus #beziehungen #selbstrespekt #alltagspsychologie #selbstentwicklung\n\nMusik: Tanner Helland – Find You (CC BY 4.0)",
+      "status": "scheduled",
+      "dueAt": "2026-12-02T11:00:00.000Z",
+      "sentAt": null,
+      "externalLink": null,
+      "channelId": "6ab5124fea19ca0bded4aa0b",
+      "assets": [
+        {
+          "mimeType": "video/mp4",
+          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-02-1200.mp4"
+        }
+      ]
+    },
+    {
+      "id": "6b0df80acc1c975dc363092a",
+      "text": "Ein großes Vorhaben lähmt dich, weil du nur das gigantische Endergebnis siehst. Definiere sofort, woran du heute einen verlässlichen Anfang erkennst. Echte Klarheit schlägt jede hektische Beschäftigung. Teile dieses Video mit jemandem, der auch gerade einen klaren Start braucht.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – From Here (CC BY 4.0)",
+      "status": "scheduled",
+      "dueAt": "2026-12-02T06:00:00.000Z",
+      "sentAt": null,
+      "externalLink": null,
+      "channelId": "6ab5124fea19ca0bded4aa0b",
+      "assets": [
+        {
+          "mimeType": "video/mp4",
+          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-02-0700.mp4"
+        }
+      ]
+    },
     {
       "id": "6b0ca8ddfdca5b48940c8ee6",
       "text": "Zwischen all den offenen Aufgaben ist ein schöner Moment fast untergegangen. Erinnere dich bewusst an eine Begegnung, die dir gutgetan hat. Ein Tag hat mehr als eine Geschichte. Wie würdest du darauf reagieren? Schreib deine Erfahrung in die Kommentare.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Lost Islands (CC BY 4.0)",
@@ -697,66 +757,6 @@
         {
           "mimeType": "video/mp4",
           "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6afe3010c462756e9e26a0a5_video.mp4"
-        }
-      ]
-    },
-    {
-      "id": "6afe301bebd4409dc901521d",
-      "text": "Viele Ideen liegen auf dem Tisch, aber niemand übernimmt die Umsetzung. Entscheidet nach Wirkung und Aufwand und benennt eine verantwortliche Person. Ideen brauchen Handlung. Macht aus dem favorisierten Vorschlag einen klaren Test mit einem Termin und einer gemeinsamen Erfolgsmessung. Ein kurzer Probelauf zeigt schneller als eine weitere Diskussion, ob eure Annahmen in der Praxis tragen. Klare Kriterien machen Ideen überprüfbar. Wenn du das wiedererkennst, speichere dir diesen Beitrag. #motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset Musik: Tanner Helland – Crossroads (CC BY 4.0)",
-      "status": "sent",
-      "dueAt": "2026-11-20T11:00:00.000Z",
-      "sentAt": "2026-11-20T11:03:34.262Z",
-      "externalLink": "https://www.tiktok.com/@motus614/video/7710207412879297825?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-      "channelId": "6ab5124fea19ca0bded4aa0b",
-      "assets": [
-        {
-          "mimeType": "video/mp4",
-          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6afe301bebd4409dc901521d_video.mp4"
-        }
-      ]
-    },
-    {
-      "id": "6afe2fef01ba7c5e791c7e5e",
-      "text": "Dein bisheriger Erfolg fühlt sich plötzlich wie eine Pflicht zur Wiederholung an. Erlaube dir heute bewusst, wieder Anfänger zu sein, der Fehler macht. Wahres Wachstum braucht Neugier statt ständiger Selbstbestätigung. Welches neue Thema lernst du heute ohne Leistungsdruck? Schreib es in die Kommentare. #motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset Musik: Tanner Helland – Daybreak (CC BY 4.0)",
-      "status": "sent",
-      "dueAt": "2026-11-20T06:00:00.000Z",
-      "sentAt": "2026-11-20T06:01:39.449Z",
-      "externalLink": "https://www.tiktok.com/@motus614/video/7710129598423452960?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-      "channelId": "6ab5124fea19ca0bded4aa0b",
-      "assets": [
-        {
-          "mimeType": "video/mp4",
-          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6afe2fef01ba7c5e791c7e5e_video.mp4"
-        }
-      ]
-    },
-    {
-      "id": "6afd0fe5fc933ac285bb633c",
-      "text": "Eine Entscheidung lässt sich nicht mehr ändern und du spielst sie im Kopf immer neu durch. Frage nach der Lehre statt nach der nächsten Selbstanklage. Verantwortung ist keine Dauerstrafe. Schick den Gedanken jemandem, mit dem du darüber sprechen möchtest. #motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset Musik: Tanner Helland – Nevermore (CC BY 4.0)",
-      "status": "sent",
-      "dueAt": "2026-11-19T21:00:00.000Z",
-      "sentAt": "2026-11-19T21:03:33.755Z",
-      "externalLink": "https://www.tiktok.com/@motus614/video/7709990906522258720?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-      "channelId": "6ab5124fea19ca0bded4aa0b",
-      "assets": [
-        {
-          "mimeType": "video/mp4",
-          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6afd0fe5fc933ac285bb633c_video.mp4"
-        }
-      ]
-    },
-    {
-      "id": "6afd0fe339777dd13e0dd875",
-      "text": "Eine Verabredung klingt schön, aber du bist erschöpft und hast ein schlechtes Gewissen. Erkläre ehrlich deine Situation und schlage einen anderen Termin vor. Beziehungen vertragen klare Worte. Eine freundliche Grenze schützt Zeit und Vertrauen zugleich. Wer die eigenen Möglichkeiten ehrlich ausspricht, verspricht weniger, hält dafür aber mehr ein. Du darfst freundlich bleiben und trotzdem deutlich sagen, was du leisten kannst und was nicht. Wenn du das wiedererkennst, speichere dir diesen Beitrag. #motus #beziehungen #selbstrespekt #alltagspsychologie #selbstentwicklung Musik: Tanner Helland – A Memory Away (CC BY 4.0)",
-      "status": "sent",
-      "dueAt": "2026-11-19T17:30:00.000Z",
-      "sentAt": "2026-11-19T17:32:43.211Z",
-      "externalLink": "https://www.tiktok.com/@motus614/video/7709936668110769440?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-      "channelId": "6ab5124fea19ca0bded4aa0b",
-      "assets": [
-        {
-          "mimeType": "video/mp4",
-          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6afd0fe339777dd13e0dd875_video.mp4"
         }
       ]
     }
