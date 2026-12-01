@@ -1438,3 +1438,21 @@ Bestehender Buffer-Monitor 46629368616 / Job 142604501086 completed/success; tat
 | 6b0df8115cec921a104a3244 | 2026-12-02T21:00:00.000Z | scheduled | — |
 
 #123/#124 je einmal in aktueller Issue-Liste, geschlossen; Original-QC-Kommentare 7263810502/7293868914 gelesen, acht positive MP4-Blobs im published-Verzeichnis. Jüngste 30 Runs abgeschlossen, neuer Night-Run 46632153616 success; keine neue Triggerursache belegt. D+2 03.12. vor 22:37 nicht geprüft. AgentMail seit letztem dokumentiertem Delta 10:16:11Z keine weiteren Nachrichten; Behörden-Tagesprüfung bereits abgeschlossen. START_HIER gelesen; Fachzugänge erfolgreich. Desktop-Commander-Inventar ausschließlich Backoffice-PC/Rezeption offline, beide nicht benutzt. Keine allgemeine Aussage zum Workstation-Verbindungsstatus. Keine Produktions-, Post-, Code- oder Stimmenänderung; kein neuer technischer Fehler mit belegtem Korrekturbedarf. Nächster fälliger Publikationsnachweis nach 18:30 MEZ.
+
+
+## MOTUS-T-20261201-1843-LIVE1830
+**Besitzer:** MOTUS – Technik & Reparatur. **Status:** LIVE_NACHWEIS_18:30_BESTÄTIGT. **checked_at_utc:** 2026-12-01T17:43:35.467690+00:00.
+Vorheriger Snapshot 11:27Z lag vor Fälligkeit. Queued/in_progress je 0; ausschließlich bestehenden lesenden Buffer-Monitor 46629368616 / Job 142604501086 einmal erneut ausgeführt; aktueller und Run-Ref-Workflow-Blob identisch dcb9d6c6e33ff1b0a8015b53ea659e2aa1c3b73c. Neuer Job 142853889389 completed/success, tatsächliche Marker BUFFER_GATE_QUERY scheduled_post_now_due, BUFFER_STATUS_ONE_REQUEST, BUFFER_STATUS_OK, BUFFER_STATUS_COMMIT_OK; Restkontingent 149/584/1647. Originalsnapshot e1b45498f228fd184201a9d0fa67c918cfede586 zurückgelesen; 18:30-Slot sentAt 17:33:28.650Z, unveränderte ID und externer TikTok-Link. Acht eindeutige IDs/dueAt, drei fällige sent und fünf zukünftige scheduled mit richtigen MP4-Pfaden. Keine Produktions-Recovery, kein Eingriff in Beiträge.
+
+| postId | dueAt UTC | status | externalLink |
+|---|---|---|---|
+| 6b0ca8e17409e3e862ba7199 | 2026-12-01T06:00:00.000Z | sent | https://tiktok.com/@motus614/video/7714211617688259879 |
+| 6b0ca8b2f3fb62025672d3a0 | 2026-12-01T11:00:00.000Z | sent | https://tiktok.com/@motus614/video/7714289489648045351 |
+| 6b0ca8e2f3fb62025672e902 | 2026-12-01T17:30:00.000Z | sent | https://tiktok.com/@motus614/video/7714389798319820065 |
+| 6b0ca8ddfdca5b48940c8ee6 | 2026-12-01T21:00:00.000Z | scheduled | — |
+| 6b0df80acc1c975dc363092a | 2026-12-02T06:00:00.000Z | scheduled | — |
+| 6b0df83acc1c975dc3632637 | 2026-12-02T11:00:00.000Z | scheduled | — |
+| 6b0df7dd5cec921a104a16fe | 2026-12-02T17:30:00.000Z | scheduled | — |
+| 6b0df8115cec921a104a3244 | 2026-12-02T21:00:00.000Z | scheduled | — |
+
+#123/#124 je einmal in Issuesuche und direkt geschlossen; Original-QC-Kommentare 7263810502/7293868914 erneut gelesen, acht positive MP4-Blobs im published-Verzeichnis. Jüngste 30 Runs vor Monitor abgeschlossen, keine aktive Recovery. Keine neue Scheduler-Ursache belegt; bestehender USCHI-Prüfweg unverändert, keine konkurrierende redaktionelle Änderung. D+2 03.12. vor 22:37 MEZ nicht geprüft. AgentMail-Delta seit 10:16:11Z: zwei fachfremde Frantic-Meldungen bis 14:17:53Z, kein Versand; Behörden-Tagesprüfung bereits abgeschlossen. START_HIER gelesen; Fachzugänge erfolgreich. Desktop-Commander-Inventar ausschließlich Backoffice-PC/Rezeption offline; beide nicht genutzt; autorisierte Workstation über diesen Zugang nicht identifiziert, keine allgemeine Verbindungsaussage. Keine Produktions-, Post-, Code- oder Stimmenänderung. Nächster fälliger Publikationsnachweis nach 22:00 MEZ.
