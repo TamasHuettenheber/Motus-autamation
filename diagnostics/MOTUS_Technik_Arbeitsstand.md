@@ -1456,3 +1456,21 @@ Vorheriger Snapshot 11:27Z lag vor Fälligkeit. Queued/in_progress je 0; ausschl
 | 6b0df8115cec921a104a3244 | 2026-12-02T21:00:00.000Z | scheduled | — |
 
 #123/#124 je einmal in Issuesuche und direkt geschlossen; Original-QC-Kommentare 7263810502/7293868914 erneut gelesen, acht positive MP4-Blobs im published-Verzeichnis. Jüngste 30 Runs vor Monitor abgeschlossen, keine aktive Recovery. Keine neue Scheduler-Ursache belegt; bestehender USCHI-Prüfweg unverändert, keine konkurrierende redaktionelle Änderung. D+2 03.12. vor 22:37 MEZ nicht geprüft. AgentMail-Delta seit 10:16:11Z: zwei fachfremde Frantic-Meldungen bis 14:17:53Z, kein Versand; Behörden-Tagesprüfung bereits abgeschlossen. START_HIER gelesen; Fachzugänge erfolgreich. Desktop-Commander-Inventar ausschließlich Backoffice-PC/Rezeption offline; beide nicht genutzt; autorisierte Workstation über diesen Zugang nicht identifiziert, keine allgemeine Verbindungsaussage. Keine Produktions-, Post-, Code- oder Stimmenänderung. Nächster fälliger Publikationsnachweis nach 22:00 MEZ.
+
+
+## MOTUS-T-20261201-2256-LIVE2200-NIGHT03DEC
+**Besitzer:** MOTUS – Technik & Reparatur. **Status:** LIVE_NACHWEIS_22:00_BESTÄTIGT; D+2 reguläres Erzeugungsfenster läuft. **checked_at_utc:** 2026-12-01T21:56:44.765000+00:00.
+Vorheriger Snapshot 17:43Z vor Fälligkeit. Queued/in_progress je 0 vor Abruf; ausschließlich bestehenden lesenden Buffer-Monitor 46629368616 / Job 142853889389 einmal wiederholt, aktueller und Run-Ref-Workflow-Blob identisch dcb9d6c6e33ff1b0a8015b53ea659e2aa1c3b73c. Neuer Job 143025928695 completed/success, tatsächliche Marker BUFFER_GATE_TESTS_OK, BUFFER_GATE_QUERY snapshot_age_12h, BUFFER_STATUS_ONE_REQUEST, BUFFER_STATUS_OK, BUFFER_STATUS_COMMIT_OK; Restkontingent 149/583/1646. Originalsnapshot e87d0a372aeb9c50e5007f32e6fef631b39052b3 zurückgelesen; acht eindeutige Post-IDs/dueAt, vier fällige sent mit externem TikTok-Link, vier zukünftige scheduled. 22:00-Slot sentAt 21:03:28.967Z. Keine Postmutation.
+
+| postId | dueAt UTC | status | externalLink |
+|---|---|---|---|
+| 6b0ca8e17409e3e862ba7199 | 2026-12-01T06:00:00.000Z | sent | https://tiktok.com/@motus614/video/7714211617688259879 |
+| 6b0ca8b2f3fb62025672d3a0 | 2026-12-01T11:00:00.000Z | sent | https://tiktok.com/@motus614/video/7714289489648045351 |
+| 6b0ca8e2f3fb62025672e902 | 2026-12-01T17:30:00.000Z | sent | https://tiktok.com/@motus614/video/7714389798319820065 |
+| 6b0ca8ddfdca5b48940c8ee6 | 2026-12-01T21:00:00.000Z | sent | https://tiktok.com/@motus614/video/7714443967781276967 |
+| 6b0df80acc1c975dc363092a | 2026-12-02T06:00:00.000Z | scheduled | — |
+| 6b0df83acc1c975dc3632637 | 2026-12-02T11:00:00.000Z | scheduled | — |
+| 6b0df7dd5cec921a104a16fe | 2026-12-02T17:30:00.000Z | scheduled | — |
+| 6b0df8115cec921a104a3244 | 2026-12-02T21:00:00.000Z | scheduled | — |
+
+Exakte Issuesuche #123/#124 je einmal geschlossen; QC-Kommentare 7263810502/7293868914 erneut gelesen; acht positive unveränderte MP4-Blobs im published-Verzeichnis. D+2 03.12. nach 22:37 erstmals geprüft: exakte Issuesuche 0, kein MP4 und kein Buffer-Post für diesen Tag, jüngster Night-Run 46632153616 / Job 142589224255 success vor Erzeugungsfenster, kein neuer Night-Run nach 22:37 in der aktuellen Liste. Kompatible Recovery-Referenz: dieser Night-Run (Event schedule), aktueller und Run-Ref-Workflow-Blob identisch 88dd7a356eeaeef6f8f0fd61215f854a7b86288c. Erst ca. 20 Minuten nach regulärem Zeitpunkt, kein belegter Laufabbruch; bisheriges Recovery-Fenster und regulären Watchdog respektiert. Bei fortbestehender Lücke im nächsten Lauf erneut Issues/MP4/Buffer/aktive Runs und Versionsgleichheit prüfen, nur vorhandenen kompatiblen Night-Job nutzen. Scheduler-Ursache nicht neu belegt, USCHI-Bearbeitungsweg unverändert. AgentMail-Delta seit 14:17:54Z vollständig, eine fachfremde Frantic-Meldung 19:32:18Z, kein Versand; Behörden-Tagesprüfung bereits abgeschlossen. START_HIER gelesen; Desktop-Commander-Inventar ausschließlich Backoffice-PC/Rezeption offline; beide nicht genutzt. Autorisierte Workstation in diesem Zugang nicht identifiziert, keine allgemeine Verbindungsaussage. Keine Produktions-, Post-, Code- oder Stimmenänderung.
