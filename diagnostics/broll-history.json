@@ -1,12 +1,6 @@
 {
   "uses": [
     {
-      "output_name": "motus-2026-11-08-1200",
-      "clip_id": "city-phone-13802094",
-      "source": "https://www.pexels.com/video/a-man-in-a-suit-looking-at-his-phone-while-walking-in-the-city-13802094/",
-      "used_at_utc": "2026-11-07T01:02:09.420073+00:00"
-    },
-    {
       "output_name": "motus-2026-11-08-2200",
       "clip_id": "sunset-ocean-7975481",
       "source": "https://www.pexels.com/video/vertical-video-of-sunset-7975481/",
@@ -599,6 +593,12 @@
       "clip_id": "desk-thinking-5704904",
       "source": "https://www.pexels.com/video/woman-working-on-the-desk-5704904/",
       "used_at_utc": "2026-11-30T22:26:38.673039+00:00"
+    },
+    {
+      "output_name": "motus-2026-12-03-1200",
+      "clip_id": "man-thinking-8448889",
+      "source": "https://www.pexels.com/video/man-thinking-and-writing-8448889/",
+      "used_at_utc": "2026-12-01T22:30:58.181386+00:00"
     }
   ]
 }
