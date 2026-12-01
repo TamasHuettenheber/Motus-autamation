@@ -1,0 +1,42 @@
+{
+  "items": [
+    {
+      "kind": "speech",
+      "text": "Der Sternenvogel zitterte in seinem Gewitterwolkenkäfig. Genau dort, wo ein Gitterstab fehlte, leuchtete eine schmale Zickzack-Kerbe.",
+      "start": 0.0,
+      "end": 11.46,
+      "duration": 11.46
+    },
+    {
+      "kind": "speech",
+      "text": "Jori trat näher an den Käfig. Alle vorhandenen Stäbe waren dunkelviolett, blitzförmig und vollkommen still. Auf der Wolkenterrasse lagen drei Dinge. Neben dem Geländer stand ein gerader goldener Stab. Über einer Wolke zuckte ein weißer Blitz und krachte bei jedem Leuchten. In einer gläsernen Regenpfütze schwebte ein violetter Blitzsplitter. Er hatte genau dieselbe Zickzackform wie die Kerbe, doch er machte keinen Laut. Über dem Käfig erschien der Hinweis: Nur gleiche Form und gleiche Stille schließen den Kreis.",
+      "start": 11.46,
+      "end": 54.66,
+      "duration": 43.2
+    },
+    {
+      "kind": "speech",
+      "text": "Welcher Gegenstand ist der fehlende Käfigstab: A der gerade goldene Stab, B der laute weiße Blitz oder C der stille violette Blitzsplitter?",
+      "start": 54.66,
+      "end": 69.94,
+      "duration": 15.28
+    },
+    {
+      "kind": "pause",
+      "text": "",
+      "start": 69.94,
+      "end": 76.94,
+      "duration": 7.0
+    },
+    {
+      "kind": "speech",
+      "text": "C, der stille violette Blitzsplitter! Er passt zur Zickzack-Kerbe und ist genauso still wie die anderen Stäbe. Jori griff vorsichtig in die gläserne Regenpfütze. Das Wasser fühlte sich trocken an. Sie hob den violetten Blitzsplitter heraus und setzte ihn in die Lücke. Der Käfig öffnete sich wie eine Blüte. Der Sternenvogel flatterte auf Joris Schulter, und Flimm hüpfte vor Freude im Kreis. Zum Dank ließ der Sternenvogel eine leuchtende Feder fallen. Sie wurde zu einem kleinen Sternenkompass. Seine Nadel zeigte auf eine schwebende Tür aus Regen, deren Tropfen nach oben fielen. Am Türgriff lagen drei leere runde Fassungen. Welche Zeichen mussten dort hinein?",
+      "start": 76.94,
+      "end": 125.99,
+      "duration": 49.05
+    }
+  ],
+  "duration": 125.99,
+  "provider": "Gemini TTS 3.8",
+  "speaker_id": "Sulafat"
+}
