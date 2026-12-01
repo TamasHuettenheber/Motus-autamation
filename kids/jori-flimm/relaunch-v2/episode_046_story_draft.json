@@ -1,0 +1,86 @@
+{
+  "series": "Jori & Flimm",
+  "season": "Neustart",
+  "episode_number": 46,
+  "series_version": "relaunch-v2",
+  "title": "Der Blitz ohne Donner",
+  "hook": "Der Sternenvogel zitterte in seinem Gewitterwolkenkäfig. Genau dort, wo ein Gitterstab fehlte, leuchtete eine schmale Zickzack-Kerbe.",
+  "story": "Jori trat näher an den Käfig. Alle vorhandenen Stäbe waren dunkelviolett, blitzförmig und vollkommen still. Auf der Wolkenterrasse lagen drei Dinge. Neben dem Geländer stand ein gerader goldener Stab. Über einer Wolke zuckte ein weißer Blitz und krachte bei jedem Leuchten. In einer gläsernen Regenpfütze schwebte ein violetter Blitzsplitter. Er hatte genau dieselbe Zickzackform wie die Kerbe, doch er machte keinen Laut. Über dem Käfig erschien der Hinweis: Nur gleiche Form und gleiche Stille schließen den Kreis.",
+  "question": "Welcher Gegenstand ist der fehlende Käfigstab: A der gerade goldene Stab, B der laute weiße Blitz oder C der stille violette Blitzsplitter?",
+  "answer": "C, der stille violette Blitzsplitter!",
+  "after": "Er passt zur Zickzack-Kerbe und ist genauso still wie die anderen Stäbe. Jori griff vorsichtig in die gläserne Regenpfütze. Das Wasser fühlte sich trocken an. Sie hob den violetten Blitzsplitter heraus und setzte ihn in die Lücke. Der Käfig öffnete sich wie eine Blüte. Der Sternenvogel flatterte auf Joris Schulter, und Flimm hüpfte vor Freude im Kreis.",
+  "cliff": "Zum Dank ließ der Sternenvogel eine leuchtende Feder fallen. Sie wurde zu einem kleinen Sternenkompass. Seine Nadel zeigte auf eine schwebende Tür aus Regen, deren Tropfen nach oben fielen. Am Türgriff lagen drei leere runde Fassungen. Welche Zeichen mussten dort hinein?",
+  "riddle": {
+    "type": "shape_and_sound_match",
+    "question": "Welcher Gegenstand ist der fehlende Käfigstab: A der gerade goldene Stab, B der laute weiße Blitz oder C der stille violette Blitzsplitter?",
+    "answer": "C – der stille violette Blitzsplitter",
+    "evidence_in_story": "Die Käfigstäbe und die Kerbe sind violett, blitzförmig und still; nur C erfüllt Form und Stille zugleich.",
+    "pause_seconds": 7
+  },
+  "clue_mode": "match_shape_and_silence",
+  "clues": [
+    "A: Gold – gerade",
+    "B: Weiß – laut",
+    "C: Violett – zickzack und still"
+  ],
+  "correct": 2,
+  "puzzle_visual": "Ein TikTok-sicheres Rätselschild zeigt A den geraden goldenen Stab, B den lauten weißen Blitz und C den stillen violetten Blitzsplitter. Alle Texte liegen zwischen x=60 und x=540 und unterhalb y=180; rechter Bedienbereich und untere Beschriftungszone bleiben frei.",
+  "continuity": "Setzt ohne Zeitsprung am Cliffhanger von Folge 045 auf der Wolkenterrasse vor dem Gewitterwolkenkäfig ein.",
+  "narration": "Der Sternenvogel zitterte in seinem Gewitterwolkenkäfig. Genau dort, wo ein Gitterstab fehlte, leuchtete eine schmale Zickzack-Kerbe. [[SEGMENT]] Jori trat näher an den Käfig. Alle vorhandenen Stäbe waren dunkelviolett, blitzförmig und vollkommen still. Auf der Wolkenterrasse lagen drei Dinge. Neben dem Geländer stand ein gerader goldener Stab. Über einer Wolke zuckte ein weißer Blitz und krachte bei jedem Leuchten. In einer gläsernen Regenpfütze schwebte ein violetter Blitzsplitter. Er hatte genau dieselbe Zickzackform wie die Kerbe, doch er machte keinen Laut. Über dem Käfig erschien der Hinweis: Nur gleiche Form und gleiche Stille schließen den Kreis. [[SEGMENT]] Welcher Gegenstand ist der fehlende Käfigstab: A der gerade goldene Stab, B der laute weiße Blitz oder C der stille violette Blitzsplitter? [[PAUSE:7]] C, der stille violette Blitzsplitter! Er passt zur Zickzack-Kerbe und ist genauso still wie die anderen Stäbe. Jori griff vorsichtig in die gläserne Regenpfütze. Das Wasser fühlte sich trocken an. Sie hob den violetten Blitzsplitter heraus und setzte ihn in die Lücke. Der Käfig öffnete sich wie eine Blüte. Der Sternenvogel flatterte auf Joris Schulter, und Flimm hüpfte vor Freude im Kreis. Zum Dank ließ der Sternenvogel eine leuchtende Feder fallen. Sie wurde zu einem kleinen Sternenkompass. Seine Nadel zeigte auf eine schwebende Tür aus Regen, deren Tropfen nach oben fielen. Am Türgriff lagen drei leere runde Fassungen. Welche Zeichen mussten dort hinein?",
+  "narration_tts": "Der Sternenvogel zitterte in seinem Gewitterwolkenkäfig. Genau dort, wo ein Gitterstab fehlte, leuchtete eine schmale Zickzack-Kerbe. [[SEGMENT]] Jori trat näher an den Käfig. Alle vorhandenen Stäbe waren dunkelviolett, blitzförmig und vollkommen still. Auf der Wolkenterrasse lagen drei Dinge. Neben dem Geländer stand ein gerader goldener Stab. Über einer Wolke zuckte ein weißer Blitz und krachte bei jedem Leuchten. In einer gläsernen Regenpfütze schwebte ein violetter Blitzsplitter. Er hatte genau dieselbe Zickzackform wie die Kerbe, doch er machte keinen Laut. Über dem Käfig erschien der Hinweis: Nur gleiche Form und gleiche Stille schließen den Kreis. [[SEGMENT]] Welcher Gegenstand ist der fehlende Käfigstab: A der gerade goldene Stab, B der laute weiße Blitz oder C der stille violette Blitzsplitter? [[PAUSE:7]] C, der stille violette Blitzsplitter! Er passt zur Zickzack-Kerbe und ist genauso still wie die anderen Stäbe. Jori griff vorsichtig in die gläserne Regenpfütze. Das Wasser fühlte sich trocken an. Sie hob den violetten Blitzsplitter heraus und setzte ihn in die Lücke. Der Käfig öffnete sich wie eine Blüte. Der Sternenvogel flatterte auf Joris Schulter, und Flimm hüpfte vor Freude im Kreis. Zum Dank ließ der Sternenvogel eine leuchtende Feder fallen. Sie wurde zu einem kleinen Sternenkompass. Seine Nadel zeigte auf eine schwebende Tür aus Regen, deren Tropfen nach oben fielen. Am Türgriff lagen drei leere runde Fassungen. Welche Zeichen mussten dort hinein?",
+  "voice": {
+    "provider": "Gemini TTS 3.8",
+    "model": "gemini-3.8-flash-lite-tts",
+    "speaker_id": "Sulafat"
+  },
+  "tts_status": "pending_verified_free_tier",
+  "scene_briefs": [
+    "Direkter Anschluss: Sternenvogel im dunklen Gewitterwolkenkäfig; die fehlende Stelle zeigt eine violette Zickzack-Kerbe.",
+    "Jori untersucht die stillen dunkelvioletten blitzförmigen Käfigstäbe auf der Wolkenterrasse.",
+    "Drei Kandidaten: gerader goldener Geländerstab, lauter weißer Blitz, stiller violetter Blitzsplitter in gläserner Regenpfütze.",
+    "Nahaufnahme der Hinweise: Zickzack-Kerbe und stiller violetter Splitter passen exakt; der weiße Blitz kracht, Goldstab ist gerade.",
+    "Rätselszene mit drei klar getrennten Kandidaten A, B und C vor dem Käfig.",
+    "Lösung: Jori setzt den stillen violetten Blitzsplitter ein; der Käfig öffnet sich wie eine Blüte.",
+    "Cliffhanger: befreiter Sternenvogel, Sternenkompass und schwebende Regentür mit aufwärts fallenden Tropfen und drei leeren runden Fassungen."
+  ],
+  "visuals": [
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-046-v1/scene-01.jpg",
+      "scene": 1,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-046-v1/scene-02.jpg",
+      "scene": 2,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-046-v1/scene-03.jpg",
+      "scene": 3,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-046-v1/scene-04.jpg",
+      "scene": 4,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-046-v1/scene-05.jpg",
+      "scene": 5,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-046-v1/scene-06.jpg",
+      "scene": 6,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-046-v1/scene-07.jpg",
+      "scene": 7,
+      "generated": true
+    }
+  ],
+  "created_at": "2026-12-01T08:13:00+01:00",
+  "status": "STORY_AND_SEVEN_NEW_IMAGES_READY_TTS_PENDING",
+  "previous_cliffhanger": "Hinter der Tür lag eine Terrasse über den Wolken. In einem Käfig aus dunklen, stillen Gewitterwolken saß ein winziger Sternenvogel. Ein Gitterstab fehlte, trotzdem blieb der Käfig fest verschlossen. Der Vogel flüsterte: Der fehlende Stab ist näher, als ihr denkt. Wo konnte er sein?"
+}
