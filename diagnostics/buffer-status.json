@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-01T07:13:43.797126+00:00",
+  "checked_at_utc": "2026-12-01T11:27:20.791393+00:00",
   "organization": {
     "id": "6ab500dfc949088b0ba1e58f",
     "name": "My organization"
@@ -103,15 +103,15 @@
     {
       "id": "6b0ca8b2f3fb62025672d3a0",
       "text": "Eine neue Kollegin fragt dich zum dritten Mal nach demselben Arbeitsschritt und du merkst, wie deine Geduld langsam schwindet. So erkennst du sofort, welche konkrete Information noch fehlt. Teile diesen Beitrag mit jemandem, der heute Verantwortung trägt.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Familiar Roads (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-01T11:00:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-01T11:04:19.894Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7714289489648045351",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-01-1200.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b0ca8b2f3fb62025672d3a0_video.mp4"
         }
       ]
     },
