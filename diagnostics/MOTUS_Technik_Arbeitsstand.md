@@ -1392,3 +1392,21 @@ AgentMail-Delta seit 22:04:37Z: eine fachfremde Frantic-Meldung 23:14:18Z, kein 
 ## MOTUS-T-20261201-0615-DUPLIKATCHECK
 **Besitzer:** MOTUS – Technik & Reparatur. **Prüfzeit:** 01.12.2026 06:15 MEZ. **Status:** Duplikatkontrolle nach 05:00 abgeschlossen; kein neuer technischer Korrekturbedarf.
 Exakte aktuelle Issuesuche jeweils total_count=1: #123 (01.12.) und #124 (02.12.) geschlossen; Original-QC-Abschlusskommentare 7263810502/7293868914 erneut gelesen. Published-Verzeichnis enthält pro Slot genau einen positiven MP4-Blob; acht unveränderte MP4. Buffer-Nachweis weiterhin Blob ae5421614516897ef34c9c07f1432ac068d7603a, checked_at_utc=2026-12-01T00:11:23.546231+00:00; acht unterschiedliche postId und dueAt, je scheduled mit korrektem MP4-Pfad, externalLink=null; Einzelwerte siehe unmittelbar vorherigen Abschnitt. Kein Slot zum Prüfzeitpunkt fällig; keine Veröffentlichung behauptet, keine unnötige Buffer-Abfrage. Jüngster tatsächlicher Reconcile [46571686885](https://github.com/TamasHuettenheber/Motus-autamation/actions/runs/46571686885), Job 142384121075, success und NO_OPEN_MOTUS_DAY_BATCH um 03:52:41.424Z (04:52 MEZ); ein gesonderter Lauf nach 05:00 ist in der aktuellen Run-Liste noch nicht nachweisbar. Queued/in_progress jeweils 0. Scheduler-Ursache nicht neu belegt, kein Eingriff in 05:00-Kontrolle oder redaktionelle Logik. D+2 03.12. vor 22:37 nicht geprüft. AgentMail-Delta seit 23:14:19Z vollständig: vier fachfremde Frantic-Meldungen bis 02:22:19Z; kein Versand. START_HIER gelesen. Desktop-Commander-Inventar ausschließlich Backoffice-PC/Rezeption; beide nicht benutzt, kein allgemeiner Workstation-Verbindungsbefund. Nächster fälliger Publikationsnachweis nach 07:00 MEZ.
+
+
+## MOTUS-T-20261201-0814-LIVE0700
+**Besitzer:** MOTUS – Technik & Reparatur. **Status:** LIVE_NACHWEIS_07:00_BESTÄTIGT. **checked_at_utc:** 2026-12-01T07:13:43.797126+00:00.
+Voriger Snapshot 00:11Z vor Fälligkeit. Jüngste 30 Runs abgeschlossen; ausschließlich bestehenden lesenden Buffer-Monitor 46514749373 / Job 142286599809 einmal wiederholt, aktueller und Run-Ref-Workflow-Blob identisch dcb9d6c6e33ff1b0a8015b53ea659e2aa1c3b73c. Neuer Job 142467262403 completed/success; tatsächliche Logmarker BUFFER_GATE_TESTS_OK, BUFFER_GATE_QUERY scheduled_post_now_due, BUFFER_STATUS_ONE_REQUEST, BUFFER_STATUS_OK, BUFFER_STATUS_COMMIT_OK; Restkontingent 145/557/1663. Originalsnapshot 9b5d9c4b625ab08091eed5e6e3bc06dd2ae732fa zurückgelesen; acht eindeutige IDs/dueAt, erster Slot sentAt 2026-12-01T06:02:45.800Z, sieben künftige scheduled mit korrekten MP4-Quellen.
+
+| postId | dueAt UTC | status | externalLink |
+|---|---|---|---|
+| 6b0ca8e17409e3e862ba7199 | 2026-12-01T06:00:00.000Z | sent | https://tiktok.com/@motus614/video/7714211617688259879 |
+| 6b0ca8b2f3fb62025672d3a0 | 2026-12-01T11:00:00.000Z | scheduled | — |
+| 6b0ca8e2f3fb62025672e902 | 2026-12-01T17:30:00.000Z | scheduled | — |
+| 6b0ca8ddfdca5b48940c8ee6 | 2026-12-01T21:00:00.000Z | scheduled | — |
+| 6b0df80acc1c975dc363092a | 2026-12-02T06:00:00.000Z | scheduled | — |
+| 6b0df83acc1c975dc3632637 | 2026-12-02T11:00:00.000Z | scheduled | — |
+| 6b0df7dd5cec921a104a16fe | 2026-12-02T17:30:00.000Z | scheduled | — |
+| 6b0df8115cec921a104a3244 | 2026-12-02T21:00:00.000Z | scheduled | — |
+
+#123/#124 je einmal in jüngster Suche, direkt geschlossen und Original-QC-Kommentare 7263810502/7293868914 bestätigt. Published-Verzeichnis acht positive MP4-Blobs, vier je Datum. Kein neuer Night-/05:00-Kontrolllauf in vor Monitor-Abruf gelesener Run-Liste; keine neue Scheduler-Ursache belegt. D+2 03.12. vor 22:37 nicht geprüft. AgentMail-Delta seit 02:22:20Z vollständig: drei fachfremde Frantic-Meldungen bis 06:53:45Z; kein Versand, Behördenprüfung erst nach 11 Uhr. START_HIER gelesen; Fachzugänge erfolgreich. Desktop-Commander-Inventar ausschließlich Backoffice-PC/Rezeption, beide nicht benutzt; autorisierte Workstation über diesen Zugang nicht identifiziert, keine allgemeine Verbindungsaussage. Keine Produktions-, Post-, Code- oder Stimmenänderung, kein neuer technischer Korrekturbedarf. Nächster fälliger Publikationsnachweis nach 12:00 MEZ.
