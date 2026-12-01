@@ -1421,3 +1421,20 @@ AgentMail seit 06:53:46Z: zwei fachfremde Frantic-Meldungen und Jori-Fehlermeldu
 **Besitzer:** MOTUS – Technik & Reparatur. **Prüfzeit:** 01.12.2026 11:53 MEZ. **Status:** Regulärer Folgelauf idempotent nachgewiesen; Behörden-Tagesprüfung abgeschlossen.
 Neue reguläre Night-Runs 46617492553 / Job 142538274138 und 46623835285 / Job 142560247398 completed/success; tatsächliche Logausgaben 09:32:35.8925967Z und 10:10:12.7828591Z jeweils ALREADY_EXISTS 124 closed. Exakte Tagesaufträge #123/#124 je einmal in Issuesuche, acht positive MP4-Blobs im published-Verzeichnis erneut gelesen; keine aktive Recovery in jüngster Run-Liste. Keine zweite Produktion. Buffer-Snapshot weiterhin checked_at_utc=2026-12-01T07:13:43.797126+00:00 (Einzelbelege LIVE0700); acht eindeutige IDs/dueAt, erster Slot sent mit externem TikTok-Link, sieben künftige scheduled. Regulärer Monitor 46629368616 / Job 142579515631 success, tatsächliche Marker BUFFER_GATE_TESTS_OK und BUFFER_GATE_SKIP no_new_due_slot um 10:43:15Z; vor 12:00 MEZ keine weitere Statusabfrage notwendig. D+2 03.12. vor 22:37 nicht geprüft. Scheduler-Ursache nicht neu belegt, keine konkurrierende redaktionelle Änderung.
 AgentMail-Delta seit 09:06:06Z: zwei fachfremde Frantic-Meldungen bis 10:16:11Z. Behörden-Tagesprüfung seit 30.11. 10:00Z vollständig (28 Nachrichten, keine inhaltliche Finanz-/Gewerbeamtsantwort; bereits bekannter Jori-Fehler und Buffer-Wochenreport außerhalb Rolle). Kein Versand. START_HIER gelesen; aktuelles Desktop-Commander-Inventar ausschließlich Backoffice-PC/Rezeption offline; beide nicht genutzt, keine Aussage zum allgemeinen Workstation-Verbindungsstatus. Fach-APIs erfolgreich. Keine Produktions-, Post-, Code- oder Stimmenänderung. Nächster fälliger Publikationsnachweis nach 12:00 MEZ.
+
+## MOTUS-T-20261201-1253-LIVE1200
+**Besitzer:** MOTUS – Technik & Reparatur. **Status:** LIVE_NACHWEIS_12:00_BESTÄTIGT. **checked_at_utc:** 2026-12-01T11:27:20.791393+00:00.
+Bestehender Buffer-Monitor 46629368616 / Job 142604501086 completed/success; tatsächliche Logmarker BUFFER_GATE_TESTS_OK, BUFFER_GATE_QUERY scheduled_post_now_due, BUFFER_STATUS_ONE_REQUEST, BUFFER_STATUS_OK, BUFFER_STATUS_COMMIT_OK. Originalsnapshot 40d84b38b17c38d8a6480bdfc3eed69e14d9e031; 12:00-Slot sentAt 11:04:19.894Z, unveränderte ID, externer TikTok-Link. Acht eindeutige IDs/dueAt, sechs künftige scheduled mit korrekten MP4-Quellen; zwei fällige sent. Keine weitere Abfrage oder Recovery ausgelöst.
+
+| postId | dueAt UTC | status | externalLink |
+|---|---|---|---|
+| 6b0ca8e17409e3e862ba7199 | 2026-12-01T06:00:00.000Z | sent | https://tiktok.com/@motus614/video/7714211617688259879 |
+| 6b0ca8b2f3fb62025672d3a0 | 2026-12-01T11:00:00.000Z | sent | https://tiktok.com/@motus614/video/7714289489648045351 |
+| 6b0ca8e2f3fb62025672e902 | 2026-12-01T17:30:00.000Z | scheduled | — |
+| 6b0ca8ddfdca5b48940c8ee6 | 2026-12-01T21:00:00.000Z | scheduled | — |
+| 6b0df80acc1c975dc363092a | 2026-12-02T06:00:00.000Z | scheduled | — |
+| 6b0df83acc1c975dc3632637 | 2026-12-02T11:00:00.000Z | scheduled | — |
+| 6b0df7dd5cec921a104a16fe | 2026-12-02T17:30:00.000Z | scheduled | — |
+| 6b0df8115cec921a104a3244 | 2026-12-02T21:00:00.000Z | scheduled | — |
+
+#123/#124 je einmal in aktueller Issue-Liste, geschlossen; Original-QC-Kommentare 7263810502/7293868914 gelesen, acht positive MP4-Blobs im published-Verzeichnis. Jüngste 30 Runs abgeschlossen, neuer Night-Run 46632153616 success; keine neue Triggerursache belegt. D+2 03.12. vor 22:37 nicht geprüft. AgentMail seit letztem dokumentiertem Delta 10:16:11Z keine weiteren Nachrichten; Behörden-Tagesprüfung bereits abgeschlossen. START_HIER gelesen; Fachzugänge erfolgreich. Desktop-Commander-Inventar ausschließlich Backoffice-PC/Rezeption offline, beide nicht benutzt. Keine allgemeine Aussage zum Workstation-Verbindungsstatus. Keine Produktions-, Post-, Code- oder Stimmenänderung; kein neuer technischer Fehler mit belegtem Korrekturbedarf. Nächster fälliger Publikationsnachweis nach 18:30 MEZ.
