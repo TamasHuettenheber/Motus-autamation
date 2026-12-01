@@ -1367,3 +1367,23 @@ Neuer regulärer Buffer-Monitor 46514749373 / Job 142187214308 meldete vor 22:37
 | 6b0ca8ddfdca5b48940c8ee6 | 2026-12-01T21:00:00.000Z | scheduled | — |
 
 AgentMail-Delta seit 20:20:00Z vollständig: zwei fachfremde Frantic-Meldungen bis 22:04:36Z, kein Versand; Behörden-Tagesprüfung bereits abgeschlossen. START_HIER gelesen. Desktop-Commander-Inventar ausschließlich Backoffice-PC/Rezeption, beide nicht benutzt; autorisierte Workstation in diesem Zugang nicht identifiziert, keine allgemeine Verbindungsaussage. Fach-APIs erfolgreich. Keine Recovery, Produktions-, Post-, Code- oder Stimmenänderung.
+
+
+## MOTUS-T-20261201-0111-NIGHT02DEC-ABNAHME
+**Besitzer:** MOTUS – Technik & Reparatur. **Status:** VERZÖGERTE REGULÄRE ERZEUGUNG SELBSTSTÄNDIG ABGESCHLOSSEN; Scheduler-Ursache unverändert offen. **checked_at_utc:** 2026-12-01T00:11:23.546231+00:00.
+Fortsetzung 2311-NIGHT02DEC: regulärer Night-Run [46526564615](https://github.com/TamasHuettenheber/Motus-autamation/actions/runs/46526564615), event=schedule, attempt=1, start 22:23:18Z, ca. 46 Minuten nach 22:37 MEZ. Originaljob 142229037533: CREATED_DAY 2026-12-02 ISSUE 124 um 22:23:27Z, DAY_WORKFLOW_DISPATCHED 124 um 22:23:28Z. Exakte Titelsuchen 01./02.12. jeweils ein Treffer #123/#124, beide geschlossen; #124 um 22:27:21Z geschlossen, Kommentare 7293789403/7293868914. Reconcile 46527215639 / Job 142231323046 success, tatsächlicher Marker MOTUS_DAY_COMPLETE 124. Keine manuelle Produktions-Recovery, kein konkurrierender Lauf, keine neue Issue/Video/Slot-Erzeugung durch Technik. Konfigurierter 22:37-Trigger und bestehende Watchdogs unverändert; konkreter ursprünglicher Cron-Auslöser nicht nachgewiesen. Keine redaktionelle Änderung.
+Renderer 02.12. 0700/1200/1830/2200: Runs 46526635580/46526638941/46526642580/46526646309, Jobs 142229295848/142229310555/142229320174/142229334725 sämtlich success; tatsächliche Logmarker MOTUS_ALGENIB_GENERATED, AUDIO_QC_PASS, Caption QC passed, QC passed und AUDIO_TAIL_QC_PASS. Audio/Video 21.29/22.10, 34.09/34.90, 17.13/17.93, 31.09/31.90 Sekunden; je 0.800s Audio-Endreserve. Published-Verzeichnis acht positive MP4-Blobs für 01./02.12.; neue vier in Slotreihenfolge 91a798db061977a2ca9b8503815e44a84f71291c (18158496 B), c349579c57cd708c0b373c890189a39d67ce02c3 (8645064 B), 2bcaffe28cc6ce4d819b58f8740b4d77d813f266 (11203835 B), 03ac4a31951abcc4bc40245570c04ed1d3857c47 (7617742 B). Original-Logs für Qualitätsrolle verfügbar; keine zusätzliche Produktion.
+Alter Buffer-Snapshot vor Erzeugung #124. Queued/in_progress je 0 vor Abruf; ausschließlich bestehenden lesenden Monitor 46514749373 / Job 142221594495 einmal wiederholt, aktueller und Run-Ref-Workflow-Blob identisch dcb9d6c6e33ff1b0a8015b53ea659e2aa1c3b73c. Neuer Job 142286599809 success, tatsächliche Marker BUFFER_GATE_TESTS_OK, BUFFER_GATE_QUERY next_regular_batch_not_in_snapshot, BUFFER_STATUS_ONE_REQUEST, BUFFER_STATUS_OK, BUFFER_STATUS_COMMIT_OK; Restkontingent 149/562/1668. Originalsnapshot ae5421614516897ef34c9c07f1432ac068d7603a, acht eindeutige IDs/dueAt, korrekte MP4-Quellen; neue vier IDs entsprechen Renderer-Logs. Alle Slots zukünftig, daher kein Live-Veröffentlichungsbeweis behauptet.
+
+| postId | dueAt UTC | status | externalLink |
+|---|---|---|---|
+| 6b0ca8e17409e3e862ba7199 | 2026-12-01T06:00:00.000Z | scheduled | null |
+| 6b0ca8b2f3fb62025672d3a0 | 2026-12-01T11:00:00.000Z | scheduled | null |
+| 6b0ca8e2f3fb62025672e902 | 2026-12-01T17:30:00.000Z | scheduled | null |
+| 6b0ca8ddfdca5b48940c8ee6 | 2026-12-01T21:00:00.000Z | scheduled | null |
+| 6b0df80acc1c975dc363092a | 2026-12-02T06:00:00.000Z | scheduled | null |
+| 6b0df83acc1c975dc3632637 | 2026-12-02T11:00:00.000Z | scheduled | null |
+| 6b0df7dd5cec921a104a16fe | 2026-12-02T17:30:00.000Z | scheduled | null |
+| 6b0df8115cec921a104a3244 | 2026-12-02T21:00:00.000Z | scheduled | null |
+
+AgentMail-Delta seit 22:04:37Z: eine fachfremde Frantic-Meldung 23:14:18Z, kein Versand; Behördenprüfung erst nach 11 Uhr. START_HIER gelesen. Desktop-Commander-Inventar ausschließlich Backoffice-PC/Rezeption, beide nicht benutzt; autorisierte Workstation in diesem Zugang nicht identifiziert, keine allgemeine Verbindungsaussage. Fach-APIs erfolgreich. D+2 03.12. vor regulärem Erzeugungszeitpunkt nicht geprüft. Nächster fälliger Publikationsnachweis nach 07:00 MEZ; GitHub-05:00-Kontrolle unverändert. Kein neuer Fehler mit belegtem Korrekturbedarf.
