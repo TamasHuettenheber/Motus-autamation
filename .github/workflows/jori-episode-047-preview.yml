@@ -85,7 +85,7 @@ jobs:
           old={hashlib.sha256(p.read_bytes()).hexdigest() for d in (base/'assets').glob('episode-*-v*') if d.name!='episode-047-v1' for p in d.glob('scene-*')}
           assert not (set(hashes)&old),'episode 047 reused an earlier scene image'
           renderer=(base/'scripts/github_followup_renderer_e047.py').read_text()
-          assert "(60,210,540,898)" in renderer and "fit_wrapped_title" in renderer and "(60,270,540,box_bottom)" in renderer
+          assert "(60,210,540,898)" in renderer and "fit_wrapped_title" in renderer and "(60,270,540,box_bottom)" in renderer and "PFÜTZE · TROPFEN · WOLKE" in renderer and "DER REGEN STEIGT NACH OBEN" in renderer
           assert "MarginL,MarginR" in renderer and "2,60,180,277" in renderer
           # Concrete evidence from yesterday's successful production: same secret/model,
           # Free Tier confirmed and no billing-mode change. The TTS script enforces 22 s spacing and at most four requests.
@@ -230,7 +230,7 @@ jobs:
               w.setpos(round(pause['start']*w.getframerate()));s=w.readframes(round(7*w.getframerate()));assert not any(s)
           captions=(work/'captions.ass').read_text();assert 'Style: Child,DejaVu Sans,34' in captions and ',2,60,180,277,1' in captions
           renderer=(base/'scripts/github_followup_renderer_e047.py').read_text()
-          assert '(60,210,540,898)' in renderer and 'fit_wrapped_title' in renderer and '(60,270,540,box_bottom)' in renderer
+          assert '(60,210,540,898)' in renderer and 'fit_wrapped_title' in renderer and '(60,270,540,box_bottom)' in renderer and 'PFÜTZE · TROPFEN · WOLKE' in renderer and 'DER REGEN STEIGT NACH OBEN' in renderer
           def sec(x):h,m,s=x.split(':');return int(h)*3600+int(m)*60+float(s)
           rows=[x for x in captions.splitlines() if x.startswith('Dialogue:')]
           for row in rows:
