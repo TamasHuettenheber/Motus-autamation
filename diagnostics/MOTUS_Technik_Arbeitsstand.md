@@ -1511,3 +1511,21 @@ AgentMail-Delta seit 19:32:19Z leer, Behörden-Tagesprüfung abgeschlossen, kein
 Aktuelle Issuesuche seit 29.11. enthält #124 (02.12.) und #125 (03.12.) jeweils genau einmal; beide direkt geschlossen, Originalkommentare 7293868914/7327992545 MOTUS_DAY_COMPLETE. Published-Verzeichnis pro Datum/Slot genau ein positiver MP4-Blob, unverändert gegenüber NIGHT03DEC-ABNAHME. Original-Buffer-Snapshot e2dca1146a1d35c42ff1e32c115df1a1c5a6a603, checked_at_utc=2026-12-01T22:35:06.948589+00:00: acht eindeutige Post-IDs und dueAt für D/D+1, alle scheduled mit korrekten MP4-Quellen, externalLink=null; Einzelwerte siehe NIGHT03DEC-ABNAHME. Noch kein Slot fällig, daher keine erneute Buffer-Abfrage und kein Veröffentlichungsnachweis behauptet.
 Aktuelle 30 Runs abgeschlossen, queued/in_progress je 0. Jüngster Reconcile 46760714318 success (01.12.22:31:57Z gestartet); separater regulärer 05:00-Lauf am 02.12. in dieser Run-Liste noch nicht nachweisbar. Keine Änderung der Kontrolle oder des Night-Workflows (Blob 88dd7a356eeaeef6f8f0fd61215f854a7b86288c). Wiederkehrende Scheduler-Verzögerung weiterhin ohne belegte interne Codeursache, USCHI-Bearbeitungsweg unverändert. D+2 04.12. vor 22:37 nicht geprüft. Keine Recovery oder Postmutation.
 AgentMail-Delta seit 01.12.19:32:19Z vollständig: sechs fachfremde Frantic-Meldungen bis 02.12.03:53:37Z, kein Versand; Behördenprüfung nach 11 Uhr. START_HIER gelesen. Desktop-Commander-Inventar ausschließlich Backoffice-PC/Rezeption offline, beide nicht benutzt; autorisierte Workstation in diesem Inventar nicht identifiziert, keine allgemeine Verbindungsaussage. Fach-APIs erfolgreich. Nächste fällige Prüfung nach 07:00 MEZ.
+
+
+## MOTUS-T-20261202-0807-LIVE0700
+**Besitzer:** MOTUS – Technik & Reparatur. **Status:** LIVE_NACHWEIS_07:00_BESTÄTIGT. **checked_at_utc:** 2026-12-02T07:07:23.210594+00:00.
+Vorheriger Snapshot vor Fälligkeit. Queued/in_progress je 0 unmittelbar vor Eingriff; ausschließlich bestehenden lesenden Buffer-Monitor 46629368616 / Job 143050130637 einmal wiederholt, aktueller und Run-Ref-Workflow-Blob identisch dcb9d6c6e33ff1b0a8015b53ea659e2aa1c3b73c. Neuer Job 143284611137 completed/success; tatsächliche Logmarker BUFFER_GATE_TESTS_OK, BUFFER_GATE_QUERY snapshot_age_12h, BUFFER_STATUS_ONE_REQUEST, BUFFER_STATUS_OK, BUFFER_STATUS_COMMIT_OK; Restkontingent 149/562/1625. Originalsnapshot 81b861f6ec9693ea0ae284ec38ba06bb210064b5 zurückgelesen; acht eindeutige IDs/dueAt für D/D+1, 07:00-Slot sentAt 2026-12-02T06:02:36.407Z, unveränderte ID mit externem TikTok-Link. Sieben künftige scheduled mit passenden MP4-Pfaden.
+
+| postId | dueAt UTC | status | externalLink |
+|---|---|---|---|
+| 6b0df80acc1c975dc363092a | 2026-12-02T06:00:00.000Z | sent | https://tiktok.com/@motus614/video/7714582705530244385 |
+| 6b0df83acc1c975dc3632637 | 2026-12-02T11:00:00.000Z | scheduled | — |
+| 6b0df7dd5cec921a104a16fe | 2026-12-02T17:30:00.000Z | scheduled | — |
+| 6b0df8115cec921a104a3244 | 2026-12-02T21:00:00.000Z | scheduled | — |
+| 6b0f4adc5cc14d2c86a152ec | 2026-12-03T06:00:00.000Z | scheduled | — |
+| 6b0f4acd4d8d8b8a733f0fc9 | 2026-12-03T11:00:00.000Z | scheduled | — |
+| 6b0f4acd4d8d8b8a733f0f68 | 2026-12-03T17:30:00.000Z | scheduled | — |
+| 6b0f4acd4d8d8b8a733f0f8e | 2026-12-03T21:00:00.000Z | scheduled | — |
+
+#124/#125 je einmal in Issuesuche, direkt geschlossen; Original-QC-Kommentare 7293868914/7327992545 bestätigt, acht positive MP4-Blobs unverändert. Separate reguläre 05:00-Ausführung weiterhin nicht in aktueller Run-Liste nachweisbar; Duplikatabgleich bereits 05:27 dokumentiert, kein neuer Codeursachenbeleg, USCHI-Prüfweg unverändert. Night-Workflow unverändert 88dd7a356eeaeef6f8f0fd61215f854a7b86288c. D+2 04.12. vor 22:37 nicht geprüft. AgentMail-Delta seit 03:53:38Z: eine fachfremde Frantic-Meldung 05:54:18Z, kein Versand; Behördenprüfung nach 11 Uhr. START_HIER gelesen. Desktop-Commander-Inventar ausschließlich Backoffice-PC/Rezeption offline; beide nicht benutzt, keine allgemeine Workstation-Verbindungsaussage. Fach-APIs erfolgreich. Keine Produktions-, Post-, Code- oder Stimmenänderung. Nächster fälliger Publikationsnachweis nach 12:00 MEZ.
