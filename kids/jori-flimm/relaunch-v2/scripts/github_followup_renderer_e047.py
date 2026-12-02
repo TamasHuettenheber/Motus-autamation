@@ -69,7 +69,7 @@ def draw_scene(section):
  if section=='puzzle':
   # Puzzle and clues begin below TikTok's top navigation and end at x=540.
   d.rounded_rectangle((60,210,540,898),radius=26,fill=(13,32,56,244),outline=(246,211,127,255),width=4)
-  d.multiline_text((300,247),'WELCHE ZEICHENFOLGE PASST\\nVON UNTEN NACH OBEN?',font=font(17),anchor='mm',align='center',spacing=3,fill='#fff2c9')
+  d.multiline_text((300,247),'WELCHE ZEICHENFOLGE PASST\nVON UNTEN NACH OBEN?',font=font(17),anchor='mm',align='center',spacing=3,fill='#fff2c9')
   d.rounded_rectangle((76,279,524,355),radius=16,fill=(52,37,83,252),outline=(246,211,127,255),width=3)
   d.text((300,303),'HINWEIS:',font=font(15),anchor='mm',fill='#fff2c9')
   d.text((300,330),'DER REGEN STEIGT NACH OBEN',font=font(16),anchor='mm',fill='white')
