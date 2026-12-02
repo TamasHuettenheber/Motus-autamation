@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-02T07:07:23.210594+00:00",
+  "checked_at_utc": "2026-12-02T11:15:36.207399+00:00",
   "organization": {
     "id": "6ab500dfc949088b0ba1e58f",
     "name": "My organization"
@@ -103,15 +103,15 @@
     {
       "id": "6b0df83acc1c975dc3632637",
       "text": "Ein Kunde ist verärgert und du möchtest sofort eine Ausrede anbieten. Wiederhole zuerst sein Anliegen und erkläre dann den nächsten konkreten Schritt. Zuhören schafft Vertrauen. Eine offene Frage und ein kurzer Moment Stille können mehr Nähe schaffen als ein gut gemeinter Rat. Gerade in angespannten Situationen kann eine ehrliche Frage zeigen, dass du den anderen ernst nimmst. Zuhören ist eine bewusste Entscheidung. Für weitere alltagstaugliche Gedanken über innere Stärke: Folge MOTUS.\n\n#motus #beziehungen #selbstrespekt #alltagspsychologie #selbstentwicklung\n\nMusik: Tanner Helland – Find You (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-02T11:00:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-02T11:03:32.065Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7714660455662341409",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-02-1200.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b0df83acc1c975dc3632637_video.mp4"
         }
       ]
     },
