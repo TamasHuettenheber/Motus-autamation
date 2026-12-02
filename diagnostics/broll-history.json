@@ -1,12 +1,6 @@
 {
   "uses": [
     {
-      "output_name": "motus-2026-11-09-0700",
-      "clip_id": "morning-writing-8085706",
-      "source": "https://www.pexels.com/video/a-person-writing-in-a-notebook-8085706/",
-      "used_at_utc": "2026-11-07T22:46:52.696300+00:00"
-    },
-    {
       "output_name": "motus-2026-11-09-2200",
       "clip_id": "train-window-36620147",
       "source": "https://www.pexels.com/video/scenic-views-through-train-window-36620147/",
@@ -599,6 +593,12 @@
       "clip_id": "happy-journal-6951182",
       "source": "https://www.pexels.com/video/happy-woman-writing-in-journal-6951182/",
       "used_at_utc": "2026-12-01T22:31:22.581450+00:00"
+    },
+    {
+      "output_name": "motus-2026-12-04-0700",
+      "clip_id": "work-laptop-8479274",
+      "source": "https://www.pexels.com/video/man-using-laptop-at-work-8479274/",
+      "used_at_utc": "2026-12-02T22:59:18.827150+00:00"
     }
   ]
 }
