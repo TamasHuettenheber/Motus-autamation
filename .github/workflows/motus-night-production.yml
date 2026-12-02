@@ -548,6 +548,9 @@ jobs:
                       continue
                   choices.append((new_penalty,abs(word_count(candidate)-(low+high)//2),i,candidate))
               return min(choices)[3] if choices else value
+          def repair_known_german(value):
+              # #125: narrow singular adjective agreement repair; preserves wording and word count.
+              return re.sub(r"\b(deine|meine|seine|ihre|unsere|eure) echten Enttäuschung\b",r"\1 echte Enttäuschung",value,flags=re.IGNORECASE)
           # Known malformed generated construction, observed in the 20 Nov day issue.
           # A deterministic guard prevents the same nonsensical German from passing QC.
           malformed_german=re.compile(r"(?i)\b(?:charakter\s+deklarierten\s+wesenszüge|deklarierten\s+wesenszüge|ungespitzt\s+zuzustimmen)\b")
@@ -557,6 +560,11 @@ jobs:
           current_day_tokens=[]
           for slot in slots:
               t=slot["time"]; value=str(slot.get("text","")).strip()
+              repaired=repair_known_german(value)
+              if repaired!=value:
+                  print("EDITORIAL_GRAMMAR_REPAIRED",target,t,"adjective_agreement")
+                  value=repaired
+                  slot["text"]=value
               card=editorial_today[t]
               expected=tokens(card["hook"]+" "+card["action"])
               actual=tokens(value)
