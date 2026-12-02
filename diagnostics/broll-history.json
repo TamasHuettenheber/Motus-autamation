@@ -1,12 +1,6 @@
 {
   "uses": [
     {
-      "output_name": "motus-2026-11-09-1200",
-      "clip_id": "forest-walk-5838174",
-      "source": "https://www.pexels.com/video/vertical-video-of-a-woman-walking-alone-through-the-forest-5838174/",
-      "used_at_utc": "2026-11-07T22:47:39.377122+00:00"
-    },
-    {
       "output_name": "motus-2026-11-10-0700",
       "clip_id": "sunrise-sea-18303443",
       "source": "https://www.pexels.com/video/sunrise-over-the-sea-vertical-video-18303443/",
@@ -599,6 +593,12 @@
       "clip_id": "journal-7260657",
       "source": "https://www.pexels.com/video/a-woman-writing-on-a-journal-7260657/",
       "used_at_utc": "2026-12-02T22:59:39.520118+00:00"
+    },
+    {
+      "output_name": "motus-2026-12-04-1200",
+      "clip_id": "office-thinking-8873099",
+      "source": "https://www.pexels.com/video/a-businesswoman-working-at-an-office-8873099/",
+      "used_at_utc": "2026-12-02T22:59:54.284044+00:00"
     }
   ]
 }
