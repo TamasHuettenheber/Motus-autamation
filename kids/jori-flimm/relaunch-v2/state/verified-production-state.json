@@ -1,27 +1,27 @@
 {
   "series": "Jori & Flimm",
   "branch": "feature/jori-flimm-neustart-folge001",
-  "updated_at": "2026-12-01T08:44:00+01:00",
-  "latest_fully_qc_episode": 46,
-  "latest_scheduled_episode": 46,
-  "next_episode_number": 47,
-  "latest_title": "Der Blitz ohne Donner",
-  "next_continuity_anchor": "Zum Dank ließ der Sternenvogel eine leuchtende Feder fallen. Sie wurde zu einem kleinen Sternenkompass. Seine Nadel zeigte auf eine schwebende Tür aus Regen, deren Tropfen nach oben fielen. Am Türgriff lagen drei leere runde Fassungen. Welche Zeichen mussten dort hinein?",
-  "video_path": "published/jori-flimm-2026-12-06-e046-v1.mp4",
+  "updated_at": "2026-12-02T08:58:00+01:00",
+  "latest_fully_qc_episode": 47,
+  "latest_scheduled_episode": 47,
+  "next_episode_number": 48,
+  "latest_title": "Die Zeichen der Regentür",
+  "next_continuity_anchor": "Hinter der Regentür lag ein Garten, in dem silberne Bäche in den Himmel flossen. Drei gläserne Brücken führten zu einem fernen Turm im Morgenlicht. Auf der ersten glühte eine Sonne, auf der zweiten ein Mond und auf der dritten eine Feder. Der Sternenkompass drehte sich wild und blieb stehen. Doch seine Nadel zeigte genau zwischen zwei Brücken. Welche war die richtige?",
+  "video_path": "published/jori-flimm-2026-12-07-e047-v1.mp4",
   "buffer": {
-    "post_id": "6b0e7a37ea667602cb9b3eca",
+    "post_id": "6b0fcf21587c7033f5a78044",
     "status": "scheduled",
     "channel": "@jori.flimm",
     "channel_id": "6ad948ea778b240e2f839607",
-    "due_at": "2026-12-06T13:00:00.000Z",
-    "local_time": "2026-12-06T14:00:00+01:00"
+    "due_at": "2026-12-07T13:00:00.000Z",
+    "local_time": "2026-12-07T14:00:00+01:00"
   },
   "evidence": {
-    "queue_precheck_run_id": 46596227569,
-    "preview_run_id": 46599531388,
-    "final_qc_run_id": 46599531388,
-    "release_run_id": 46600332407,
-    "postcheck_run_id": 46600675444
+    "queue_precheck_run_id": 46831240496,
+    "preview_run_id": 46835691059,
+    "final_qc_run_id": 46835691059,
+    "release_run_id": 46836659136,
+    "postcheck_run_id": 46836913900
   },
   "warning": "Do not infer the next episode from reset series-state.json or episode-ledger.json; use this verified state plus GitHub MP4s, Action logs and live Buffer evidence."
 }
