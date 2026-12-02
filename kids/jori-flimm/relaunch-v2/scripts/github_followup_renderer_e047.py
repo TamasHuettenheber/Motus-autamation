@@ -89,7 +89,7 @@ def draw_scene(section):
   d.text((300,797),'A, B ODER C?',font=font(26),anchor='mm',fill='#fff2c9')
  if section=='answer':
   d.rounded_rectangle((60,270,540,350),radius=20,fill=(16,37,62,224),outline=(246,211,127,255),width=3)
-  d.text((300,310),'BLITZSPLITTER C!',font=font(28),anchor='mm',fill='white')
+  d.text((300,310),'REIHENFOLGE B!',font=font(28),anchor='mm',fill='white')
  return Image.alpha_composite(im.convert('RGBA'),ov).convert('RGB')
 for section in SCENES:draw_scene(section).save(W/f'{section}.png')
 def sentence_intervals(item):
@@ -101,11 +101,11 @@ def sentence_intervals(item):
  return out
 pre=items[:pause_index];post=items[pause_index+1:];assert len(pre)==3 and len(post)==1
 story_intervals=sentence_intervals(pre[1])
-story_b_start=next(a for a,b,txt in story_intervals if txt.startswith('Auf der Wolkenterrasse'))
-story_c_start=next(a for a,b,txt in story_intervals if txt.startswith('In einer gläsernen Regenpfütze'))
+story_b_start=next(a for a,b,txt in story_intervals if txt.startswith('Daraus löste sich'))
+story_c_start=next(a for a,b,txt in story_intervals if txt.startswith('Neben dem Griff lagen'))
 post_intervals=sentence_intervals(post[0])
-transition_start=next(a for a,b,txt in post_intervals if txt.startswith('Jori griff vorsichtig'))
-cliff_start=next(a for a,b,txt in post_intervals if txt.startswith('Zum Dank ließ'))
+transition_start=next(a for a,b,txt in post_intervals if txt.startswith('Jori setzte unten'))
+cliff_start=next(a for a,b,txt in post_intervals if txt.startswith('Hinter der Regentür'))
 segments=[('hook',pre[0]['duration']),('story_a',story_b_start-pre[1]['start']),('story_b',story_c_start-story_b_start),('story_c',pre[1]['end']-story_c_start),
  ('puzzle',pre[2]['duration']+pause['duration']),('answer',transition_start-post[0]['start']),
  ('cliff_transition',cliff_start-transition_start),('cliff',post[0]['end']-cliff_start)]
