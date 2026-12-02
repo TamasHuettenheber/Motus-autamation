@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-01T22:35:06.948589+00:00",
+  "checked_at_utc": "2026-12-02T07:07:23.210594+00:00",
   "organization": {
     "id": "6ab500dfc949088b0ba1e58f",
     "name": "My organization"
@@ -118,15 +118,15 @@
     {
       "id": "6b0df80acc1c975dc363092a",
       "text": "Ein großes Vorhaben lähmt dich, weil du nur das gigantische Endergebnis siehst. Definiere sofort, woran du heute einen verlässlichen Anfang erkennst. Echte Klarheit schlägt jede hektische Beschäftigung. Teile dieses Video mit jemandem, der auch gerade einen klaren Start braucht.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – From Here (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-02T06:00:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-02T06:02:36.407Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7714582705530244385",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-02-0700.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b0df80acc1c975dc363092a_video.mp4"
         }
       ]
     },
