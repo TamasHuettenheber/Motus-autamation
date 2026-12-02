@@ -1,0 +1,86 @@
+{
+  "series": "Jori & Flimm",
+  "season": "Neustart",
+  "episode_number": 47,
+  "series_version": "relaunch-v2",
+  "title": "Die Zeichen der Regentür",
+  "hook": "Vor Jori schwebte die Tür aus Regen. Ihre Tropfen fielen nach oben, und im goldenen Griff warteten drei leere runde Fassungen.",
+  "story": "Der Sternenkompass leuchtete auf. Unten am Türrahmen sammelte sich eine silberne Pfütze. Daraus löste sich ein einzelner Tropfen, stieg durch die Luft und verschwand oben in einer violetten Wolke. Neben dem Griff lagen drei runde Zeichen: eine Pfütze, ein Tropfen und eine Wolke. Die drei Fassungen standen übereinander. Über ihnen erschien der Hinweis: Folge dem Weg des Regens von unten nach oben.",
+  "question": "In welcher Reihenfolge gehören die Zeichen von unten nach oben in den Griff: A Wolke, Tropfen, Pfütze, B Pfütze, Tropfen, Wolke oder C Tropfen, Wolke, Pfütze?",
+  "answer": "B, Pfütze, Tropfen, Wolke!",
+  "after": "Genau so wandert der Regen an dieser Tür nach oben. Jori setzte unten die Pfütze ein, in die Mitte den Tropfen und oben die Wolke. Alle drei Zeichen leuchteten violett. Das Regenwasser teilte sich wie ein Vorhang, und die Tür schwang lautlos auf. Flimm hüpfte hindurch, während der Sternenvogel jubelnd über ihnen kreiste.",
+  "cliff": "Hinter der Regentür lag ein Garten, in dem silberne Bäche in den Himmel flossen. Drei gläserne Brücken führten zu einem fernen Turm im Morgenlicht. Auf der ersten glühte eine Sonne, auf der zweiten ein Mond und auf der dritten eine Feder. Der Sternenkompass drehte sich wild und blieb stehen. Doch seine Nadel zeigte genau zwischen zwei Brücken. Welche war die richtige?",
+  "riddle": {
+    "type": "upward_sequence",
+    "question": "In welcher Reihenfolge gehören die Zeichen von unten nach oben in den Griff: A Wolke, Tropfen, Pfütze, B Pfütze, Tropfen, Wolke oder C Tropfen, Wolke, Pfütze?",
+    "answer": "B – Pfütze, Tropfen, Wolke",
+    "evidence_in_story": "Der Regen steigt sichtbar von der Pfütze über den einzelnen Tropfen bis in die Wolke; die Fassungen sind von unten nach oben angeordnet.",
+    "pause_seconds": 7
+  },
+  "clue_mode": "follow_upward_rain_path",
+  "clues": [
+    "A: Wolke – Tropfen – Pfütze",
+    "B: Pfütze – Tropfen – Wolke",
+    "C: Tropfen – Wolke – Pfütze"
+  ],
+  "correct": 1,
+  "puzzle_visual": "Ein TikTok-sicheres Rätselschild zeigt die drei Reihenfolgen A, B und C. Alle Texte liegen zwischen x=60 und x=540 und unterhalb y=180; rechter Bedienbereich und untere Beschriftungszone bleiben frei.",
+  "continuity": "Setzt ohne Zeitsprung am Cliffhanger von Folge 046 vor der schwebenden Regentür mit drei leeren runden Fassungen ein.",
+  "voice": {
+    "provider": "Gemini TTS 3.8",
+    "model": "gemini-3.8-flash-lite-tts",
+    "speaker_id": "Sulafat"
+  },
+  "tts_status": "pending_verified_free_tier",
+  "scene_briefs": [
+    "Direkter Anschluss: Jori und Flimm vor der schwebenden Regentür; drei leere runde Fassungen im goldenen Griff.",
+    "Der Regenweg wird sichtbar: silberne Pfütze unten, einzelner Tropfen in der Mitte, violette Wolke oben.",
+    "Drei runde Zeichen liegen bereit: Pfütze, Tropfen und Wolke; Jori untersucht ihre Reihenfolge.",
+    "Nahaufnahme der drei übereinanderliegenden Fassungen und des aufwärts steigenden Regens.",
+    "Rätselszene mit drei klar getrennten Reihenfolgen A, B und C vor der Regentür.",
+    "Lösung: Jori setzt Pfütze, Tropfen und Wolke von unten nach oben ein; die Regentür öffnet sich.",
+    "Cliffhanger: umgekehrter Regengarten und drei gläserne Brücken mit Sonne, Mond und Feder zum Morgenturm."
+  ],
+  "visuals": [
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-047-v1/scene-01.jpg",
+      "scene": 1,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-047-v1/scene-02.jpg",
+      "scene": 2,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-047-v1/scene-03.jpg",
+      "scene": 3,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-047-v1/scene-04.jpg",
+      "scene": 4,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-047-v1/scene-05.jpg",
+      "scene": 5,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-047-v1/scene-06.jpg",
+      "scene": 6,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-047-v1/scene-07.jpg",
+      "scene": 7,
+      "generated": true
+    }
+  ],
+  "created_at": "2026-12-02T08:18:00+01:00",
+  "status": "STORY_AND_SEVEN_NEW_IMAGES_READY_TTS_PENDING",
+  "previous_cliffhanger": "Zum Dank ließ der Sternenvogel eine leuchtende Feder fallen. Sie wurde zu einem kleinen Sternenkompass. Seine Nadel zeigte auf eine schwebende Tür aus Regen, deren Tropfen nach oben fielen. Am Türgriff lagen drei leere runde Fassungen. Welche Zeichen mussten dort hinein?",
+  "narration": "Vor Jori schwebte die Tür aus Regen. Ihre Tropfen fielen nach oben, und im goldenen Griff warteten drei leere runde Fassungen. [[SEGMENT]] Der Sternenkompass leuchtete auf. Unten am Türrahmen sammelte sich eine silberne Pfütze. Daraus löste sich ein einzelner Tropfen, stieg durch die Luft und verschwand oben in einer violetten Wolke. Neben dem Griff lagen drei runde Zeichen: eine Pfütze, ein Tropfen und eine Wolke. Die drei Fassungen standen übereinander. Über ihnen erschien der Hinweis: Folge dem Weg des Regens von unten nach oben. [[SEGMENT]] In welcher Reihenfolge gehören die Zeichen von unten nach oben in den Griff: A Wolke, Tropfen, Pfütze, B Pfütze, Tropfen, Wolke oder C Tropfen, Wolke, Pfütze? [[PAUSE:7]] B, Pfütze, Tropfen, Wolke! Genau so wandert der Regen an dieser Tür nach oben. Jori setzte unten die Pfütze ein, in die Mitte den Tropfen und oben die Wolke. Alle drei Zeichen leuchteten violett. Das Regenwasser teilte sich wie ein Vorhang, und die Tür schwang lautlos auf. Flimm hüpfte hindurch, während der Sternenvogel jubelnd über ihnen kreiste. Hinter der Regentür lag ein Garten, in dem silberne Bäche in den Himmel flossen. Drei gläserne Brücken führten zu einem fernen Turm im Morgenlicht. Auf der ersten glühte eine Sonne, auf der zweiten ein Mond und auf der dritten eine Feder. Der Sternenkompass drehte sich wild und blieb stehen. Doch seine Nadel zeigte genau zwischen zwei Brücken. Welche war die richtige?",
+  "narration_tts": "Vor Jori schwebte die Tür aus Regen. Ihre Tropfen fielen nach oben, und im goldenen Griff warteten drei leere runde Fassungen. [[SEGMENT]] Der Sternenkompass leuchtete auf. Unten am Türrahmen sammelte sich eine silberne Pfütze. Daraus löste sich ein einzelner Tropfen, stieg durch die Luft und verschwand oben in einer violetten Wolke. Neben dem Griff lagen drei runde Zeichen: eine Pfütze, ein Tropfen und eine Wolke. Die drei Fassungen standen übereinander. Über ihnen erschien der Hinweis: Folge dem Weg des Regens von unten nach oben. [[SEGMENT]] In welcher Reihenfolge gehören die Zeichen von unten nach oben in den Griff: A Wolke, Tropfen, Pfütze, B Pfütze, Tropfen, Wolke oder C Tropfen, Wolke, Pfütze? [[PAUSE:7]] B, Pfütze, Tropfen, Wolke! Genau so wandert der Regen an dieser Tür nach oben. Jori setzte unten die Pfütze ein, in die Mitte den Tropfen und oben die Wolke. Alle drei Zeichen leuchteten violett. Das Regenwasser teilte sich wie ein Vorhang, und die Tür schwang lautlos auf. Flimm hüpfte hindurch, während der Sternenvogel jubelnd über ihnen kreiste. Hinter der Regentür lag ein Garten, in dem silberne Bäche in den Himmel flossen. Drei gläserne Brücken führten zu einem fernen Turm im Morgenlicht. Auf der ersten glühte eine Sonne, auf der zweiten ein Mond und auf der dritten eine Feder. Der Sternenkompass drehte sich wild und blieb stehen. Doch seine Nadel zeigte genau zwischen zwei Brücken. Welche war die richtige?"
+}
