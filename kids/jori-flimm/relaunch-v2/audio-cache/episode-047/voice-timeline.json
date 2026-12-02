@@ -1,0 +1,42 @@
+{
+  "items": [
+    {
+      "kind": "speech",
+      "text": "Vor Jori schwebte die Tür aus Regen. Ihre Tropfen fielen nach oben, und im goldenen Griff warteten drei leere runde Fassungen.",
+      "start": 0.0,
+      "end": 11.99,
+      "duration": 11.99
+    },
+    {
+      "kind": "speech",
+      "text": "Der Sternenkompass leuchtete auf. Unten am Türrahmen sammelte sich eine silberne Pfütze. Daraus löste sich ein einzelner Tropfen, stieg durch die Luft und verschwand oben in einer violetten Wolke. Neben dem Griff lagen drei runde Zeichen: eine Pfütze, ein Tropfen und eine Wolke. Die drei Fassungen standen übereinander. Über ihnen erschien der Hinweis: Folge dem Weg des Regens von unten nach oben.",
+      "start": 11.99,
+      "end": 46.62,
+      "duration": 34.63
+    },
+    {
+      "kind": "speech",
+      "text": "In welcher Reihenfolge gehören die Zeichen von unten nach oben in den Griff: A Wolke, Tropfen, Pfütze, B Pfütze, Tropfen, Wolke oder C Tropfen, Wolke, Pfütze?",
+      "start": 46.62,
+      "end": 64.78,
+      "duration": 18.16
+    },
+    {
+      "kind": "pause",
+      "text": "",
+      "start": 64.78,
+      "end": 71.78,
+      "duration": 7.0
+    },
+    {
+      "kind": "speech",
+      "text": "B, Pfütze, Tropfen, Wolke! Genau so wandert der Regen an dieser Tür nach oben. Jori setzte unten die Pfütze ein, in die Mitte den Tropfen und oben die Wolke. Alle drei Zeichen leuchteten violett. Das Regenwasser teilte sich wie ein Vorhang, und die Tür schwang lautlos auf. Flimm hüpfte hindurch, während der Sternenvogel jubelnd über ihnen kreiste. Hinter der Regentür lag ein Garten, in dem silberne Bäche in den Himmel flossen. Drei gläserne Brücken führten zu einem fernen Turm im Morgenlicht. Auf der ersten glühte eine Sonne, auf der zweiten ein Mond und auf der dritten eine Feder. Der Sternenkompass drehte sich wild und blieb stehen. Doch seine Nadel zeigte genau zwischen zwei Brücken. Welche war die richtige?",
+      "start": 71.78,
+      "end": 128.74,
+      "duration": 56.96
+    }
+  ],
+  "duration": 128.74,
+  "provider": "Gemini TTS 3.8",
+  "speaker_id": "Sulafat"
+}
