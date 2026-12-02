@@ -61,7 +61,7 @@ jobs:
           e=json.loads((base/'episode_047_story_draft.json').read_text(encoding='utf-8'))
           prev=json.loads((base/'episode_046_story_draft.json').read_text(encoding='utf-8'))
           assert e['episode_number']==47 and e['title']=='Die Zeichen der Regentür'
-          assert prev['episode_number']==46 and 'Regentür' in prev['cliff'] and 'Fassungen' in prev['cliff']
+          assert prev['episode_number']==46 and 'Tür aus Regen' in prev['cliff'] and 'Fassungen' in prev['cliff']
           assert e['previous_cliffhanger']==prev['cliff']
           assert e['hook'].startswith('Vor Jori schwebte die Tür aus Regen')
           assert e['riddle']['type']=='upward_sequence' and e['riddle']['pause_seconds']==7
@@ -217,7 +217,7 @@ jobs:
           assert e['previous_cliffhanger']==prev['cliff']
           assert e['episode_number']==47 and e['title']=='Die Zeichen der Regentür'
           assert e['hook'].startswith('Vor Jori schwebte die Tür aus Regen')
-          assert 'Regentür' in prev['cliff'] and 'Fassungen' in prev['cliff']
+          assert 'Tür aus Regen' in prev['cliff'] and 'Fassungen' in prev['cliff']
           assert not re.search(r'\bJori\b[^.!?]{0,75}\b(?:er|ihn|ihm)\b',e['narration'],re.I)
           paths=[Path(v['path']) for v in e['visuals']];assert len(paths)==7
           hashes=[hashlib.sha256(p.read_bytes()).hexdigest() for p in paths];assert len(set(hashes))==7
