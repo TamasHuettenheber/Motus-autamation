@@ -1,12 +1,6 @@
 {
   "uses": [
     {
-      "output_name": "motus-2026-11-10-0700",
-      "clip_id": "sunrise-sea-18303443",
-      "source": "https://www.pexels.com/video/sunrise-over-the-sea-vertical-video-18303443/",
-      "used_at_utc": "2026-11-08T23:20:39.371222+00:00"
-    },
-    {
       "output_name": "motus-2026-11-10-2200",
       "clip_id": "night-city-13658220",
       "source": "https://www.pexels.com/video/people-walking-in-city-at-night-13658220/",
@@ -599,6 +593,12 @@
       "clip_id": "office-thinking-8873099",
       "source": "https://www.pexels.com/video/a-businesswoman-working-at-an-office-8873099/",
       "used_at_utc": "2026-12-02T22:59:54.284044+00:00"
+    },
+    {
+      "output_name": "motus-2026-12-05-2200",
+      "clip_id": "night-walk-4121893",
+      "source": "https://www.pexels.com/video/a-person-walking-in-the-street-at-night-4121893/",
+      "used_at_utc": "2026-12-03T22:46:29.101255+00:00"
     }
   ]
 }
