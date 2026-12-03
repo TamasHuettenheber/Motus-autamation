@@ -1,0 +1,86 @@
+{
+  "series": "Jori & Flimm",
+  "season": "Neustart",
+  "episode_number": 48,
+  "series_version": "relaunch-v2",
+  "title": "Die Brücke zwischen Sonne und Mond",
+  "hook": "Vor Jori lagen drei gläserne Brücken: Sonne, Mond und Feder. Der Sternenkompass zeigte genau zwischen zwei Wegen.",
+  "story": "Kaum trat Jori näher, glitten die Brücken lautlos über die Wolken. Links blieb die Sonnenbrücke, rechts die Mondbrücke, und dazwischen schob sich die Federbrücke. Über dem Geländer leuchtete ein Hinweis: Suche den Weg zwischen Tag und Nacht. Der Sternenkompass beruhigte sich. Seine Nadel zeigte nun genau auf die Brücke in der Mitte. Flimm stupste die schimmernde Feder an ihrem Eingang, und sie glühte hell auf.",
+  "question": "Welche Brücke führt zum Turm: A Sonne, B Mond oder C Feder?",
+  "answer": "C, die Federbrücke!",
+  "after": "Sie liegt zwischen Sonne und Mond, genau wie der Hinweis sagt. Jori betrat die Federbrücke. Unter jedem Schritt leuchtete eine goldene Feder auf. Flimm hüpfte neben ihr her, und der Sternenvogel flog voraus. Am anderen Ende öffnete sich der Turm wie eine Blüte im Morgenlicht.",
+  "cliff": "Im Turm schwebten drei Glocken: eine rote, eine blaue und eine goldene. Keine bewegte sich, doch von der kopfüber hängenden blauen Glocke liefen lautlose Ringe durch die Luft. Darunter erschienen drei Dinge: eine Feder, ein Stein und eine Windspirale. Was musste die Glocke berühren, damit ihr Klang hörbar wurde?",
+  "riddle": {
+    "type": "middle_bridge",
+    "question": "Welche Brücke führt zum Turm: A Sonne, B Mond oder C Feder?",
+    "answer": "C – Feder",
+    "evidence_in_story": "Nach dem lautlosen Verschieben liegt die Federbrücke sichtbar genau zwischen der Sonnenbrücke und der Mondbrücke. Der Hinweis nennt den Weg zwischen Tag und Nacht, und der Kompass zeigt auf die mittlere Brücke.",
+    "pause_seconds": 7
+  },
+  "clue_mode": "choose_bridge_between_day_and_night",
+  "clues": [
+    "A: Sonne",
+    "B: Mond",
+    "C: Feder"
+  ],
+  "correct": 2,
+  "puzzle_visual": "Ein TikTok-sicheres Rätselschild zeigt die drei Brücken A Sonne, B Mond und C Feder. Alle Texte liegen zwischen x=60 und x=540 und unterhalb y=180; rechter Bedienbereich und untere Beschriftungszone bleiben frei.",
+  "continuity": "Setzt ohne Zeitsprung am Cliffhanger von Folge 047 im umgekehrten Regengarten vor den drei gläsernen Brücken zum Morgenturm ein.",
+  "voice": {
+    "provider": "Gemini TTS 3.8",
+    "model": "gemini-3.8-flash-lite-tts",
+    "speaker_id": "Sulafat"
+  },
+  "tts_status": "pending_verified_free_tier",
+  "scene_briefs": [
+    "Direkter Anschluss: Jori und Flimm im umgekehrten Regengarten vor drei gläsernen Brücken zum Morgenturm.",
+    "Die Brücken ordnen sich sichtbar neu: Sonne links, Feder in der Mitte, Mond rechts.",
+    "Der Sternenkompass zeigt genau auf die mittlere Federbrücke.",
+    "Eine leuchtende Feder schwebt sichtbar zwischen Sonne und Mond und bestätigt den Hinweis.",
+    "Rätselszene mit drei klar getrennten Antworten A Sonne, B Mond und C Feder.",
+    "Lösung: Jori betritt die Federbrücke; goldene Federn leuchten unter ihren Schritten.",
+    "Cliffhanger: im Morgenturm schweben rote, blaue und goldene Glocken; die blaue hängt kopfüber und sendet lautlose Ringe."
+  ],
+  "visuals": [
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-048-v1/scene-01.jpg",
+      "scene": 1,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-048-v1/scene-02.jpg",
+      "scene": 2,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-048-v1/scene-03.jpg",
+      "scene": 3,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-048-v1/scene-04.jpg",
+      "scene": 4,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-048-v1/scene-05.jpg",
+      "scene": 5,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-048-v1/scene-06.jpg",
+      "scene": 6,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-048-v1/scene-07.jpg",
+      "scene": 7,
+      "generated": true
+    }
+  ],
+  "created_at": "2026-12-03T08:30:00+01:00",
+  "status": "STORY_AND_SEVEN_NEW_IMAGES_READY_TTS_PENDING",
+  "previous_cliffhanger": "Hinter der Regentür lag ein Garten, in dem silberne Bäche in den Himmel flossen. Drei gläserne Brücken führten zu einem fernen Turm im Morgenlicht. Auf der ersten glühte eine Sonne, auf der zweiten ein Mond und auf der dritten eine Feder. Der Sternenkompass drehte sich wild und blieb stehen. Doch seine Nadel zeigte genau zwischen zwei Brücken. Welche war die richtige?",
+  "narration": "Vor Jori lagen drei gläserne Brücken: Sonne, Mond und Feder. Der Sternenkompass zeigte genau zwischen zwei Wegen. [[SEGMENT]] Kaum trat Jori näher, glitten die Brücken lautlos über die Wolken. Links blieb die Sonnenbrücke, rechts die Mondbrücke, und dazwischen schob sich die Federbrücke. Über dem Geländer leuchtete ein Hinweis: Suche den Weg zwischen Tag und Nacht. Der Sternenkompass beruhigte sich. Seine Nadel zeigte nun genau auf die Brücke in der Mitte. Flimm stupste die schimmernde Feder an ihrem Eingang, und sie glühte hell auf. [[SEGMENT]] Welche Brücke führt zum Turm: A Sonne, B Mond oder C Feder? [[PAUSE:7]] C, die Federbrücke! Sie liegt zwischen Sonne und Mond, genau wie der Hinweis sagt. Jori betrat die Federbrücke. Unter jedem Schritt leuchtete eine goldene Feder auf. Flimm hüpfte neben ihr her, und der Sternenvogel flog voraus. Am anderen Ende öffnete sich der Turm wie eine Blüte im Morgenlicht. Im Turm schwebten drei Glocken: eine rote, eine blaue und eine goldene. Keine bewegte sich, doch von der kopfüber hängenden blauen Glocke liefen lautlose Ringe durch die Luft. Darunter erschienen drei Dinge: eine Feder, ein Stein und eine Windspirale. Was musste die Glocke berühren, damit ihr Klang hörbar wurde?",
+  "narration_tts": "Vor Jori lagen drei gläserne Brücken: Sonne, Mond und Feder. Der Sternenkompass zeigte genau zwischen zwei Wegen. [[SEGMENT]] Kaum trat Jori näher, glitten die Brücken lautlos über die Wolken. Links blieb die Sonnenbrücke, rechts die Mondbrücke, und dazwischen schob sich die Federbrücke. Über dem Geländer leuchtete ein Hinweis: Suche den Weg zwischen Tag und Nacht. Der Sternenkompass beruhigte sich. Seine Nadel zeigte nun genau auf die Brücke in der Mitte. Flimm stupste die schimmernde Feder an ihrem Eingang, und sie glühte hell auf. [[SEGMENT]] Welche Brücke führt zum Turm: A Sonne, B Mond oder C Feder? [[PAUSE:7]] C, die Federbrücke! Sie liegt zwischen Sonne und Mond, genau wie der Hinweis sagt. Jori betrat die Federbrücke. Unter jedem Schritt leuchtete eine goldene Feder auf. Flimm hüpfte neben ihr her, und der Sternenvogel flog voraus. Am anderen Ende öffnete sich der Turm wie eine Blüte im Morgenlicht. Im Turm schwebten drei Glocken: eine rote, eine blaue und eine goldene. Keine bewegte sich, doch von der kopfüber hängenden blauen Glocke liefen lautlose Ringe durch die Luft. Darunter erschienen drei Dinge: eine Feder, ein Stein und eine Windspirale. Was musste die Glocke berühren, damit ihr Klang hörbar wurde?"
+}
