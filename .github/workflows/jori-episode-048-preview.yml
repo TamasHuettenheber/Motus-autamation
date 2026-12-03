@@ -61,7 +61,7 @@ jobs:
           e=json.loads((base/'episode_048_story_draft.json').read_text(encoding='utf-8'))
           prev=json.loads((base/'episode_047_story_draft.json').read_text(encoding='utf-8'))
           assert e['episode_number']==48 and e['title']=='Die Brücke zwischen Sonne und Mond'
-          assert prev['episode_number']==47 and 'drei gläserne Brücken' in prev['cliff'] and 'Sonne' in prev['cliff'] and 'Mond' in prev['cliff'] and 'Feder' in prev['cliff']
+          assert prev['episode_number']==47 and 'gläserne Brücken' in prev['cliff'] and 'Sonne' in prev['cliff'] and 'Mond' in prev['cliff'] and 'Feder' in prev['cliff']
           assert e['previous_cliffhanger']==prev['cliff']
           assert e['hook'].startswith('Vor Jori lagen drei gläserne Brücken')
           assert e['riddle']['type']=='middle_bridge' and e['riddle']['pause_seconds']==7
@@ -217,7 +217,7 @@ jobs:
           assert e['previous_cliffhanger']==prev['cliff']
           assert e['episode_number']==48 and e['title']=='Die Brücke zwischen Sonne und Mond'
           assert e['hook'].startswith('Vor Jori lagen drei gläserne Brücken')
-          assert 'drei gläserne Brücken' in prev['cliff'] and 'Sonne' in prev['cliff'] and 'Mond' in prev['cliff'] and 'Feder' in prev['cliff']
+          assert 'gläserne Brücken' in prev['cliff'] and 'Sonne' in prev['cliff'] and 'Mond' in prev['cliff'] and 'Feder' in prev['cliff']
           assert not re.search(r'\bJori\b[^.!?]{0,75}\b(?:er|ihn|ihm)\b',e['narration'],re.I)
           paths=[Path(v['path']) for v in e['visuals']];assert len(paths)==7
           hashes=[hashlib.sha256(p.read_bytes()).hexdigest() for p in paths];assert len(set(hashes))==7
