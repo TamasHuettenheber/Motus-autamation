@@ -1,12 +1,6 @@
 {
   "uses": [
     {
-      "output_name": "motus-2026-11-10-2200",
-      "clip_id": "night-city-13658220",
-      "source": "https://www.pexels.com/video/people-walking-in-city-at-night-13658220/",
-      "used_at_utc": "2026-11-08T23:20:46.373524+00:00"
-    },
-    {
       "output_name": "motus-2026-11-10-1200",
       "clip_id": "rain-window-32661246",
       "source": "https://www.pexels.com/video/rainy-window-view-with-drops-on-glass-32661246/",
@@ -599,6 +593,12 @@
       "clip_id": "night-walk-4121893",
       "source": "https://www.pexels.com/video/a-person-walking-in-the-street-at-night-4121893/",
       "used_at_utc": "2026-12-03T22:46:29.101255+00:00"
+    },
+    {
+      "output_name": "motus-2026-12-05-1830",
+      "clip_id": "friends-cafe-talk-5359021",
+      "source": "https://www.pexels.com/video/man-at-a-coffee-bar-talking-to-his-friend-5359021/",
+      "used_at_utc": "2026-12-03T22:46:47.089463+00:00"
     }
   ]
 }
