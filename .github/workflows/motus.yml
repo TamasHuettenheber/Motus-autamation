@@ -209,7 +209,12 @@ jobs:
           # Naming another person's strengths is a spoken supportive interaction (#123).
           support_scene=(output.endswith('-1830') and re.search(r'(?<![a-z])(?:mensch in deiner naehe|nahestehend\w*\s+mensch|freund\w*|familienmitglied)(?![a-z])',text) is not None
                          and re.search(r'(?<![a-z])(?:nenne|benenne)\s+[^.!?]{0,80}\b(?:staerke|anerkennung|lob)\w*\b',text) is not None)
-          conversation_scene=conversation_scene or support_scene
+          # #126: accepting a friend's offered help is an interaction, not city walking.
+          help_accept_scene=(output.endswith('-1830') and social_scene
+                             and re.search(r'\b(?:hilfe|unterstuetzung)\b',text) is not None
+                             and re.search(r'\b(?:biet\w*|angebot\w*)\b',text) is not None
+                             and re.search(r'\b(?:nimm|annehm\w*|revanchier\w*|gegenleistung)\b',text) is not None)
+          conversation_scene=conversation_scene or support_scene or help_accept_scene
           # For evening detachment from work, illustrate the recovery action rather
           # than the workplace that the speaker is trying to leave behind.
           off_work_scene=(output.endswith('-2200')
