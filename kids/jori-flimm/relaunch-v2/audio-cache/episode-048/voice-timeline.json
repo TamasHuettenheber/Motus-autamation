@@ -1,0 +1,42 @@
+{
+  "items": [
+    {
+      "kind": "speech",
+      "text": "Vor Jori lagen drei gläserne Brücken: Sonne, Mond und Feder. Der Sternenkompass zeigte genau zwischen zwei Wegen.",
+      "start": 0.0,
+      "end": 12.48,
+      "duration": 12.48
+    },
+    {
+      "kind": "speech",
+      "text": "Kaum trat Jori näher, glitten die Brücken lautlos über die Wolken. Links blieb die Sonnenbrücke, rechts die Mondbrücke, und dazwischen schob sich die Federbrücke. Über dem Geländer leuchtete ein Hinweis: Suche den Weg zwischen Tag und Nacht. Der Sternenkompass beruhigte sich. Seine Nadel zeigte nun genau auf die Brücke in der Mitte. Flimm stupste die schimmernde Feder an ihrem Eingang, und sie glühte hell auf.",
+      "start": 12.48,
+      "end": 47.11,
+      "duration": 34.63
+    },
+    {
+      "kind": "speech",
+      "text": "Welche Brücke führt zum Turm: A Sonne, B Mond oder C Feder?",
+      "start": 47.11,
+      "end": 56.76,
+      "duration": 9.65
+    },
+    {
+      "kind": "pause",
+      "text": "",
+      "start": 56.76,
+      "end": 63.76,
+      "duration": 7.0
+    },
+    {
+      "kind": "speech",
+      "text": "C, die Federbrücke! Sie liegt zwischen Sonne und Mond, genau wie der Hinweis sagt. Jori betrat die Federbrücke. Unter jedem Schritt leuchtete eine goldene Feder auf. Flimm hüpfte neben ihr her, und der Sternenvogel flog voraus. Am anderen Ende öffnete sich der Turm wie eine Blüte im Morgenlicht. Im Turm schwebten drei Glocken: eine rote, eine blaue und eine goldene. Keine bewegte sich, doch von der kopfüber hängenden blauen Glocke liefen lautlose Ringe durch die Luft. Darunter erschienen drei Dinge: eine Feder, ein Stein und eine Windspirale. Was musste die Glocke berühren, damit ihr Klang hörbar wurde?",
+      "start": 63.76,
+      "end": 111.07,
+      "duration": 47.31
+    }
+  ],
+  "duration": 111.07,
+  "provider": "Gemini TTS 3.8",
+  "speaker_id": "Sulafat"
+}
