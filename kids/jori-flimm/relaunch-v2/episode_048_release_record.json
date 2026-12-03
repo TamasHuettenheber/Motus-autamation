@@ -35,5 +35,7 @@
   "buffer_due_at": "2026-12-08T13:00:00.000Z",
   "buffer_local_time": "2026-12-08T14:00:00+01:00",
   "buffer_release_run_id": 47059163030,
-  "buffer_external_link": null
+  "buffer_external_link": null,
+  "buffer_postcheck_run_id": 47059387044,
+  "buffer_postcheck_verified_exactly_once": true
 }

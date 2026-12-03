@@ -1,27 +1,27 @@
 {
   "series": "Jori & Flimm",
   "branch": "feature/jori-flimm-neustart-folge001",
-  "updated_at": "2026-12-02T08:58:00+01:00",
-  "latest_fully_qc_episode": 47,
-  "latest_scheduled_episode": 47,
-  "next_episode_number": 48,
-  "latest_title": "Die Zeichen der Regentür",
-  "next_continuity_anchor": "Hinter der Regentür lag ein Garten, in dem silberne Bäche in den Himmel flossen. Drei gläserne Brücken führten zu einem fernen Turm im Morgenlicht. Auf der ersten glühte eine Sonne, auf der zweiten ein Mond und auf der dritten eine Feder. Der Sternenkompass drehte sich wild und blieb stehen. Doch seine Nadel zeigte genau zwischen zwei Brücken. Welche war die richtige?",
-  "video_path": "published/jori-flimm-2026-12-07-e047-v1.mp4",
+  "updated_at": "2026-12-03T08:40:00+01:00",
+  "latest_fully_qc_episode": 48,
+  "latest_scheduled_episode": 48,
+  "next_episode_number": 49,
+  "latest_title": "Die Brücke zwischen Sonne und Mond",
+  "next_continuity_anchor": "Im Turm schwebten drei Glocken: eine rote, eine blaue und eine goldene. Keine bewegte sich, doch von der kopfüber hängenden blauen Glocke liefen lautlose Ringe durch die Luft. Darunter erschienen drei Dinge: eine Feder, ein Stein und eine Windspirale. Was musste die Glocke berühren, damit ihr Klang hörbar wurde?",
+  "video_path": "published/jori-flimm-2026-12-08-e048-v1.mp4",
   "buffer": {
-    "post_id": "6b0fcf21587c7033f5a78044",
+    "post_id": "6b111bed5b599d9ceabcc0e2",
     "status": "scheduled",
     "channel": "@jori.flimm",
     "channel_id": "6ad948ea778b240e2f839607",
-    "due_at": "2026-12-07T13:00:00.000Z",
-    "local_time": "2026-12-07T14:00:00+01:00"
+    "due_at": "2026-12-08T13:00:00.000Z",
+    "local_time": "2026-12-08T14:00:00+01:00"
   },
   "evidence": {
-    "queue_precheck_run_id": 46831240496,
-    "preview_run_id": 46835691059,
-    "final_qc_run_id": 46835691059,
-    "release_run_id": 46836659136,
-    "postcheck_run_id": 46836913900
+    "queue_precheck_run_id": 47055511131,
+    "preview_run_id": 47057974415,
+    "final_qc_run_id": 47057974415,
+    "release_run_id": 47059163030,
+    "postcheck_run_id": 47059387044
   },
   "warning": "Do not infer the next episode from reset series-state.json or episode-ledger.json; use this verified state plus GitHub MP4s, Action logs and live Buffer evidence."
 }
