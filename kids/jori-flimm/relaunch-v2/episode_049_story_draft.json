@@ -1,0 +1,58 @@
+{
+  "series": "Jori & Flimm",
+  "season": "Neustart",
+  "episode_number": 49,
+  "series_version": "relaunch-v2",
+  "title": "Die Glocke, die der Wind weckte",
+  "hook": "Im Morgenturm schwebten drei Glocken über Jori. Die blaue hing kopfüber und malte lautlose Ringe in die Luft.",
+  "story": "Unter ihr warteten eine Feder, ein Stein und eine Windspirale. Die Feder tanzte vorbei, ohne die Glocke zu bewegen. Der Stein lag schwer und still. Doch die Windspirale drehte sich genau wie die Ringe unter der Glocke. Als Jori die Hand näherte, flatterten ihre Schalenden und Flimms Flügel vibrierten.",
+  "question": "Was musste die blaue Glocke berühren: A die Feder, B den Stein oder C die Windspirale?",
+  "answer": "C, die Windspirale!",
+  "after": "Nur der Wind konnte in die kopfüber hängende Glocke strömen und sie von innen bewegen. Jori führte die Windspirale vorsichtig nach oben. Sofort drehte sich die blaue Glocke aufrecht und sang einen hellen Ton. Die rote und die goldene Glocke antworteten. Ihre drei Töne flochten sich zu einer Wendeltreppe aus Licht. Jori stieg hinauf, Flimm hüpfte neben ihr, und der Sternenvogel flog funkelnd voraus.",
+  "cliff": "Oben wartete ein rundes Fenster mit vier leuchtenden Scheiben: Schneeflocke, Regentropfen, Herbstblatt und Sonnenstrahl. Der Sternenkompass in Joris Hand glühte gleichzeitig eisblau und warmgolden. Welche Scheibe konnte zwei Gegensätze zugleich tragen?",
+  "riddle": {
+    "type": "wind_wakes_bell",
+    "question": "Was musste die blaue Glocke berühren: A die Feder, B den Stein oder C die Windspirale?",
+    "answer": "C – Windspirale",
+    "evidence_in_story": "Feder und Stein bleiben ohne Wirkung. Nur die Windspirale bewegt sich wie die lautlosen Ringe und lässt Schalenden sowie Flimms Flügel flattern; Wind kann in die kopfüber hängende Glocke strömen und sie von innen bewegen.",
+    "pause_seconds": 7
+  },
+  "clue_mode": "match_moving_air_to_silent_sound_rings",
+  "clues": [
+    "A: Feder",
+    "B: Stein",
+    "C: Windspirale"
+  ],
+  "correct": 2,
+  "puzzle_visual": "Ein TikTok-sicheres Rätselschild zeigt Feder, Stein und Windspirale. Frage, Hinweis und alle Optionen liegen vollständig zwischen x=60 und x=540 und unterhalb y=180; rechter Bedienbereich und untere Beschriftungszone bleiben frei.",
+  "continuity": "Setzt ohne Zeitsprung am Glocken-Cliffhanger von Folge 048 im Morgenturm ein.",
+  "voice": {
+    "provider": "Gemini TTS 3.8",
+    "model": "gemini-3.8-flash-lite-tts",
+    "speaker_id": "Sulafat"
+  },
+  "tts_status": "pending_verified_free_tier",
+  "scene_briefs": [
+    "Direkter Anschluss: Jori und Flimm unter drei schwebenden Glocken; die blaue hängt kopfüber und sendet lautlose Ringe.",
+    "Feder driftet wirkungslos vorbei, Stein bleibt schwer liegen, Windspirale bewegt die Luft.",
+    "Joris Schalenden und Flimms Flügel reagieren sichtbar auf den Wind; die Ringform bestätigt den Hinweis.",
+    "Rätselszene mit drei klar getrennten Antworten Feder, Stein und Windspirale.",
+    "Lösung: Windspirale strömt in die blaue Glocke; sie dreht sich aufrecht und klingt.",
+    "Drei Glockentöne verweben sich zu einer leuchtenden Wendeltreppe; Sternenvogel fliegt voraus.",
+    "Cliffhanger: vier Jahreszeiten-Scheiben und ein gleichzeitig kalt und warm leuchtender Sternenkompass."
+  ],
+  "visuals": [
+    {"path": "kids/jori-flimm/relaunch-v2/assets/episode-049-v1/scene-01.jpg", "scene": 1, "generated": true},
+    {"path": "kids/jori-flimm/relaunch-v2/assets/episode-049-v1/scene-02.jpg", "scene": 2, "generated": true},
+    {"path": "kids/jori-flimm/relaunch-v2/assets/episode-049-v1/scene-03.jpg", "scene": 3, "generated": true},
+    {"path": "kids/jori-flimm/relaunch-v2/assets/episode-049-v1/scene-04.jpg", "scene": 4, "generated": true},
+    {"path": "kids/jori-flimm/relaunch-v2/assets/episode-049-v1/scene-05.jpg", "scene": 5, "generated": true},
+    {"path": "kids/jori-flimm/relaunch-v2/assets/episode-049-v1/scene-06.jpg", "scene": 6, "generated": true},
+    {"path": "kids/jori-flimm/relaunch-v2/assets/episode-049-v1/scene-07.jpg", "scene": 7, "generated": true}
+  ],
+  "created_at": "2026-12-04T08:30:00+01:00",
+  "status": "STORY_AND_SEVEN_NEW_IMAGES_READY_TTS_PENDING",
+  "previous_cliffhanger": "Im Turm schwebten drei Glocken: eine rote, eine blaue und eine goldene. Keine bewegte sich, doch von der kopfüber hängenden blauen Glocke liefen lautlose Ringe durch die Luft. Darunter erschienen drei Dinge: eine Feder, ein Stein und eine Windspirale. Was musste die Glocke berühren, damit ihr Klang hörbar wurde?",
+  "narration": "Im Morgenturm schwebten drei Glocken über Jori. Die blaue hing kopfüber und malte lautlose Ringe in die Luft. [[SEGMENT]] Unter ihr warteten eine Feder, ein Stein und eine Windspirale. Die Feder tanzte vorbei, ohne die Glocke zu bewegen. Der Stein lag schwer und still. Doch die Windspirale drehte sich genau wie die Ringe unter der Glocke. Als Jori die Hand näherte, flatterten ihre Schalenden und Flimms Flügel vibrierten. [[SEGMENT]] Was musste die blaue Glocke berühren: A die Feder, B den Stein oder C die Windspirale? [[PAUSE:7]] C, die Windspirale! Nur der Wind konnte in die kopfüber hängende Glocke strömen und sie von innen bewegen. Jori führte die Windspirale vorsichtig nach oben. Sofort drehte sich die blaue Glocke aufrecht und sang einen hellen Ton. Die rote und die goldene Glocke antworteten. Ihre drei Töne flochten sich zu einer Wendeltreppe aus Licht. Jori stieg hinauf, Flimm hüpfte neben ihr, und der Sternenvogel flog funkelnd voraus. Oben wartete ein rundes Fenster mit vier leuchtenden Scheiben: Schneeflocke, Regentropfen, Herbstblatt und Sonnenstrahl. Der Sternenkompass in Joris Hand glühte gleichzeitig eisblau und warmgolden. Welche Scheibe konnte zwei Gegensätze zugleich tragen?",
+  "narration_tts": "Im Morgenturm schwebten drei Glocken über Jori. Die blaue hing kopfüber und malte lautlose Ringe in die Luft. [[SEGMENT]] Unter ihr warteten eine Feder, ein Stein und eine Windspirale. Die Feder tanzte vorbei, ohne die Glocke zu bewegen. Der Stein lag schwer und still. Doch die Windspirale drehte sich genau wie die Ringe unter der Glocke. Als Jori die Hand näherte, flatterten ihre Schalenden und Flimms Flügel vibrierten. [[SEGMENT]] Was musste die blaue Glocke berühren: A die Feder, B den Stein oder C die Windspirale? [[PAUSE:7]] C, die Windspirale! Nur der Wind konnte in die kopfüber hängende Glocke strömen und sie von innen bewegen. Jori führte die Windspirale vorsichtig nach oben. Sofort drehte sich die blaue Glocke aufrecht und sang einen hellen Ton. Die rote und die goldene Glocke antworteten. Ihre drei Töne flochten sich zu einer Wendeltreppe aus Licht. Jori stieg hinauf, Flimm hüpfte neben ihr, und der Sternenvogel flog funkelnd voraus. Oben wartete ein rundes Fenster mit vier leuchtenden Scheiben: Schneeflocke, Regentropfen, Herbstblatt und Sonnenstrahl. Der Sternenkompass in Joris Hand glühte gleichzeitig eisblau und warmgolden. Welche Scheibe konnte zwei Gegensätze zugleich tragen?"
+}

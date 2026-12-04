@@ -1,0 +1,79 @@
+name: Jori & Flimm — Folge 049 import generated scenes
+
+on:
+  push:
+    branches: [feature/jori-flimm-neustart-folge001]
+    paths:
+      - .github/workflows/jori-episode-049-import-assets.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: jori-episode-049-import-assets
+  cancel-in-progress: false
+
+jobs:
+  import-scenes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: feature/jori-flimm-neustart-folge001
+          fetch-depth: 1
+          sparse-checkout: |
+            kids/jori-flimm/relaunch-v2/assets
+            .github/workflows/jori-episode-049-import-assets.yml
+      - name: Download the seven ChatGPT-generated episode scenes
+        run: |
+          set -euo pipefail
+          target='kids/jori-flimm/relaunch-v2/assets/episode-049-v1'
+          mkdir -p "$target"
+          curl --fail --location --retry 3 --silent --show-error 'https://cdn.creativeclaw.co/u/69e143dc/images/83337c2f-a2a5-403d-9673-b0251b630468.jpg' -o "$target/scene-01.jpg"
+          curl --fail --location --retry 3 --silent --show-error 'https://cdn.creativeclaw.co/u/69e143dc/images/ac96fbac-1602-4602-bb2a-975c869434a8.jpg' -o "$target/scene-02.jpg"
+          curl --fail --location --retry 3 --silent --show-error 'https://cdn.creativeclaw.co/u/69e143dc/images/e67030e3-2415-451f-a6cf-21ad2ed58361.jpg' -o "$target/scene-03.jpg"
+          curl --fail --location --retry 3 --silent --show-error 'https://cdn.creativeclaw.co/u/69e143dc/images/59ad8a87-db50-4e6b-987b-bafe4fd992b2.jpg' -o "$target/scene-04.jpg"
+          curl --fail --location --retry 3 --silent --show-error 'https://cdn.creativeclaw.co/u/69e143dc/images/6c3482e4-642d-409e-a7a7-546220497735.jpg' -o "$target/scene-05.jpg"
+          curl --fail --location --retry 3 --silent --show-error 'https://cdn.creativeclaw.co/u/69e143dc/images/00a473ec-db31-47b5-a7b9-250b5a307e87.jpg' -o "$target/scene-06.jpg"
+          curl --fail --location --retry 3 --silent --show-error 'https://cdn.creativeclaw.co/u/69e143dc/images/e0a1f032-8ae7-4ff4-ac1f-bed1ac2608a7.jpg' -o "$target/scene-07.jpg"
+      - name: Verify exact images, dimensions, uniqueness and right edge
+        run: |
+          set -euo pipefail
+          python3 -c 'import PIL' || python3 -m pip install --user --disable-pip-version-check Pillow
+          python3 - <<'PY'
+          import hashlib
+          from pathlib import Path
+          from PIL import Image,ImageStat
+          d=Path('kids/jori-flimm/relaunch-v2/assets/episode-049-v1')
+          expected={
+            'scene-01.jpg':'3ecab40d5b51c88e3ef61d719e01616eb629cfd9b028a1759c82b15ebfeecfd8',
+            'scene-02.jpg':'7c153196f35aaea9f11c94a5080e9e2e24872b96729535025085eff0c41a1fc5',
+            'scene-03.jpg':'626781bed66e1faea93bf99f880e92a3fdd52c1b90ffb51f6d12d33792e4a3aa',
+            'scene-04.jpg':'3c87d867dd98351b052f9519a0e4bd8e6bfd45950f9a63babbf4e787f8fe34a0',
+            'scene-05.jpg':'c9e9307f1fb638cdebca0624772d3b690b4a5081a241cb6db779f2e6685cdc69',
+            'scene-06.jpg':'ce627a2a67ca735faef7b47402e980674ece3466b0501a06fdf020213fe388d1',
+            'scene-07.jpg':'89120c885e1861696e71fdbe399c806db4828d75d400da1233094085aa8a1429',
+          }
+          hashes=[]
+          for name,digest in expected.items():
+            p=d/name;assert p.is_file(),p
+            actual=hashlib.sha256(p.read_bytes()).hexdigest();assert actual==digest,(name,actual)
+            with Image.open(p).convert('RGB') as im:
+              assert im.size==(720,1280),(name,im.size)
+              edge=im.crop((640,0,720,1280));assert sum(ImageStat.Stat(edge).stddev)/3>8,name
+            hashes.append(actual)
+          assert len(set(hashes))==7
+          print('JORI_E049_SEVEN_NEW_SCENES_IMPORT_QC_OK')
+          PY
+      - name: Commit only the verified episode 049 scenes
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add --sparse kids/jori-flimm/relaunch-v2/assets/episode-049-v1
+          if ! git diff --cached --quiet; then
+            git commit -m 'kids: import seven generated scenes for Jori episode 049'
+            git pull --rebase origin feature/jori-flimm-neustart-folge001
+            git push origin HEAD:feature/jori-flimm-neustart-folge001
+          fi
