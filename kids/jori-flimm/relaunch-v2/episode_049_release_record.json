@@ -27,7 +27,16 @@
   "title_layout_qc_passed": true,
   "title_layout_safe_y_min": 180,
   "title_layout_max_lines": 2,
-  "status": "READY_FOR_BUFFER",
-  "publication_state": "ready_not_scheduled",
-  "video_url": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/feature/jori-flimm-neustart-folge001/published/jori-flimm-2026-12-09-e049-v1.mp4"
+  "status": "SCHEDULED",
+  "publication_state": "planned_not_published",
+  "video_url": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/feature/jori-flimm-neustart-folge001/published/jori-flimm-2026-12-09-e049-v1.mp4",
+  "buffer_post_id": "6b126f1d8bc82fb2c61586ee",
+  "buffer_status": "scheduled",
+  "buffer_channel_id": "6ad948ea778b240e2f839607",
+  "buffer_due_at": "2026-12-09T13:00:00.000Z",
+  "buffer_local_time": "2026-12-09T14:00:00+01:00",
+  "buffer_release_run_id": 47291398445,
+  "buffer_external_link": null,
+  "buffer_postcheck_run_id": 47291612437,
+  "buffer_postcheck_verified_exactly_once": true
 }
