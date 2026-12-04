@@ -1,0 +1,42 @@
+{
+  "items": [
+    {
+      "kind": "speech",
+      "text": "Im Morgenturm schwebten drei Glocken über Jori. Die blaue hing kopfüber und malte lautlose Ringe in die Luft.",
+      "start": 0.0,
+      "end": 10.95,
+      "duration": 10.95
+    },
+    {
+      "kind": "speech",
+      "text": "Unter ihr warteten eine Feder, ein Stein und eine Windspirale. Die Feder tanzte vorbei, ohne die Glocke zu bewegen. Der Stein lag schwer und still. Doch die Windspirale drehte sich genau wie die Ringe unter der Glocke. Als Jori die Hand näherte, flatterten ihre Schalenden und Flimms Flügel vibrierten.",
+      "start": 10.95,
+      "end": 37.75,
+      "duration": 26.8
+    },
+    {
+      "kind": "speech",
+      "text": "Was musste die blaue Glocke berühren: A die Feder, B den Stein oder C die Windspirale?",
+      "start": 37.75,
+      "end": 49.45,
+      "duration": 11.7
+    },
+    {
+      "kind": "pause",
+      "text": "",
+      "start": 49.45,
+      "end": 56.45,
+      "duration": 7.0
+    },
+    {
+      "kind": "speech",
+      "text": "C, die Windspirale! Nur der Wind konnte in die kopfüber hängende Glocke strömen und sie von innen bewegen. Jori führte die Windspirale vorsichtig nach oben. Sofort drehte sich die blaue Glocke aufrecht und sang einen hellen Ton. Die rote und die goldene Glocke antworteten. Ihre drei Töne flochten sich zu einer Wendeltreppe aus Licht. Jori stieg hinauf, Flimm hüpfte neben ihr, und der Sternenvogel flog funkelnd voraus. Oben wartete ein rundes Fenster mit vier leuchtenden Scheiben: Schneeflocke, Regentropfen, Herbstblatt und Sonnenstrahl. Der Sternenkompass in Joris Hand glühte gleichzeitig eisblau und warmgolden. Welche Scheibe konnte zwei Gegensätze zugleich tragen?",
+      "start": 56.45,
+      "end": 113.09,
+      "duration": 56.64
+    }
+  ],
+  "duration": 113.09,
+  "provider": "Gemini TTS 3.8",
+  "speaker_id": "Sulafat"
+}
