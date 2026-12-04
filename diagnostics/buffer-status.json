@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-04T16:53:33.148497+00:00",
+  "checked_at_utc": "2026-12-04T23:49:29.582576+00:00",
   "organization": {
     "id": "6ab500dfc949088b0ba1e58f",
     "name": "My organization"
@@ -10,6 +10,66 @@
     "service": "tiktok"
   },
   "posts": [
+    {
+      "id": "6b134936553e4aa09cc9ca65",
+      "text": "Eine wichtige Nachricht bleibt unbeantwortet und du vermutest sofort eine persönliche Ablehnung oder Desinteresse. Mach dir bewusst, dass du die wahren Gründe für das Ausbleiben der Antwort noch gar nicht kennst. Eine neutrale Beobachtung ist niemals automatisch mit einer negativen Bedeutung gleichzusetzen. Trenne die reinen Fakten von deinen eigenen Vermutungen, um ruhiger in den Feierabend zu gehen. Folge unserem Kanal für tägliche Impulse zu mehr innerer Klarheit.\n\n#motus #kommunikation #alltagspsychologie #selbstentwicklung #mentaleklarheit\n\nMusik: Tanner Helland – Lost Islands (CC BY 4.0)",
+      "status": "scheduled",
+      "dueAt": "2026-12-06T21:00:00.000Z",
+      "sentAt": null,
+      "externalLink": null,
+      "channelId": "6ab5124fea19ca0bded4aa0b",
+      "assets": [
+        {
+          "mimeType": "video/mp4",
+          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-06-2200.mp4"
+        }
+      ]
+    },
+    {
+      "id": "6b1349157dfe7571aa0a5e60",
+      "text": "Jemand hat im Hintergrund viel geleistet und kaum Anerkennung bekommen. Sag konkret, was dir geholfen hat. Ein ehrlicher Dank macht unsichtbare Arbeit sichtbar. Ehrliche Würdigung stärkt das Miteinander. Schick den Gedanken jemandem, mit dem du darüber sprechen möchtest.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Remember (CC BY 4.0)",
+      "status": "scheduled",
+      "dueAt": "2026-12-06T17:30:00.000Z",
+      "sentAt": null,
+      "externalLink": null,
+      "channelId": "6ab5124fea19ca0bded4aa0b",
+      "assets": [
+        {
+          "mimeType": "video/mp4",
+          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-06-1830.mp4"
+        }
+      ]
+    },
+    {
+      "id": "6b134937553e4aa09cc9caa8",
+      "text": "Dein Gegenüber wird im Gespräch plötzlich still und du möchtest diese Pause sofort mit weiteren Argumenten oder Worten füllen. Halte den Moment aus und stelle stattdessen eine offene Frage, ob noch etwas unklar geblieben ist. Echtes Verstehen und Verarbeiten braucht oft einfach einen kurzen Moment der inneren Ruhe. So entsteht echte Verbindung statt reiner Rededynamik. Speichere diesen Beitrag, wenn du das im nächsten Gespräch ausprobieren möchtest, um gelassener im Dialog zu bleiben.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Familiar Roads (CC BY 4.0)",
+      "status": "scheduled",
+      "dueAt": "2026-12-06T11:00:00.000Z",
+      "sentAt": null,
+      "externalLink": null,
+      "channelId": "6ab5124fea19ca0bded4aa0b",
+      "assets": [
+        {
+          "mimeType": "video/mp4",
+          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-06-1200.mp4"
+        }
+      ]
+    },
+    {
+      "id": "6b13496feaa13026b61be5b8",
+      "text": "Du hast dich entschieden und suchst trotzdem fortlaufend neue Bestätigung bei anderen Leuten. Gib deinem Entschluss stattdessen einen festen, fairen Zeitraum und halte den Kurs. Nicht jede kleine Unsicherheit beweist automatisch, dass du falschliegst. Schreib uns deine Erfahrungen dazu unten in die Kommentare.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Now or Never (CC BY 4.0)",
+      "status": "scheduled",
+      "dueAt": "2026-12-06T06:00:00.000Z",
+      "sentAt": null,
+      "externalLink": null,
+      "channelId": "6ab5124fea19ca0bded4aa0b",
+      "assets": [
+        {
+          "mimeType": "video/mp4",
+          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-06-0700.mp4"
+        }
+      ]
+    },
     {
       "id": "6b11f148937dd5358c1d7dff",
       "text": "Eine Entscheidung lässt sich nicht mehr ändern und du spielst sie im Kopf immer neu durch. Frage nach der Lehre statt nach der nächsten Selbstanklage. Verantwortung ist keine Dauerstrafe. Was hat dir in so einem Moment geholfen? Kommentiere deine Erfahrung.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – The Journey (Kroc's Theme) (CC BY 4.0)",
@@ -73,40 +133,40 @@
     {
       "id": "6b10a308b5555591eda74ecc",
       "text": "Du hast heute etwas völlig Neues ausprobiert und es lief am Ende absolut nicht so, wie du es dir vorher erhofft hattest. Würdige stattdessen ganz bewusst diesen mutigen Versuch statt nur das unperfekte Ergebnis zu bewerten. Echter Lernfortschritt sieht in der Realität selten von Anfang an elegant oder fehlerfrei aus. Jeder Fehlschlag liefert wertvolle Daten für den nächsten Anlauf und stärkt deine innere Widerstandskraft. Folge diesem Kanal für mehr mentale Stärke im Alltag.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Nevermore (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-04T21:00:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-04T21:03:45.817Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7715557302664826151",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-04-2200.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b10a308b5555591eda74ecc_video.mp4"
         }
       ]
     },
     {
       "id": "6b10a2d35a3ee983ae231a4f",
-      "text": "Ein Freund bietet dir Hilfe an und du überlegst sofort, wie du dich revanchieren kannst. Nimm das Angebot dankbar an, ohne gleich eine Gegenleistung zu versprechen. Freundschaft ist kein Tauschgeschäft. Teile diesen Impuls mit jemandem, der diese Situation gut kennt.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – A Memory Away (CC BY 4.0)",
-      "status": "scheduled",
+      "text": "Ein Freund bietet dir Hilfe an und du überlegst sofort, wie du dich revanchieren kannst. Nimm das Angebot dankbar an, ohne gleich eine Gegenleistung zu versprechen. Freundschaft ist kein Tauschgeschäft. Teile diesen Impuls mit jemandem, der diese Situation gut kennt. #motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset Musik: Tanner Helland – A Memory Away (CC BY 4.0)",
+      "status": "sent",
       "dueAt": "2026-12-04T17:30:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-04T17:33:01.933Z",
+      "externalLink": "https://www.tiktok.com/@motus614/video/7715502911198907681?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-04-1830.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b10a2d35a3ee983ae231a4f_video.mp4"
         }
       ]
     },
     {
       "id": "6b10a31031d76fbe66a79b9a",
-      "text": "In einer Runde wird über jemanden gesprochen, der gar nicht dabei ist. Lenke das Gespräch auf das konkrete Problem und darauf, wie es direkt geklärt werden kann. Bleibe bei überprüfbarem Verhalten und kläre strittige Punkte möglichst direkt mit der betroffenen Person. Auch kleine Bemerkungen können das Miteinander prägen, deshalb ist eine sachliche Formulierung so wertvoll. So schützt du die Würde aller Beteiligten. Speichere den Impuls, falls du ihn später brauchst.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Syntheticity (CC BY 4.0)",
+      "text": "In einer Runde wird über jemanden gesprochen, der gar nicht dabei ist. Lenke das Gespräch auf das konkrete Problem und darauf, wie es direkt geklärt werden kann. Bleibe bei überprüfbarem Verhalten und kläre strittige Punkte möglichst direkt mit der betroffenen Person. Auch kleine Bemerkungen können das Miteinander prägen, deshalb ist eine sachliche Formulierung so wertvoll. So schützt du die Würde aller Beteiligten. Speichere den Impuls, falls du ihn später brauchst. #motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset Musik: Tanner Helland – Syntheticity (CC BY 4.0)",
       "status": "sent",
       "dueAt": "2026-12-04T11:00:00.000Z",
       "sentAt": "2026-12-04T11:04:10.164Z",
-      "externalLink": "https://tiktok.com/@motus614/video/7715402738389060903",
+      "externalLink": "https://www.tiktok.com/@motus614/video/7715402738389060903?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
@@ -117,11 +177,11 @@
     },
     {
       "id": "6b10a2fb6842936700ac6ff8",
-      "text": "Du wartest darauf, dass jemand dir eine neue Aufgabe ausdrücklich zutraut. Überlege, welche Verantwortung du schon jetzt sinnvoll übernehmen kannst. Selbstvertrauen wächst durch Erfahrung. Ein klarer Rahmen erleichtert den Einstieg. Welcher Gedanke hilft dir dabei? Schreib es in die Kommentare.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Wild Waters (CC BY 4.0)",
+      "text": "Du wartest darauf, dass jemand dir eine neue Aufgabe ausdrücklich zutraut. Überlege, welche Verantwortung du schon jetzt sinnvoll übernehmen kannst. Selbstvertrauen wächst durch Erfahrung. Ein klarer Rahmen erleichtert den Einstieg. Welcher Gedanke hilft dir dabei? Schreib es in die Kommentare. #motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset Musik: Tanner Helland – Wild Waters (CC BY 4.0)",
       "status": "sent",
       "dueAt": "2026-12-04T06:00:00.000Z",
       "sentAt": "2026-12-04T06:02:49.726Z",
-      "externalLink": "https://tiktok.com/@motus614/video/7715324901388766503",
+      "externalLink": "https://www.tiktok.com/@motus614/video/7715324901388766503?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
@@ -132,11 +192,11 @@
     },
     {
       "id": "6b0f4acd4d8d8b8a733f0f8e",
-      "text": "Du hattest dich riesig auf den Abend gefreut, doch am Ende ist alles ganz anders gelaufen als erhofft. Benenne jetzt ganz ehrlich deine echten Enttäuschung, statt sofort künstlich nach einem positiven Aspekt zu suchen. Teile diesen Beitrag mit jemandem, den das auch betrifft.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Hidden Tears (CC BY 4.0)",
+      "text": "Du hattest dich riesig auf den Abend gefreut, doch am Ende ist alles ganz anders gelaufen als erhofft. Benenne jetzt ganz ehrlich deine echten Enttäuschung, statt sofort künstlich nach einem positiven Aspekt zu suchen. Teile diesen Beitrag mit jemandem, den das auch betrifft. #motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset Musik: Tanner Helland – Hidden Tears (CC BY 4.0)",
       "status": "sent",
       "dueAt": "2026-12-03T21:00:00.000Z",
       "sentAt": "2026-12-03T21:05:54.983Z",
-      "externalLink": "https://tiktok.com/@motus614/video/7715186599356566817",
+      "externalLink": "https://www.tiktok.com/@motus614/video/7715186599356566817?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
@@ -147,11 +207,11 @@
     },
     {
       "id": "6b0f4acd4d8d8b8a733f0f68",
-      "text": "Ein Freund erzählt dir etwas Persönliches, das du am liebsten mit anderen besprechen würdest. Frag ihn zuerst, ob du darüber sprechen darfst. Vertraulichkeit zeigt sich gerade dann, wenn niemand kontrolliert, was du erzählst. Wenn du selbst Unterstützung brauchst, kannst du nach einer Erlaubnis fragen, ohne persönliche Einzelheiten vorwegzunehmen. Eine klare Vereinbarung darüber, was privat bleibt, kann euch beiden Sicherheit geben und vermeidet spätere Missverständnisse. Wenn du das wiedererkennst, speichere dir diesen Beitrag.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Deserve to be Loved (CC BY 4.0)",
+      "text": "Ein Freund erzählt dir etwas Persönliches, das du am liebsten mit anderen besprechen würdest. Frag ihn zuerst, ob du darüber sprechen darfst. Vertraulichkeit zeigt sich gerade dann, wenn niemand kontrolliert, was du erzählst. Wenn du selbst Unterstützung brauchst, kannst du nach einer Erlaubnis fragen, ohne persönliche Einzelheiten vorwegzunehmen. Eine klare Vereinbarung darüber, was privat bleibt, kann euch beiden Sicherheit geben und vermeidet spätere Missverständnisse. Wenn du das wiedererkennst, speichere dir diesen Beitrag. #motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset Musik: Tanner Helland – Deserve to be Loved (CC BY 4.0)",
       "status": "sent",
       "dueAt": "2026-12-03T17:30:00.000Z",
       "sentAt": "2026-12-03T17:33:26.762Z",
-      "externalLink": "https://tiktok.com/@motus614/video/7715132000033705255",
+      "externalLink": "https://www.tiktok.com/@motus614/video/7715132000033705255?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
@@ -162,11 +222,11 @@
     },
     {
       "id": "6b0f4acd4d8d8b8a733f0fc9",
-      "text": "Du merkst, dass du einen zugesagten Termin nicht einhalten kannst. Melde dich frühzeitig mit einem realistischen Vorschlag. Ehrlichkeit ist professioneller als stilles Hoffen. Eine konkrete Absprache hilft beiden Seiten. Kennst du so eine Situation? Erzähl davon in den Kommentaren.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Destiny (CC BY 4.0)",
+      "text": "Du merkst, dass du einen zugesagten Termin nicht einhalten kannst. Melde dich frühzeitig mit einem realistischen Vorschlag. Ehrlichkeit ist professioneller als stilles Hoffen. Eine konkrete Absprache hilft beiden Seiten. Kennst du so eine Situation? Erzähl davon in den Kommentaren. #motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset Musik: Tanner Helland – Destiny (CC BY 4.0)",
       "status": "sent",
       "dueAt": "2026-12-03T11:00:00.000Z",
       "sentAt": "2026-12-03T11:04:12.935Z",
-      "externalLink": "https://tiktok.com/@motus614/video/7715031694356598049",
+      "externalLink": "https://www.tiktok.com/@motus614/video/7715031694356598049?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
@@ -177,11 +237,11 @@
     },
     {
       "id": "6b0f4adc5cc14d2c86a152ec",
-      "text": "Eine kritische Bemerkung trifft dich und du möchtest dich sofort verteidigen, statt die Worte erst einmal sacken zu lassen. Atme kurz durch und bitte dein Gegenüber stattdessen ganz ruhig um ein konkretes Beispiel für die Beobachtung. So trennst du sachliche Hinweise von bloßen Vorwürfen und behältst die Souveränität im Gespräch, statt dich blind in eine emotional aufgeladene Rechtfertigung zu verstricken. Folge diesem Kanal für mehr mentale Stärke im Alltag.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – The Forest Awakes (CC BY 4.0)",
+      "text": "Eine kritische Bemerkung trifft dich und du möchtest dich sofort verteidigen, statt die Worte erst einmal sacken zu lassen. Atme kurz durch und bitte dein Gegenüber stattdessen ganz ruhig um ein konkretes Beispiel für die Beobachtung. So trennst du sachliche Hinweise von bloßen Vorwürfen und behältst die Souveränität im Gespräch, statt dich blind in eine emotional aufgeladene Rechtfertigung zu verstricken. Folge diesem Kanal für mehr mentale Stärke im Alltag. #motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset Musik: Tanner Helland – The Forest Awakes (CC BY 4.0)",
       "status": "sent",
       "dueAt": "2026-12-03T06:00:00.000Z",
       "sentAt": "2026-12-03T06:02:47.817Z",
-      "externalLink": "https://tiktok.com/@motus614/video/7714953827388017959",
+      "externalLink": "https://www.tiktok.com/@motus614/video/7714953827388017959?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
@@ -192,11 +252,11 @@
     },
     {
       "id": "6b0df8115cec921a104a3244",
-      "text": "Du hast am späten Abend noch etwas Freizeit und verspürst den Drang, diese Stunden sofort sinnvoll und produktiv zu nutzen. Widerstehe diesem Leistungsdruck und wähle bewusst eine Aktivität, die dir einfach reine Freude bereitet. Das Leben verlangt nicht, dass jede einzelne Minute messbaren Nutzen bringt. Manchmal ist echte Erholung der wertvollste Beitrag zu deinem Wohlbefinden. Speichere diesen Beitrag, um dich beim nächsten Mal daran zu erinnern.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Fate (CC BY 4.0)",
+      "text": "Du hast am späten Abend noch etwas Freizeit und verspürst den Drang, diese Stunden sofort sinnvoll und produktiv zu nutzen. Widerstehe diesem Leistungsdruck und wähle bewusst eine Aktivität, die dir einfach reine Freude bereitet. Das Leben verlangt nicht, dass jede einzelne Minute messbaren Nutzen bringt. Manchmal ist echte Erholung der wertvollste Beitrag zu deinem Wohlbefinden. Speichere diesen Beitrag, um dich beim nächsten Mal daran zu erinnern. #motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset Musik: Tanner Helland – Fate (CC BY 4.0)",
       "status": "sent",
       "dueAt": "2026-12-02T21:00:00.000Z",
       "sentAt": "2026-12-02T21:04:58.079Z",
-      "externalLink": "https://tiktok.com/@motus614/video/7714815218223713575",
+      "externalLink": "https://www.tiktok.com/@motus614/video/7714815218223713575?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
@@ -207,11 +267,11 @@
     },
     {
       "id": "6b0df7dd5cec921a104a16fe",
-      "text": "Eine Einladung erreicht dich, doch du brauchst heute dringend Zeit für dich. Antworte der Person freundlich und absolut klar. Wahre Nähe bedeutet eben nicht, rund um die Uhr verfügbar zu sein. Wie setzt du deine Grenzen?\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Faith (CC BY 4.0)",
+      "text": "Eine Einladung erreicht dich, doch du brauchst heute dringend Zeit für dich. Antworte der Person freundlich und absolut klar. Wahre Nähe bedeutet eben nicht, rund um die Uhr verfügbar zu sein. Wie setzt du deine Grenzen? #motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset Musik: Tanner Helland – Faith (CC BY 4.0)",
       "status": "sent",
       "dueAt": "2026-12-02T17:30:00.000Z",
       "sentAt": "2026-12-02T17:34:45.161Z",
-      "externalLink": "https://tiktok.com/@motus614/video/7714761091468791073",
+      "externalLink": "https://www.tiktok.com/@motus614/video/7714761091468791073?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
@@ -222,11 +282,11 @@
     },
     {
       "id": "6b0df83acc1c975dc3632637",
-      "text": "Ein Kunde ist verärgert und du möchtest sofort eine Ausrede anbieten. Wiederhole zuerst sein Anliegen und erkläre dann den nächsten konkreten Schritt. Zuhören schafft Vertrauen. Eine offene Frage und ein kurzer Moment Stille können mehr Nähe schaffen als ein gut gemeinter Rat. Gerade in angespannten Situationen kann eine ehrliche Frage zeigen, dass du den anderen ernst nimmst. Zuhören ist eine bewusste Entscheidung. Für weitere alltagstaugliche Gedanken über innere Stärke: Folge MOTUS.\n\n#motus #beziehungen #selbstrespekt #alltagspsychologie #selbstentwicklung\n\nMusik: Tanner Helland – Find You (CC BY 4.0)",
+      "text": "Ein Kunde ist verärgert und du möchtest sofort eine Ausrede anbieten. Wiederhole zuerst sein Anliegen und erkläre dann den nächsten konkreten Schritt. Zuhören schafft Vertrauen. Eine offene Frage und ein kurzer Moment Stille können mehr Nähe schaffen als ein gut gemeinter Rat. Gerade in angespannten Situationen kann eine ehrliche Frage zeigen, dass du den anderen ernst nimmst. Zuhören ist eine bewusste Entscheidung. Für weitere alltagstaugliche Gedanken über innere Stärke: Folge MOTUS. #motus #beziehungen #selbstrespekt #alltagspsychologie #selbstentwicklung Musik: Tanner Helland – Find You (CC BY 4.0)",
       "status": "sent",
       "dueAt": "2026-12-02T11:00:00.000Z",
       "sentAt": "2026-12-02T11:03:32.065Z",
-      "externalLink": "https://tiktok.com/@motus614/video/7714660455662341409",
+      "externalLink": "https://www.tiktok.com/@motus614/video/7714660455662341409?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
@@ -237,11 +297,11 @@
     },
     {
       "id": "6b0df80acc1c975dc363092a",
-      "text": "Ein großes Vorhaben lähmt dich, weil du nur das gigantische Endergebnis siehst. Definiere sofort, woran du heute einen verlässlichen Anfang erkennst. Echte Klarheit schlägt jede hektische Beschäftigung. Teile dieses Video mit jemandem, der auch gerade einen klaren Start braucht.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – From Here (CC BY 4.0)",
+      "text": "Ein großes Vorhaben lähmt dich, weil du nur das gigantische Endergebnis siehst. Definiere sofort, woran du heute einen verlässlichen Anfang erkennst. Echte Klarheit schlägt jede hektische Beschäftigung. Teile dieses Video mit jemandem, der auch gerade einen klaren Start braucht. #motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset Musik: Tanner Helland – From Here (CC BY 4.0)",
       "status": "sent",
       "dueAt": "2026-12-02T06:00:00.000Z",
       "sentAt": "2026-12-02T06:02:36.407Z",
-      "externalLink": "https://tiktok.com/@motus614/video/7714582705530244385",
+      "externalLink": "https://www.tiktok.com/@motus614/video/7714582705530244385?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
@@ -252,11 +312,11 @@
     },
     {
       "id": "6b0ca8ddfdca5b48940c8ee6",
-      "text": "Zwischen all den offenen Aufgaben ist ein schöner Moment fast untergegangen. Erinnere dich bewusst an eine Begegnung, die dir gutgetan hat. Ein Tag hat mehr als eine Geschichte. Wie würdest du darauf reagieren? Schreib deine Erfahrung in die Kommentare.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Lost Islands (CC BY 4.0)",
+      "text": "Zwischen all den offenen Aufgaben ist ein schöner Moment fast untergegangen. Erinnere dich bewusst an eine Begegnung, die dir gutgetan hat. Ein Tag hat mehr als eine Geschichte. Wie würdest du darauf reagieren? Schreib deine Erfahrung in die Kommentare. #motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset Musik: Tanner Helland – Lost Islands (CC BY 4.0)",
       "status": "sent",
       "dueAt": "2026-12-01T21:00:00.000Z",
       "sentAt": "2026-12-01T21:03:28.967Z",
-      "externalLink": "https://tiktok.com/@motus614/video/7714443967781276967",
+      "externalLink": "https://www.tiktok.com/@motus614/video/7714443967781276967?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
@@ -267,11 +327,11 @@
     },
     {
       "id": "6b0ca8e2f3fb62025672e902",
-      "text": "Ein Mensch in deiner Nähe redet sich selbst ständig klein. Nenne eine konkrete Stärke, die du beobachtet hast. Ehrliche Ermutigung ist mehr als pauschaler Trost. Wer aufrichtigen Dank hört, versteht besser, welche Wirkung sein Beitrag für andere hatte. Achte darauf, auch unscheinbare Tätigkeiten wahrzunehmen, und gib einem Menschen eine Rückmeldung, der sonst selten im Mittelpunkt steht. Ehrliche Würdigung stärkt das Miteinander. Für weitere alltagstaugliche Gedanken über innere Stärke: Folge MOTUS.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Remember (CC BY 4.0)",
+      "text": "Ein Mensch in deiner Nähe redet sich selbst ständig klein. Nenne eine konkrete Stärke, die du beobachtet hast. Ehrliche Ermutigung ist mehr als pauschaler Trost. Wer aufrichtigen Dank hört, versteht besser, welche Wirkung sein Beitrag für andere hatte. Achte darauf, auch unscheinbare Tätigkeiten wahrzunehmen, und gib einem Menschen eine Rückmeldung, der sonst selten im Mittelpunkt steht. Ehrliche Würdigung stärkt das Miteinander. Für weitere alltagstaugliche Gedanken über innere Stärke: Folge MOTUS. #motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset Musik: Tanner Helland – Remember (CC BY 4.0)",
       "status": "sent",
       "dueAt": "2026-12-01T17:30:00.000Z",
       "sentAt": "2026-12-01T17:33:28.650Z",
-      "externalLink": "https://tiktok.com/@motus614/video/7714389798319820065",
+      "externalLink": "https://www.tiktok.com/@motus614/video/7714389798319820065?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
@@ -282,11 +342,11 @@
     },
     {
       "id": "6b0ca8b2f3fb62025672d3a0",
-      "text": "Eine neue Kollegin fragt dich zum dritten Mal nach demselben Arbeitsschritt und du merkst, wie deine Geduld langsam schwindet. So erkennst du sofort, welche konkrete Information noch fehlt. Teile diesen Beitrag mit jemandem, der heute Verantwortung trägt.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Familiar Roads (CC BY 4.0)",
+      "text": "Eine neue Kollegin fragt dich zum dritten Mal nach demselben Arbeitsschritt und du merkst, wie deine Geduld langsam schwindet. So erkennst du sofort, welche konkrete Information noch fehlt. Teile diesen Beitrag mit jemandem, der heute Verantwortung trägt. #motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset Musik: Tanner Helland – Familiar Roads (CC BY 4.0)",
       "status": "sent",
       "dueAt": "2026-12-01T11:00:00.000Z",
       "sentAt": "2026-12-01T11:04:19.894Z",
-      "externalLink": "https://tiktok.com/@motus614/video/7714289489648045351",
+      "externalLink": "https://www.tiktok.com/@motus614/video/7714289489648045351?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
@@ -297,11 +357,11 @@
     },
     {
       "id": "6b0ca8e17409e3e862ba7199",
-      "text": "Du merkst, dass dein alter Plan nicht mehr zu dir passt. Erkläre dir selbst, was du dazugelernt hast. Eine kluge Kurskorrektur ist kein Scheitern. Neue Erkenntnisse verändern manchmal die Ausgangslage einer Entscheidung. Wenn du deinen Grund dafür klar benennen kannst, ist ein Kurswechsel eher Anpassungsfähigkeit als Schwäche. Entscheidend ist, dass du deine neuen Gründe ehrlich prüfst und nicht nur dem ersten Widerstand ausweichst. Speichere diesen Gedanken als Erinnerung für deinen Alltag.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Now or Never (CC BY 4.0)",
+      "text": "Du merkst, dass dein alter Plan nicht mehr zu dir passt. Erkläre dir selbst, was du dazugelernt hast. Eine kluge Kurskorrektur ist kein Scheitern. Neue Erkenntnisse verändern manchmal die Ausgangslage einer Entscheidung. Wenn du deinen Grund dafür klar benennen kannst, ist ein Kurswechsel eher Anpassungsfähigkeit als Schwäche. Entscheidend ist, dass du deine neuen Gründe ehrlich prüfst und nicht nur dem ersten Widerstand ausweichst. Speichere diesen Gedanken als Erinnerung für deinen Alltag. #motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset Musik: Tanner Helland – Now or Never (CC BY 4.0)",
       "status": "sent",
       "dueAt": "2026-12-01T06:00:00.000Z",
       "sentAt": "2026-12-01T06:02:45.800Z",
-      "externalLink": "https://tiktok.com/@motus614/video/7714211617688259879",
+      "externalLink": "https://www.tiktok.com/@motus614/video/7714211617688259879?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
@@ -697,66 +757,6 @@
         {
           "mimeType": "video/mp4",
           "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b036914c72676f5e9648b33_video.mp4"
-        }
-      ]
-    },
-    {
-      "id": "6b036934c72676f5e9649331",
-      "text": "Du sollst eine komplexe Aufgabe übernehmen, aber das letztlich gewünschte Ergebnis bleibt in der aktuellen Besprechung völlig unklar. Lass dich davon nicht entmutigen oder zu voreiligem Aktionismus verleiten. Frag stattdessen gezielt nach dem konkreten Ziel, bevor du unüberlegt loslegst. Gute und nachhaltige Arbeit beginnt immer mit einem gemeinsamen, absolut klaren Verständnis zwischen allen Beteiligten. Spare dir frustrierende Extrarunden, indem du jetzt den Mut zur direkten Nachfrage aufbringst. Schreibe deine Frage in die Kommentare. #motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset Musik: Tanner Helland – Syntheticity (CC BY 4.0)",
-      "status": "sent",
-      "dueAt": "2026-11-24T11:00:00.000Z",
-      "sentAt": "2026-11-24T11:03:44.796Z",
-      "externalLink": "https://www.tiktok.com/@motus614/video/7711691814335434023?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-      "channelId": "6ab5124fea19ca0bded4aa0b",
-      "assets": [
-        {
-          "mimeType": "video/mp4",
-          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b036934c72676f5e9649331_video.mp4"
-        }
-      ]
-    },
-    {
-      "id": "6b03697ecc364169c18cb48b",
-      "text": "Deine Idee liegt seit Wochen unberührt, weil du auf Perfektion wartest. Zeig heute noch einen ersten rohen Entwurf einer vertrauten Person. Echte Rückmeldung bringt dich sofort weiter, statt im stillen Kämmerlein zu verharren. Teile diesen Beitrag mit jemandem, der deine Pläne unbedingt kennen muss. #motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset Musik: Tanner Helland – Wild Waters (CC BY 4.0)",
-      "status": "sent",
-      "dueAt": "2026-11-24T06:00:00.000Z",
-      "sentAt": "2026-11-24T06:02:50.870Z",
-      "externalLink": "https://www.tiktok.com/@motus614/video/7711614065000369441?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-      "channelId": "6ab5124fea19ca0bded4aa0b",
-      "assets": [
-        {
-          "mimeType": "video/mp4",
-          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b03697ecc364169c18cb48b_video.mp4"
-        }
-      ]
-    },
-    {
-      "id": "6b02268d02479690920bc4f4",
-      "text": "Du hast heute eine unangenehme, aber notwendige Wahrheit ausgesprochen und zweifelst nun daran, ob das wirklich richtig war. Prüfe jetzt kurz sachlich, ob du inhaltlich fair geblieben bist. Aufrichtigkeit verlangt eben nicht immer ein bequemes Gespräch. Speichere diesen Beitrag für deine Abendreflexion ab. #motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset Musik: Tanner Helland – Hidden Tears (CC BY 4.0)",
-      "status": "sent",
-      "dueAt": "2026-11-23T21:00:00.000Z",
-      "sentAt": "2026-11-23T21:04:42.150Z",
-      "externalLink": "https://www.tiktok.com/@motus614/video/7711475328153079072?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-      "channelId": "6ab5124fea19ca0bded4aa0b",
-      "assets": [
-        {
-          "mimeType": "video/mp4",
-          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b02268d02479690920bc4f4_video.mp4"
-        }
-      ]
-    },
-    {
-      "id": "6b02267602479690920bbd1c",
-      "text": "Du denkst heute Abend an einen langjährigen Freund, dem du schon viel zu lange nicht mehr gesagt hast, wie wichtig er dir in deinem Leben eigentlich ist. Schick ihm jetzt sofort eine kurze, absolut ehrliche Nachricht, um eure Verbundenheit zu stärken. Echte emotionale Nähe braucht schließlich keinen festen Anlass oder Jahrestag, sondern nur den ehrlichen Mut, den ersten Schritt zu tun. Folge unserem Kanal für tägliche Impulse zu starken Beziehungen. #motus #beziehungen #selbstrespekt #alltagspsychologie #selbstentwicklung Musik: Tanner Helland – Deserve to be Loved (CC BY 4.0)",
-      "status": "sent",
-      "dueAt": "2026-11-23T17:30:00.000Z",
-      "sentAt": "2026-11-23T17:35:30.571Z",
-      "externalLink": "https://www.tiktok.com/@motus614/video/7711421521461398817?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-      "channelId": "6ab5124fea19ca0bded4aa0b",
-      "assets": [
-        {
-          "mimeType": "video/mp4",
-          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b02267602479690920bbd1c_video.mp4"
         }
       ]
     }
