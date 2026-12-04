@@ -1,12 +1,6 @@
 {
   "uses": [
     {
-      "output_name": "motus-2026-11-11-1830",
-      "clip_id": "rain-city-13961930",
-      "source": "https://www.pexels.com/video/people-walking-in-city-under-rainfall-13961930/",
-      "used_at_utc": "2026-11-10T02:55:44.552483+00:00"
-    },
-    {
       "output_name": "motus-2026-11-11-0700",
       "clip_id": "sunrise-sea-11382155",
       "source": "https://www.pexels.com/video/vertical-shot-of-sunrise-over-sea-11382155/",
@@ -599,6 +593,12 @@
       "clip_id": "hallway-phone-6585106",
       "source": "https://www.pexels.com/video/person-walking-while-using-smartphone-6585106/",
       "used_at_utc": "2026-12-04T23:13:17.136388+00:00"
+    },
+    {
+      "output_name": "motus-2026-12-06-1200",
+      "clip_id": "man-thinking-8448889",
+      "source": "https://www.pexels.com/video/man-thinking-and-writing-8448889/",
+      "used_at_utc": "2026-12-04T23:13:37.059406+00:00"
     }
   ]
 }
