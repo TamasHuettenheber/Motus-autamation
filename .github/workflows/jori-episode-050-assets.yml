@@ -45,6 +45,7 @@ jobs:
           89bbffd72f2aca34da86596feec76686920c9dd53475ab69aa692bd7f1fc7465  kids/jori-flimm/relaunch-v2/assets/episode-050-v1/scene-07.jpg
           EOF
           sha256sum -c /tmp/e050-sha256
+          python3 -m pip install --user --disable-pip-version-check Pillow
           python3 - <<'PY'
           from pathlib import Path
           from PIL import Image
