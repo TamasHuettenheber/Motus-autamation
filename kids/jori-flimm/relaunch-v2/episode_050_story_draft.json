@@ -1,0 +1,59 @@
+{
+  "series": "Jori & Flimm",
+  "season": "Neustart",
+  "episode_number": 50,
+  "series_version": "relaunch-v2",
+  "title": "Das Fenster aus Frost und Wärme",
+  "hook": "Oben an der Wendeltreppe wartete das runde Fenster. Schneeflocke, Regentropfen, Herbstblatt und Sonnenstrahl leuchteten in vier Scheiben.",
+  "story": "Der Sternenkompass glühte links eisblau und rechts warmgolden. Jori prüfte damit nacheinander die Symbole. Die Schneeflocke blieb nur kalt. Der Sonnenstrahl blieb nur warm. Das Blatt wirbelte trocken. Doch im Regentropfen entstanden oben Eiskristalle, während unten goldener Dampf aufstieg. Flimm zeigte mit beiden Pfoten darauf, und der Sternenvogel zog einen funkelnden Kreis um die Scheibe.",
+  "question": "Welche Scheibe konnte Kälte und Wärme zugleich tragen: A die Schneeflocke, B den Regentropfen, C das Herbstblatt oder D den Sonnenstrahl?",
+  "answer": "B, der Regentropfen!",
+  "after": "Wasser kann zu kaltem Eis gefrieren und als warmer Dampf aufsteigen. Nur der Regentropfen verband beides. Jori berührte die Scheibe. Sofort öffnete sie sich wie eine flüssige Tür. Ein Rand aus Frost und warmer Nebel bildeten gemeinsam einen Durchgang. Dahinter flossen Winterkälte, Frühlingsblüten, Sommersonne und Herbstlaub als vier leuchtende Bänder durch einen langen Saal. Jori ging voran, Flimm hüpfte neben ihr, und der Sternenvogel flog funkelnd voraus.",
+  "cliff": "Am Ende standen vier Türen: Frühlingsblüte, Sommersonne, Herbstblatt und Winterschneeflocke. Über einem Sockel schwebte ein schlafender Samen. Eine leise Stimme fragte: In welcher Jahreszeit erwacht ein Samen zuerst?",
+  "riddle": {
+    "type": "water_carries_cold_and_warm",
+    "question": "Welche Scheibe konnte Kälte und Wärme zugleich tragen: A die Schneeflocke, B den Regentropfen, C das Herbstblatt oder D den Sonnenstrahl?",
+    "answer": "B – Regentropfen",
+    "evidence_in_story": "Schneeflocke und Sonnenstrahl tragen jeweils nur eine Temperatur, das Blatt bleibt trocken. Im Regentropfen erscheinen gleichzeitig kalte Eiskristalle und warmer goldener Dampf; Wasser kann gefrieren und verdampfen.",
+    "pause_seconds": 7
+  },
+  "clue_mode": "match_water_to_ice_and_warm_vapor",
+  "clues": [
+    "A: Schneeflocke",
+    "B: Regentropfen",
+    "C: Herbstblatt",
+    "D: Sonnenstrahl"
+  ],
+  "correct": 1,
+  "puzzle_visual": "Ein TikTok-sicheres Rätselschild zeigt vier Jahreszeiten-Symbole mit den Antworten Schneeflocke, Regentropfen, Herbstblatt und Sonnenstrahl. Frage, Hinweis und alle Optionen liegen vollständig zwischen x=60 und x=540 und unterhalb y=180; rechter Bedienbereich und untere Beschriftungszone bleiben frei.",
+  "continuity": "Setzt ohne Zeitsprung am Jahreszeitenfenster-Cliffhanger von Folge 049 oben im Morgenturm ein.",
+  "voice": {
+    "provider": "Gemini TTS 3.8",
+    "model": "gemini-3.8-flash-lite-tts",
+    "speaker_id": "Sulafat"
+  },
+  "tts_status": "pending_verified_free_tier",
+  "scene_briefs": [
+    "Direkter Anschluss: Jori und Flimm vor dem runden Fenster mit Schneeflocke, Regentropfen, Herbstblatt und Sonnenstrahl.",
+    "Schneeflocke bleibt nur kalt, Sonnenstrahl nur warm, Herbstblatt trocken; der Kompass prüft alle vier Scheiben.",
+    "Im Regentropfen erscheinen gleichzeitig Eiskristalle und warmer goldener Dampf; Flimm und Sternenvogel reagieren.",
+    "Rätselszene mit vier klar getrennten Antworten Schneeflocke, Regentropfen, Herbstblatt und Sonnenstrahl.",
+    "Lösung: Regentropfen öffnet sich als flüssige Tür mit Frost und warmem Nebel.",
+    "Jori, Flimm und Sternenvogel durchqueren einen Saal mit vier zusammenfließenden Jahreszeiten-Bändern.",
+    "Cliffhanger: vier Jahreszeiten-Türen und ein schlafender Samen fragen nach der ersten erwachenden Jahreszeit."
+  ],
+  "visuals": [
+    {"path": "kids/jori-flimm/relaunch-v2/assets/episode-050-v1/scene-01.jpg", "scene": 1, "generated": true},
+    {"path": "kids/jori-flimm/relaunch-v2/assets/episode-050-v1/scene-02.jpg", "scene": 2, "generated": true},
+    {"path": "kids/jori-flimm/relaunch-v2/assets/episode-050-v1/scene-03.jpg", "scene": 3, "generated": true},
+    {"path": "kids/jori-flimm/relaunch-v2/assets/episode-050-v1/scene-04.jpg", "scene": 4, "generated": true},
+    {"path": "kids/jori-flimm/relaunch-v2/assets/episode-050-v1/scene-05.jpg", "scene": 5, "generated": true},
+    {"path": "kids/jori-flimm/relaunch-v2/assets/episode-050-v1/scene-06.jpg", "scene": 6, "generated": true},
+    {"path": "kids/jori-flimm/relaunch-v2/assets/episode-050-v1/scene-07.jpg", "scene": 7, "generated": true}
+  ],
+  "created_at": "2026-12-05T08:25:00+01:00",
+  "status": "STORY_AND_SEVEN_NEW_IMAGES_READY_TTS_PENDING",
+  "previous_cliffhanger": "Oben wartete ein rundes Fenster mit vier leuchtenden Scheiben: Schneeflocke, Regentropfen, Herbstblatt und Sonnenstrahl. Der Sternenkompass in Joris Hand glühte gleichzeitig eisblau und warmgolden. Welche Scheibe konnte zwei Gegensätze zugleich tragen?",
+  "narration": "Oben an der Wendeltreppe wartete das runde Fenster. Schneeflocke, Regentropfen, Herbstblatt und Sonnenstrahl leuchteten in vier Scheiben. [[SEGMENT]] Der Sternenkompass glühte links eisblau und rechts warmgolden. Jori prüfte damit nacheinander die Symbole. Die Schneeflocke blieb nur kalt. Der Sonnenstrahl blieb nur warm. Das Blatt wirbelte trocken. Doch im Regentropfen entstanden oben Eiskristalle, während unten goldener Dampf aufstieg. Flimm zeigte mit beiden Pfoten darauf, und der Sternenvogel zog einen funkelnden Kreis um die Scheibe. [[SEGMENT]] Welche Scheibe konnte Kälte und Wärme zugleich tragen: A die Schneeflocke, B den Regentropfen, C das Herbstblatt oder D den Sonnenstrahl? [[PAUSE:7]] B, der Regentropfen! Wasser kann zu kaltem Eis gefrieren und als warmer Dampf aufsteigen. Nur der Regentropfen verband beides. Jori berührte die Scheibe. Sofort öffnete sie sich wie eine flüssige Tür. Ein Rand aus Frost und warmer Nebel bildeten gemeinsam einen Durchgang. Dahinter flossen Winterkälte, Frühlingsblüten, Sommersonne und Herbstlaub als vier leuchtende Bänder durch einen langen Saal. Jori ging voran, Flimm hüpfte neben ihr, und der Sternenvogel flog funkelnd voraus. Am Ende standen vier Türen: Frühlingsblüte, Sommersonne, Herbstblatt und Winterschneeflocke. Über einem Sockel schwebte ein schlafender Samen. Eine leise Stimme fragte: In welcher Jahreszeit erwacht ein Samen zuerst?",
+  "narration_tts": "Oben an der Wendeltreppe wartete das runde Fenster. Schneeflocke, Regentropfen, Herbstblatt und Sonnenstrahl leuchteten in vier Scheiben. [[SEGMENT]] Der Sternenkompass glühte links eisblau und rechts warmgolden. Jori prüfte damit nacheinander die Symbole. Die Schneeflocke blieb nur kalt. Der Sonnenstrahl blieb nur warm. Das Blatt wirbelte trocken. Doch im Regentropfen entstanden oben Eiskristalle, während unten goldener Dampf aufstieg. Flimm zeigte mit beiden Pfoten darauf, und der Sternenvogel zog einen funkelnden Kreis um die Scheibe. [[SEGMENT]] Welche Scheibe konnte Kälte und Wärme zugleich tragen: A die Schneeflocke, B den Regentropfen, C das Herbstblatt oder D den Sonnenstrahl? [[PAUSE:7]] B, der Regentropfen! Wasser kann zu kaltem Eis gefrieren und als warmer Dampf aufsteigen. Nur der Regentropfen verband beides. Jori berührte die Scheibe. Sofort öffnete sie sich wie eine flüssige Tür. Ein Rand aus Frost und warmer Nebel bildeten gemeinsam einen Durchgang. Dahinter flossen Winterkälte, Frühlingsblüten, Sommersonne und Herbstlaub als vier leuchtende Bänder durch einen langen Saal. Jori ging voran, Flimm hüpfte neben ihr, und der Sternenvogel flog funkelnd voraus. Am Ende standen vier Türen: Frühlingsblüte, Sommersonne, Herbstblatt und Winterschneeflocke. Über einem Sockel schwebte ein schlafender Samen. Eine leise Stimme fragte: In welcher Jahreszeit erwacht ein Samen zuerst?"
+}
