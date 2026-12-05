@@ -1,0 +1,63 @@
+name: Jori & Flimm — Folge 050 isolated asset import
+
+on:
+  push:
+    branches: [feature/jori-flimm-neustart-folge001]
+    paths:
+      - .github/workflows/jori-episode-050-assets.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: jori-episode-050-assets
+  cancel-in-progress: false
+
+jobs:
+  import:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: feature/jori-flimm-neustart-folge001
+          fetch-depth: 1
+      - name: Import and verify seven new episode 050 scenes
+        run: |
+          set -euo pipefail
+          d='kids/jori-flimm/relaunch-v2/assets/episode-050-v1'
+          test ! -e "$d"
+          mkdir -p "$d"
+          curl --fail --silent --show-error --location 'https://cdn.creativeclaw.co/u/69e143dc/images/2561e4c3-b038-4607-86fb-3928523ec025.jpg' -o "$d/scene-01.jpg"
+          curl --fail --silent --show-error --location 'https://cdn.creativeclaw.co/u/69e143dc/images/dd3e8c9b-f20f-4ee9-9aa3-5a401cbc3249.jpg' -o "$d/scene-02.jpg"
+          curl --fail --silent --show-error --location 'https://cdn.creativeclaw.co/u/69e143dc/images/a7a2c9a6-eda2-4a3f-90c6-876592e4fc5b.jpg' -o "$d/scene-03.jpg"
+          curl --fail --silent --show-error --location 'https://cdn.creativeclaw.co/u/69e143dc/images/e5874fbe-1f5a-4a86-a6ca-553568c21e16.jpg' -o "$d/scene-04.jpg"
+          curl --fail --silent --show-error --location 'https://cdn.creativeclaw.co/u/69e143dc/images/6ae023a3-25f2-4f1f-808a-0f9a42c02e6f.jpg' -o "$d/scene-05.jpg"
+          curl --fail --silent --show-error --location 'https://cdn.creativeclaw.co/u/69e143dc/images/9b735aae-6f81-4e43-8f8b-132f8804b5a9.jpg' -o "$d/scene-06.jpg"
+          curl --fail --silent --show-error --location 'https://cdn.creativeclaw.co/u/69e143dc/images/7e9c37de-110d-4ec1-aef4-19d8fdd40e62.jpg' -o "$d/scene-07.jpg"
+          cat > /tmp/e050-sha256 <<'EOF'
+          abd1ac3bd10d422bb74d12c5f55c5866e7425ae2bdb6d35a16d8ee0c6555ade5  kids/jori-flimm/relaunch-v2/assets/episode-050-v1/scene-01.jpg
+          8e98e2e01f63d85046c90d66da01af5a27ca5a893ddd53ff889c00d639094e28  kids/jori-flimm/relaunch-v2/assets/episode-050-v1/scene-02.jpg
+          b8187450dc2226cfca23e76c6a9d549e4899aa1610ef2f337fdf0466f92fdf19  kids/jori-flimm/relaunch-v2/assets/episode-050-v1/scene-03.jpg
+          15d905f61a2d4f355990e0dff24f3be4421077418aabc50efacc0ba15456f0ca  kids/jori-flimm/relaunch-v2/assets/episode-050-v1/scene-04.jpg
+          cee489cf5d35f12e1ceb581610526cdd7599093da87854db87f978a7d6fdb7e6  kids/jori-flimm/relaunch-v2/assets/episode-050-v1/scene-05.jpg
+          6450e89f6a5c09e45f7649c120cb987ad32eb6fb521fb4fc9be2d90e1ea1faf2  kids/jori-flimm/relaunch-v2/assets/episode-050-v1/scene-06.jpg
+          89bbffd72f2aca34da86596feec76686920c9dd53475ab69aa692bd7f1fc7465  kids/jori-flimm/relaunch-v2/assets/episode-050-v1/scene-07.jpg
+          EOF
+          sha256sum -c /tmp/e050-sha256
+          python3 - <<'PY'
+          from pathlib import Path
+          from PIL import Image
+          d=Path('kids/jori-flimm/relaunch-v2/assets/episode-050-v1')
+          p=sorted(d.glob('scene-*.jpg'))
+          assert len(p)==7 and len({x.read_bytes() for x in p})==7
+          for x in p:
+              with Image.open(x) as im: assert im.size==(720,1280), (x,im.size)
+          print('JORI_E050_SEVEN_NEW_ASSETS_VERIFIED')
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add "$d"
+          git commit -m 'Add seven new scene images for Jori episode 050'
+          git push origin HEAD:feature/jori-flimm-neustart-folge001
+
