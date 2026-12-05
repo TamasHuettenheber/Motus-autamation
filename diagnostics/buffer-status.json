@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-04T23:49:29.582576+00:00",
+  "checked_at_utc": "2026-12-05T07:29:05.621395+00:00",
   "organization": {
     "id": "6ab500dfc949088b0ba1e58f",
     "name": "My organization"
@@ -118,15 +118,15 @@
     {
       "id": "6b11f3ca77154279a91d8356",
       "text": "Dein bisheriger Erfolg fühlt sich plötzlich wie eine Pflicht zur Wiederholung an. Du hast Angst, den eigenen Standard zu unterschreiten und nimmst dir deshalb nur noch vor, was du sicher beherrschst. Das blockiert jede echte Weiterentwicklung und erzeugt inneren Druck. Erlaube dir heute ganz bewusst, wieder Anfänger zu sein, bei dem Fehler normal sind und Lernkurven steigen dürfen. Echte Entwicklung braucht Neugier statt ständiger Selbstbestätigung. Speichere diesen Beitrag, um dich daran zu erinnern.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Daybreak (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-05T06:00:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-05T06:01:27.897Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7715695889343384871",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-05-0700.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b11f3ca77154279a91d8356_video.mp4"
         }
       ]
     },
