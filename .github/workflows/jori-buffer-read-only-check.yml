@@ -75,3 +75,5 @@ jobs:
 # E049 live queue precheck 2026-12-04 before guarded release.
 
 # E049 post-schedule exact-once verification 2026-12-04 after Buffer post 6b126f1d8bc82fb2c61586ee.
+
+# E050 live queue precheck 2026-12-05 before production.
