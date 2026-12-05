@@ -1,27 +1,27 @@
 {
   "series": "Jori & Flimm",
   "branch": "feature/jori-flimm-neustart-folge001",
-  "updated_at": "2026-12-04T08:45:00+01:00",
-  "latest_fully_qc_episode": 49,
-  "latest_scheduled_episode": 49,
-  "next_episode_number": 50,
-  "latest_title": "Die Glocke, die der Wind weckte",
-  "next_continuity_anchor": "Oben wartete ein rundes Fenster mit vier leuchtenden Scheiben: Schneeflocke, Regentropfen, Herbstblatt und Sonnenstrahl. Der Sternenkompass in Joris Hand glühte gleichzeitig eisblau und warmgolden. Welche Scheibe konnte zwei Gegensätze zugleich tragen?",
-  "video_path": "published/jori-flimm-2026-12-09-e049-v1.mp4",
+  "updated_at": "2026-12-05T08:44:00+01:00",
+  "latest_fully_qc_episode": 50,
+  "latest_scheduled_episode": 50,
+  "next_episode_number": 51,
+  "latest_title": "Das Fenster aus Frost und Wärme",
+  "next_continuity_anchor": "Am Ende standen vier Türen: Frühlingsblüte, Sommersonne, Herbstblatt und Winterschneeflocke. Über einem Sockel schwebte ein schlafender Samen. Eine leise Stimme fragte: In welcher Jahreszeit erwacht ein Samen zuerst?",
+  "video_path": "published/jori-flimm-2026-12-10-e050-v1.mp4",
   "buffer": {
-    "post_id": "6b126f1d8bc82fb2c61586ee",
+    "post_id": "6b13c08c7dfe7571aa3cbc8e",
     "status": "scheduled",
     "channel": "@jori.flimm",
     "channel_id": "6ad948ea778b240e2f839607",
-    "due_at": "2026-12-09T13:00:00.000Z",
-    "local_time": "2026-12-09T14:00:00+01:00"
+    "due_at": "2026-12-10T13:00:00.000Z",
+    "local_time": "2026-12-10T14:00:00+01:00"
   },
   "evidence": {
-    "queue_precheck_run_id": 47290301618,
-    "preview_run_id": 47289268026,
-    "final_qc_run_id": 47289268026,
-    "release_run_id": 47291398445,
-    "postcheck_run_id": 47291612437
+    "queue_precheck_run_id": 47495237302,
+    "preview_run_id": 47494518455,
+    "final_qc_run_id": 47494518455,
+    "release_run_id": 47495383546,
+    "postcheck_run_id": 47495493707
   },
   "holiday_reservations": {
     "christmas": {
