@@ -1725,3 +1725,19 @@ Nachtrag MOTUS-T-DUP-20261205, checked_at 2026-12-05T05:19:25Z (06:19 MEZ): Jetz
 
 ## MOTUS-T-20261205-0700-LIVE – 05.12.2026, 08:15 MEZ
 **Besitzer:** MOTUS – Technik & Reparatur; Scheduler übergreifend USCHI (MOTUS-T-SCHEDULER). **checked_at Prüfzeit:** 2026-12-05T07:15:04Z. **Status:** LIVE_NACHWEIS_AUSSTEHEND, kein belegter Publikationsausfall. Post 6b11f3ca77154279a91d8356, dueAt 2026-12-05T06:00:00.000Z; Originalsnapshot SHA 186602532d44b68082ccff22a0d0e90f774f102b, checked_at_utc 2026-12-04T23:49:29.582576+00:00, status scheduled, externalLink null (vor Termin). Sieben weitere künftige Solltermine 05./06.12. im selben Snapshot exakt einmal scheduled mit korrektem dueAt und den oben dokumentierten IDs. Aktuelle direkte Issue-Liste #127/#128 je einmal geschlossen; alle acht unveränderten positiven MP4-Blobs bestätigt. Keine neuen MOTUS-Renderer oder aktiven Recovery-Runs. Letzter regulärer Monitor 47449758202, älter als Fälligkeit; Alt-Monitor 46844809269 weiterhin einziger queued Run. Aktueller Monitor-Code hat den vorgesehenen due-slot-Gate, kein neuer ausgeführter Codefehler belegt. Neuer Jori-Read-only-Run 47492901936 ist kein MOTUS-Statusnachweis. Metricool TKPO02/03/05 für den neuen Tag 05.12. bis 08:15 MEZ liefert rows=[], kein Ersatznachweis. CH-WKST04 online, freigegebene ID bestätigt; lokale API-Voraussetzung nicht nachweislich geändert, daher kein wiederholter Geräte-/Credential-Versuch, kein Fallback. START_HIER und eigener Stand gelesen, AgentMail delta ab 00:00Z leer. Keine zusätzliche Ausführung oder Produktions-/Post-/Aktivierungsänderung. D+2 07.12. erst nach 22:37 prüfen. Nächste Voraussetzung: regulärer Monitor mit Snapshot nach 06:00Z bzw. verfügbarer bereits autorisierter Buffer-Lesezugang. Keine neue Nutzerhandlung; keine Reparatur ohne belegte fehlgeschlagene Stufe.
+
+## MOTUS-T-20261205-0700-LIVE – Abschluss 05.12.2026, 09:05 MEZ
+**Besitzer:** MOTUS – Technik & Reparatur. **Status:** VERÖFFENTLICHUNG_NACHGEWIESEN; kein Publikationsausfall, keine Recovery erforderlich. Regulärer [Buffer-Monitor 47494260209](https://github.com/TamasHuettenheber/Motus-autamation/actions/runs/47494260209), Job 145593702089, schedule/success, Original-Log BUFFER_GATE_QUERY scheduled_post_now_due, BUFFER_STATUS_COMMIT_OK. Originalsnapshot SHA 54901923990f39ca3e95e5ef519f78740334deb2, checked_at 2026-12-05T07:29:05.621395+00:00. D/D+1: acht eindeutige IDs und acht korrekte dueAt, keine Duplikate im Snapshot. Originale je einmal #127/#128 geschlossen, QC/Renderer success für je vier MP4 laut Abschlusskommentar. Einzelbelege UTC:
+
+| postId | dueAt | status | externalLink |
+|---|---|---|---|
+| 6b11f3ca77154279a91d8356 | 2026-12-05T06:00:00.000Z | sent | https://tiktok.com/@motus614/video/7715695889343384871 |
+| 6b11f191f80adeaeb7cfc69c | 2026-12-05T11:00:00.000Z | scheduled | null |
+| 6b11f17d229a54eca2fe230c | 2026-12-05T17:30:00.000Z | scheduled | null |
+| 6b11f148937dd5358c1d7dff | 2026-12-05T21:00:00.000Z | scheduled | null |
+| 6b13496feaa13026b61be5b8 | 2026-12-06T06:00:00.000Z | scheduled | null |
+| 6b134937553e4aa09cc9caa8 | 2026-12-06T11:00:00.000Z | scheduled | null |
+| 6b1349157dfe7571aa0a5e60 | 2026-12-06T17:30:00.000Z | scheduled | null |
+| 6b134936553e4aa09cc9ca65 | 2026-12-06T21:00:00.000Z | scheduled | null |
+
+07:00 MEZ tatsächlich sentAt 06:01:27.897Z (07:01:27 MEZ). Kein neuer MOTUS-Renderer/Recovery in heutiger Run-Liste. START_HIER und eigener Stand gelesen; CH-WKST04 online, freigegebene ID bestätigt, keine Geräteaktion. AgentMail-Delta: ausschließlich Jori-Folge-050-Asset-Import-Fehlermeldung; nachfolgender Jori-Import 47494358565 und Release 47495634616 erfolgreich, außerhalb MOTUS-Technik, kein Eingriff. Keine Behördenprüfung vor 11 Uhr. Keine zusätzlichen Läufe, Aktivierungs-, Post- oder Produktionsänderungen. MOTUS-T-SCHEDULER weiterhin WARTET_EXTERN/USCHI; keine neue Ursacheninformation, pünktliche D+2-Erzeugung heute 22:37 MEZ erst danach prüfen.
