@@ -1,0 +1,42 @@
+{
+  "items": [
+    {
+      "kind": "speech",
+      "text": "Oben an der Wendeltreppe wartete das runde Fenster. Schneeflocke, Regentropfen, Herbstblatt und Sonnenstrahl leuchteten in vier Scheiben.",
+      "start": 0.0,
+      "end": 12.96,
+      "duration": 12.96
+    },
+    {
+      "kind": "speech",
+      "text": "Der Sternenkompass glühte links eisblau und rechts warmgolden. Jori prüfte damit nacheinander die Symbole. Die Schneeflocke blieb nur kalt. Der Sonnenstrahl blieb nur warm. Das Blatt wirbelte trocken. Doch im Regentropfen entstanden oben Eiskristalle, während unten goldener Dampf aufstieg. Flimm zeigte mit beiden Pfoten darauf, und der Sternenvogel zog einen funkelnden Kreis um die Scheibe.",
+      "start": 12.96,
+      "end": 45.82,
+      "duration": 32.86
+    },
+    {
+      "kind": "speech",
+      "text": "Welche Scheibe konnte Kälte und Wärme zugleich tragen: A die Schneeflocke, B den Regentropfen, C das Herbstblatt oder D den Sonnenstrahl?",
+      "start": 45.82,
+      "end": 60.65,
+      "duration": 14.83
+    },
+    {
+      "kind": "pause",
+      "text": "",
+      "start": 60.65,
+      "end": 67.65,
+      "duration": 7.0
+    },
+    {
+      "kind": "speech",
+      "text": "B, der Regentropfen! Wasser kann zu kaltem Eis gefrieren und als warmer Dampf aufsteigen. Nur der Regentropfen verband beides. Jori berührte die Scheibe. Sofort öffnete sie sich wie eine flüssige Tür. Ein Rand aus Frost und warmer Nebel bildeten gemeinsam einen Durchgang. Dahinter flossen Winterkälte, Frühlingsblüten, Sommersonne und Herbstlaub als vier leuchtende Bänder durch einen langen Saal. Jori ging voran, Flimm hüpfte neben ihr, und der Sternenvogel flog funkelnd voraus. Am Ende standen vier Türen: Frühlingsblüte, Sommersonne, Herbstblatt und Winterschneeflocke. Über einem Sockel schwebte ein schlafender Samen. Eine leise Stimme fragte: In welcher Jahreszeit erwacht ein Samen zuerst?",
+      "start": 67.65,
+      "end": 130.04,
+      "duration": 62.39
+    }
+  ],
+  "duration": 130.04,
+  "provider": "Gemini TTS 3.8",
+  "speaker_id": "Sulafat"
+}
