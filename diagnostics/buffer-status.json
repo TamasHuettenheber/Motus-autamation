@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-05T17:03:46.787032+00:00",
+  "checked_at_utc": "2026-12-05T23:09:11.891882+00:00",
   "organization": {
     "id": "6ab500dfc949088b0ba1e58f",
     "name": "My organization"
@@ -73,30 +73,30 @@
     {
       "id": "6b11f148937dd5358c1d7dff",
       "text": "Eine Entscheidung lässt sich nicht mehr ändern und du spielst sie im Kopf immer neu durch. Frage nach der Lehre statt nach der nächsten Selbstanklage. Verantwortung ist keine Dauerstrafe. Was hat dir in so einem Moment geholfen? Kommentiere deine Erfahrung.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – The Journey (Kroc's Theme) (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-05T21:00:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-05T21:03:58.142Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7715928338220502305",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-05-2200.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b11f148937dd5358c1d7dff_video.mp4"
         }
       ]
     },
     {
       "id": "6b11f17d229a54eca2fe230c",
       "text": "Ihr erinnert euch völlig unterschiedlich an eine gemeinsame Reise und jeder hält seine eigene Version für die absolut richtige. Sofort entsteht eine kleine Diskussion darüber, wer recht hat. Erzähle stattdessen einfach ruhig, was genau dir persönlich in Erinnerung geblieben ist, und lass die Sicht des anderen unkommentiert daneben stehen. Unterschiedliche Perspektiven zeigen, dass Erlebnisse durch unsere eigene Wahrnehmung geprägt sind. Folge unserem Kanal für mehr Klarheit.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Home (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-05T17:30:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-05T17:33:06.800Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7715873997778455841",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-05-1830.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b11f17d229a54eca2fe230c_video.mp4"
         }
       ]
     },
