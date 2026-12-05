@@ -214,7 +214,7 @@
         "topic": "Stärken benennen",
         "hook": "Ein Mensch in deiner Nähe redet sich selbst ständig klein.",
         "action": "Nenne eine konkrete Stärke, die du beobachtet hast. Ehrliche Ermutigung ist mehr als pauschaler Trost.",
-        "motif": "anerkennung"
+        "motif": "selbstzweifel_staerken"
       },
       {
         "topic": "Freundschaft und Freiraum",
@@ -382,6 +382,12 @@
       "Wer aufrichtigen Dank hört, versteht besser, welche Wirkung sein Beitrag für andere hatte.",
       "Ehrliche Würdigung stärkt das Miteinander.",
       "Achte darauf, auch unscheinbare Tätigkeiten wahrzunehmen, und gib einem Menschen eine Rückmeldung, der sonst selten im Mittelpunkt steht."
+    ],
+    "selbstzweifel_staerken": [
+      "Wenn jemand an sich zweifelt, nenne eine Situation, in der diese Person eine Schwierigkeit selbstständig bewältigt hat.",
+      "Beschreibe lieber das beobachtete Verhalten als eine allgemeine Eigenschaft, damit dein Gegenüber das Beispiel nachvollziehen kann.",
+      "Ein konkretes Beispiel macht Mut.",
+      "Lass dem Menschen Zeit, deine Beobachtung anzunehmen, ohne ihn zu einer sofortigen positiven Selbsteinschätzung zu drängen."
     ],
     "beziehungen": [
       "Verlässliche Beziehungen wachsen durch kleine, ehrlich gemeinte Kontakte.",
