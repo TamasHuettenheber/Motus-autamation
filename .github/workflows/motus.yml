@@ -214,7 +214,12 @@ jobs:
                              and re.search(r'\b(?:hilfe|unterstuetzung)\b',text) is not None
                              and re.search(r'\b(?:biet\w*|angebot\w*)\b',text) is not None
                              and re.search(r'\b(?:nimm|annehm\w*|revanchier\w*|gegenleistung)\b',text) is not None)
-          conversation_scene=conversation_scene or support_scene or help_accept_scene
+          # #128: spoken thanks for unnoticed work is a social interaction, not a phone scene.
+          gratitude_scene=(output.endswith('-1830')
+                           and re.search(r'(?<![a-z])(?:hintergrund|unsichtbar\w*|unscheinbar\w*|unauffaellig\w*)(?![a-z])',text) is not None
+                           and re.search(r'(?<![a-z])(?:arbeit|taetigkeit\w*|aufgabe\w*|geleistet|beitrag)(?![a-z])',text) is not None
+                           and re.search(r'(?<![a-z])(?:dank\w*|anerkennung|wuerdig\w*)(?![a-z])',text) is not None)
+          conversation_scene=conversation_scene or support_scene or help_accept_scene or gratitude_scene
           # For evening detachment from work, illustrate the recovery action rather
           # than the workplace that the speaker is trying to leave behind.
           off_work_scene=(output.endswith('-2200')
