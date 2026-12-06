@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-06T16:59:07.932434+00:00",
+  "checked_at_utc": "2026-12-06T23:14:20.582119+00:00",
   "organization": {
     "id": "6ab500dfc949088b0ba1e58f",
     "name": "My organization"
@@ -73,30 +73,30 @@
     {
       "id": "6b134936553e4aa09cc9ca65",
       "text": "Eine wichtige Nachricht bleibt unbeantwortet und du vermutest sofort eine persönliche Ablehnung oder Desinteresse. Mach dir bewusst, dass du die wahren Gründe für das Ausbleiben der Antwort noch gar nicht kennst. Eine neutrale Beobachtung ist niemals automatisch mit einer negativen Bedeutung gleichzusetzen. Trenne die reinen Fakten von deinen eigenen Vermutungen, um ruhiger in den Feierabend zu gehen. Folge unserem Kanal für tägliche Impulse zu mehr innerer Klarheit.\n\n#motus #kommunikation #alltagspsychologie #selbstentwicklung #mentaleklarheit\n\nMusik: Tanner Helland – Lost Islands (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-06T21:00:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-06T21:03:31.015Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7716299174039407911",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-06-2200.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b134936553e4aa09cc9ca65_video.mp4"
         }
       ]
     },
     {
       "id": "6b1349157dfe7571aa0a5e60",
       "text": "Jemand hat im Hintergrund viel geleistet und kaum Anerkennung bekommen. Sag konkret, was dir geholfen hat. Ein ehrlicher Dank macht unsichtbare Arbeit sichtbar. Ehrliche Würdigung stärkt das Miteinander. Schick den Gedanken jemandem, mit dem du darüber sprechen möchtest.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Remember (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-06T17:30:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-06T17:32:46.134Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7716244967638846759",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-06-1830.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b1349157dfe7571aa0a5e60_video.mp4"
         }
       ]
     },
