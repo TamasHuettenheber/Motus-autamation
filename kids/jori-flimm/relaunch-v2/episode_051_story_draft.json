@@ -1,0 +1,87 @@
+{
+  "series": "Jori & Flimm",
+  "season": "Neustart",
+  "episode_number": 51,
+  "series_version": "relaunch-v2",
+  "title": "Der Samen hinter der Frühlingstür",
+  "hook": "Vor Jori standen die vier Jahreszeiten-Türen. Über dem Sockel schwebte der schlafende Samen und wartete auf die Jahreszeit, in der er zuerst erwacht.",
+  "story": "Jori führte den Sternenkompass an jede Tür. Hinter der Winterschneeflocke ruhte der Samen unter Eis. Hinter dem Herbstblatt sank er tief in die Erde. Hinter der Sommersonne war der Boden warm, doch die Pflanze stand bereits groß und voller Blätter. Nur hinter der Frühlingsblüte fielen sanfter Regen und warme Lichtpunkte auf die Erde. Der Samen bekam eine winzige grüne Spitze. Flimm hüpfte aufgeregt, und der Sternenvogel ließ goldene Funken wie Regentropfen herabfallen.",
+  "question": "Welche Tür lässt den Samen zuerst erwachen: A die Frühlingsblüte, B die Sommersonne, C das Herbstblatt oder D die Winterschneeflocke?",
+  "answer": "A, die Frühlingsblüte!",
+  "after": "Im Frühling werden Licht und Erde wärmer, und Regen gibt dem Samen Wasser. Dann beginnt er zu keimen. Jori berührte die Frühlingsblüte. Die Tür öffnete sich, und der Samen fiel sanft in ein Beet aus Sternenstaub. Sofort wuchs eine leuchtende Ranke empor. Ihre Blätter bildeten eine Wendeltreppe. Jori stieg hinauf, Flimm hüpfte von Blatt zu Blatt, und der Sternenvogel flog kreisend neben ihnen. Oben wartete ein gläserner Garten über den Wolken. Darin schliefen silberne Blüten, die ihre Köpfe fest geschlossen hielten.",
+  "cliff": "In der Mitte hingen drei Lichtglocken: eine rosafarbene für die Morgendämmerung, eine goldene für den Mittag und eine blaue für den Mond. Eine Tafel fragte: Welche Glocke weckt die Blüten als Erste?",
+  "riddle": {
+    "type": "seed_wakes_in_spring",
+    "question": "Welche Tür lässt den Samen zuerst erwachen: A die Frühlingsblüte, B die Sommersonne, C das Herbstblatt oder D die Winterschneeflocke?",
+    "answer": "A – Frühlingsblüte",
+    "evidence_in_story": "Im Winter ruht der Samen unter Eis, im Herbst sinkt er in die Erde und im Sommer ist die Pflanze bereits groß. Nur beim Frühling zeigen warmer Regen, Licht und die erste grüne Spitze das Erwachen.",
+    "pause_seconds": 7
+  },
+  "clue_mode": "match_seed_germination_to_spring",
+  "clues": [
+    "A: Frühlingsblüte",
+    "B: Sommersonne",
+    "C: Herbstblatt",
+    "D: Winterschneeflocke"
+  ],
+  "correct": 0,
+  "puzzle_visual": "Ein TikTok-sicheres Rätselschild zeigt vier Jahreszeiten-Türen mit den Antworten Frühlingsblüte, Sommersonne, Herbstblatt und Winterschneeflocke. Frage, Hinweis und alle Optionen liegen vollständig zwischen x=60 und x=540 und unterhalb y=180; rechter Bedienbereich und untere Beschriftungszone bleiben frei.",
+  "continuity": "Setzt ohne Zeitsprung am Samen-und-Jahreszeiten-Türen-Cliffhanger von Folge 050 im langen Saal ein.",
+  "voice": {
+    "provider": "Gemini TTS 3.8",
+    "model": "gemini-3.8-flash-lite-tts",
+    "speaker_id": "Sulafat"
+  },
+  "tts_status": "pending_verified_free_tier",
+  "scene_briefs": [
+    "Direkter Anschluss: Jori und Flimm vor vier Jahreszeiten-Türen; ein schlafender Samen schwebt über einem Sockel.",
+    "Der Kompass prüft Winter, Herbst und Sommer: Samen unter Eis, tief in Erde und bereits ausgewachsene Sommerpflanze.",
+    "Hinter der Frühlingsblüte treffen sanfter Regen und warmes Licht die Erde; am Samen erscheint eine grüne Spitze.",
+    "Rätselszene mit vier klar getrennten Antworten Frühlingsblüte, Sommersonne, Herbstblatt und Winterschneeflocke.",
+    "Lösung: Die Frühlingsblüte öffnet sich; der Samen fällt in Sternenstaub und beginnt zu keimen.",
+    "Eine leuchtende Ranke wächst zur Blätter-Wendeltreppe; Jori, Flimm und Sternenvogel steigen hinauf.",
+    "Cliffhanger: gläserner Wolkengarten mit geschlossenen Silberblüten und drei Lichtglocken für Morgen, Mittag und Mond."
+  ],
+  "visuals": [
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-051-v1/scene-01.jpg",
+      "scene": 1,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-051-v1/scene-02.jpg",
+      "scene": 2,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-051-v1/scene-03.jpg",
+      "scene": 3,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-051-v1/scene-04.jpg",
+      "scene": 4,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-051-v1/scene-05.jpg",
+      "scene": 5,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-051-v1/scene-06.jpg",
+      "scene": 6,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-051-v1/scene-07.jpg",
+      "scene": 7,
+      "generated": true
+    }
+  ],
+  "created_at": "2026-12-06T08:12:00+01:00",
+  "status": "STORY_AND_SEVEN_NEW_IMAGES_READY_TTS_PENDING",
+  "previous_cliffhanger": "Am Ende standen vier Türen: Frühlingsblüte, Sommersonne, Herbstblatt und Winterschneeflocke. Über einem Sockel schwebte ein schlafender Samen. Eine leise Stimme fragte: In welcher Jahreszeit erwacht ein Samen zuerst?",
+  "narration": "Vor Jori standen die vier Jahreszeiten-Türen. Über dem Sockel schwebte der schlafende Samen und wartete auf die Jahreszeit, in der er zuerst erwacht. [[SEGMENT]] Jori führte den Sternenkompass an jede Tür. Hinter der Winterschneeflocke ruhte der Samen unter Eis. Hinter dem Herbstblatt sank er tief in die Erde. Hinter der Sommersonne war der Boden warm, doch die Pflanze stand bereits groß und voller Blätter. Nur hinter der Frühlingsblüte fielen sanfter Regen und warme Lichtpunkte auf die Erde. Der Samen bekam eine winzige grüne Spitze. Flimm hüpfte aufgeregt, und der Sternenvogel ließ goldene Funken wie Regentropfen herabfallen. [[SEGMENT]] Welche Tür lässt den Samen zuerst erwachen: A die Frühlingsblüte, B die Sommersonne, C das Herbstblatt oder D die Winterschneeflocke? [[PAUSE:7]] A, die Frühlingsblüte! Im Frühling werden Licht und Erde wärmer, und Regen gibt dem Samen Wasser. Dann beginnt er zu keimen. Jori berührte die Frühlingsblüte. Die Tür öffnete sich, und der Samen fiel sanft in ein Beet aus Sternenstaub. Sofort wuchs eine leuchtende Ranke empor. Ihre Blätter bildeten eine Wendeltreppe. Jori stieg hinauf, Flimm hüpfte von Blatt zu Blatt, und der Sternenvogel flog kreisend neben ihnen. Oben wartete ein gläserner Garten über den Wolken. Darin schliefen silberne Blüten, die ihre Köpfe fest geschlossen hielten. In der Mitte hingen drei Lichtglocken: eine rosafarbene für die Morgendämmerung, eine goldene für den Mittag und eine blaue für den Mond. Eine Tafel fragte: Welche Glocke weckt die Blüten als Erste?",
+  "narration_tts": "Vor Jori standen die vier Jahreszeiten-Türen. Über dem Sockel schwebte der schlafende Samen und wartete auf die Jahreszeit, in der er zuerst erwacht. [[SEGMENT]] Jori führte den Sternenkompass an jede Tür. Hinter der Winterschneeflocke ruhte der Samen unter Eis. Hinter dem Herbstblatt sank er tief in die Erde. Hinter der Sommersonne war der Boden warm, doch die Pflanze stand bereits groß und voller Blätter. Nur hinter der Frühlingsblüte fielen sanfter Regen und warme Lichtpunkte auf die Erde. Der Samen bekam eine winzige grüne Spitze. Flimm hüpfte aufgeregt, und der Sternenvogel ließ goldene Funken wie Regentropfen herabfallen. [[SEGMENT]] Welche Tür lässt den Samen zuerst erwachen: A die Frühlingsblüte, B die Sommersonne, C das Herbstblatt oder D die Winterschneeflocke? [[PAUSE:7]] A, die Frühlingsblüte! Im Frühling werden Licht und Erde wärmer, und Regen gibt dem Samen Wasser. Dann beginnt er zu keimen. Jori berührte die Frühlingsblüte. Die Tür öffnete sich, und der Samen fiel sanft in ein Beet aus Sternenstaub. Sofort wuchs eine leuchtende Ranke empor. Ihre Blätter bildeten eine Wendeltreppe. Jori stieg hinauf, Flimm hüpfte von Blatt zu Blatt, und der Sternenvogel flog kreisend neben ihnen. Oben wartete ein gläserner Garten über den Wolken. Darin schliefen silberne Blüten, die ihre Köpfe fest geschlossen hielten. In der Mitte hingen drei Lichtglocken: eine rosafarbene für die Morgendämmerung, eine goldene für den Mittag und eine blaue für den Mond. Eine Tafel fragte: Welche Glocke weckt die Blüten als Erste?"
+}
