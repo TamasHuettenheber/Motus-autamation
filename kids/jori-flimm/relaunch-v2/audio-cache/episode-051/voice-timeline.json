@@ -1,0 +1,42 @@
+{
+  "items": [
+    {
+      "kind": "speech",
+      "text": "Vor Jori standen die vier Jahreszeiten-Türen. Über dem Sockel schwebte der schlafende Samen und wartete auf die Jahreszeit, in der er zuerst erwacht.",
+      "start": 0.0,
+      "end": 12.87,
+      "duration": 12.87
+    },
+    {
+      "kind": "speech",
+      "text": "Jori führte den Sternenkompass an jede Tür. Hinter der Winterschneeflocke ruhte der Samen unter Eis. Hinter dem Herbstblatt sank er tief in die Erde. Hinter der Sommersonne war der Boden warm, doch die Pflanze stand bereits groß und voller Blätter. Nur hinter der Frühlingsblüte fielen sanfter Regen und warme Lichtpunkte auf die Erde. Der Samen bekam eine winzige grüne Spitze. Flimm hüpfte aufgeregt, und der Sternenvogel ließ goldene Funken wie Regentropfen herabfallen.",
+      "start": 12.87,
+      "end": 52.87,
+      "duration": 40.0
+    },
+    {
+      "kind": "speech",
+      "text": "Welche Tür lässt den Samen zuerst erwachen: A die Frühlingsblüte, B die Sommersonne, C das Herbstblatt oder D die Winterschneeflocke?",
+      "start": 52.87,
+      "end": 67.98,
+      "duration": 15.11
+    },
+    {
+      "kind": "pause",
+      "text": "",
+      "start": 67.98,
+      "end": 74.98,
+      "duration": 7.0
+    },
+    {
+      "kind": "speech",
+      "text": "A, die Frühlingsblüte! Im Frühling werden Licht und Erde wärmer, und Regen gibt dem Samen Wasser. Dann beginnt er zu keimen. Jori berührte die Frühlingsblüte. Die Tür öffnete sich, und der Samen fiel sanft in ein Beet aus Sternenstaub. Sofort wuchs eine leuchtende Ranke empor. Ihre Blätter bildeten eine Wendeltreppe. Jori stieg hinauf, Flimm hüpfte von Blatt zu Blatt, und der Sternenvogel flog kreisend neben ihnen. Oben wartete ein gläserner Garten über den Wolken. Darin schliefen silberne Blüten, die ihre Köpfe fest geschlossen hielten. In der Mitte hingen drei Lichtglocken: eine rosafarbene für die Morgendämmerung, eine goldene für den Mittag und eine blaue für den Mond. Eine Tafel fragte: Welche Glocke weckt die Blüten als Erste?",
+      "start": 74.98,
+      "end": 131.41,
+      "duration": 56.43
+    }
+  ],
+  "duration": 131.41,
+  "provider": "Gemini TTS 3.8",
+  "speaker_id": "Sulafat"
+}
