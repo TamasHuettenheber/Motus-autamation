@@ -1841,3 +1841,19 @@ Mittagsslot tatsächlich gesendet 11:03:21.400Z (12:03:21 MEZ). Sechs Zukunftste
 
 ## MOTUS-T-20261206-1830-LIVE – 06.12.2026, 19:01 MEZ
 **Besitzer:** MOTUS – Technik & Reparatur. **Prüfzeit:** 2026-12-06T18:01:38Z (Laufzeitkontext). **Status:** LIVE_NACHWEIS_AUSSTEHEND, kein belegter Ausfall. PostId 6b1349157dfe7571aa0a5e60, dueAt 2026-12-06T17:30:00.000Z; Snapshot-Blob 62e338d5725bfc6d65f9e188507f447f769f037b, checked_at 2026-12-06T16:59:07.932434+00:00, scheduled, externalLink null (vor Fälligkeit). Acht eindeutige IDs und acht Solltermine im Snapshot, #128/#129 geschlossen und QC-Abschlusskommentare 7426874064/7449568379 erneut gelesen. [Regulärer Statuslauf 47677920316](https://github.com/TamasHuettenheber/Motus-autamation/actions/runs/47677920316), Job 146171927336 success, Original-Log 17:14:45Z NO_OPEN_MOTUS_DAY_BATCH. Metricool TKPO02/03/05 für 18:30–19:01 MEZ liefert ausschließlich die bereits nachgewiesenen Morgen-/Mittagslinks; kein neuer Abendnachweis. Nächste Voraussetzung: regulärer Buffer-Snapshot nach 17:30Z mit sent und externem TikTok-Link. Keine Recovery ohne belegte Störung, keine neuen Produktionsläufe. START_HIER auf verifizierter CH-WKST04 gelesen, keine Geräte-Schreibaktion; AgentMail-Delta seit 16:30Z leer. D+2 08.12. erst nach 22:37 MEZ. Scheduler-Zuständigkeit USCHI/WARTET_EXTERN unverändert.
+
+## MOTUS-T-20261206-2200-LIVE / MOTUS-T-SCHEDULER – 06.12.2026, 22:51 MEZ
+**Besitzer:** MOTUS – Technik & Reparatur (Live-Nachweis); USCHI (bestehende Scheduler-Eskalation). **Prüfzeit:** 2026-12-06T21:51:58Z. D/D+1: #128/#129 Original-Abschlusskommentare 7426874064/7449568379 mit je vier QC/Renderer-success und korrekten Sollterminen erneut geprüft. Buffer-Original `diagnostics/buffer-status.json` unverändert, Blob 62e338d5725bfc6d65f9e188507f447f769f037b, checked_at 2026-12-06T16:59:07.932434+00:00; 8 Posts, 8 eindeutige IDs, 8 eindeutige Solltermine (datierter Snapshot, keine aktuelle Live-Duplikatgarantie).
+
+| checked_at (UTC) | postId | dueAt (UTC) | status | externalLink |
+|---|---|---|---|---|
+| 2026-12-06T16:59:07.932434+00:00 | 6b13496feaa13026b61be5b8 | 2026-12-06T06:00:00.000Z | sent | https://tiktok.com/@motus614/video/7716066955475553569 |
+| 2026-12-06T16:59:07.932434+00:00 | 6b134937553e4aa09cc9caa8 | 2026-12-06T11:00:00.000Z | sent | https://tiktok.com/@motus614/video/7716144718618365223 |
+| 2026-12-06T16:59:07.932434+00:00 | 6b1349157dfe7571aa0a5e60 | 2026-12-06T17:30:00.000Z | scheduled | null |
+| 2026-12-06T16:59:07.932434+00:00 | 6b134936553e4aa09cc9ca65 | 2026-12-06T21:00:00.000Z | scheduled | null |
+| 2026-12-06T16:59:07.932434+00:00 | 6b14c0bb6f7991d6c50185bd | 2026-12-07T06:00:00.000Z | scheduled | null |
+| 2026-12-06T16:59:07.932434+00:00 | 6b14c0a48f3fff7d72abe3a2 | 2026-12-07T11:00:00.000Z | scheduled | null |
+| 2026-12-06T16:59:07.932434+00:00 | 6b14c0cb1835e1e9e90710db | 2026-12-07T17:30:00.000Z | scheduled | null |
+| 2026-12-06T16:59:07.932434+00:00 | 6b14c0a46f7991d6c5017c51 | 2026-12-07T21:00:00.000Z | scheduled | null |
+
+18:30 weiterhin LIVE_NACHWEIS_AUSSTEHEND; neu auch 22:00 nach Fälligkeit, kein belegter Ausfall: beide Statuswerte stammen von vor Fälligkeit. Metricool TKPO02/03/05 bis 22:51 MEZ nur bereits belegte Morgen-/Mittagslinks. D+2 08.12. erstmals nach 22:37 MEZ exakt gesucht: kein Tages-Issue gefunden. Letzter am jüngsten bekannten Commit abgefragter regulärer Producer 47690057693 (Job 146210224848 success, Original-Log 19:13Z/20:13 MEZ: DELAYED_SCHEDULE_D_PLUS_1_RECONCILIATION; ALREADY_EXISTS 129 closed); vor regulärem D+2-Zeitpunkt, kein gescheiterter D+2-Lauf belegt. Keine neue Ursache der bekannten Scheduler-Verzögerung; WARTET_EXTERN auf regulären Producer und aktuellen Buffer-Snapshot, kein eigener Dispatch/Issue. START_HIER auf identifizierter CH-WKST04 gelesen, AgentMail-Delta seit 20:45Z leer. Keine Geräte-Schreibaktion, zusätzlichen Produktionsläufe, Aktivierungs-, Workflow- oder Poständerungen.
