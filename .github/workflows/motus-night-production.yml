@@ -463,9 +463,10 @@ jobs:
           # Exact singular Du-imperatives prevent false positives such as
           # "Schreibtisch", "Beteiligten" and "es folgt".
           viewer_cta=re.compile(r"(?i)\b(?:kommentier(?:e)?|schreib(?:e)?|speicher(?:e)?|teile|folge|abonnier(?:e)?|erzähl(?:e)?|schick(?:e)?)\b")
+          save_button_cta=re.compile(r"(?i)\b(?:tippe|klicke|drücke)\s+auf\s+[„“\"]?speichern\b")
           def has_viewer_cta(value):
               last=re.split(r"(?<=[.!?])\s+",value.strip())[-1].strip()
-              if viewer_cta.search(last):
+              if viewer_cta.search(last) or save_button_cta.search(last):
                   return True
               # A specific final question addressed to the viewer is also a
               # natural comment CTA, even without "Schreib in die Kommentare".
@@ -475,11 +476,25 @@ jobs:
           def cta_kind(value):
               last=re.split(r"(?<=[.!?])\s+",value.strip())[-1].strip()
               if re.search(r"(?i)\b(?:kommentier(?:e)?|kommentare?\w*)\b",last):return 0
+              if save_button_cta.search(last):return 1
               if re.search(r"(?i)\b(?:speicher(?:e)?|merk(?:e)?)\b",last) and re.search(r"(?i)\b(?:beitrag|video|impuls|gedanken|erinnerung)\w*\b",last):return 1
               if re.search(r"(?i)\b(?:teile|schick(?:e)?)\b",last) and re.search(r"(?i)\b(?:jemand\w*|person|beitrag|video|impuls|gedanken|ihm|ihr)\b",last):return 2
               if re.search(r"(?i)\b(?:folge|abonnier(?:e)?)\b",last) and re.search(r"(?i)\b(?:motus|uns|unser\w*|kanal|impuls\w*|mehr)\b",last):return 3
               if last.endswith("?") and re.match(r"(?i)^(?:wie|was|welch\w*|wem|wen|wann|wo|würdest|hast|kennst|findest|wer)\b",last) and re.search(r"(?i)\b(?:du|dir|dich|dein\w*|euch|ihr|eur\w*)\b",last):return 0
               return None
+
+          def repeated_cta(value):
+              sentences=[s.strip() for s in re.split(r"(?<=[.!?])\s+",value.strip()) if s.strip()]
+              return len(sentences)>=2 and cta_kind(sentences[-1]) in (1,2,3) and cta_kind(sentences[-2])==cta_kind(sentences[-1])
+
+          def repair_repeated_cta(value,kind,low,high):
+              if not repeated_cta(value):return value
+              sentences=[s.strip() for s in re.split(r"(?<=[.!?])\s+",value.strip()) if s.strip()]
+              for idx in (-1,-2):
+                  candidate=" ".join(sentences[:idx]+(sentences[idx+1:] if idx==-2 else []))
+                  if low<=word_count(candidate)<=high and cta_kind(candidate)==kind and not repeated_cta(candidate):
+                      return candidate
+              return value
 
           def align_cta(value,kind,low,high):
               if cta_kind(value)==kind:return value
@@ -552,7 +567,20 @@ jobs:
               return min(choices)[3] if choices else value
           def repair_known_german(value):
               # #125: narrow singular adjective agreement repair; preserves wording and word count.
-              return re.sub(r"\b(deine|meine|seine|ihre|unsere|eure) echten Enttäuschung\b",r"\1 echte Enttäuschung",value,flags=re.IGNORECASE)
+              value=re.sub(r"\b(deine|meine|seine|ihre|unsere|eure) echten Enttäuschung\b",r"\1 echte Enttäuschung",value,flags=re.IGNORECASE)
+              # #129: verified ASCII spellings, not a global ae/oe/ue substitution.
+              replacements={"faellt":"fällt","zoegerst":"zögerst","rueckmeldung":"rückmeldung",
+                            "aushaeltst":"aushältst","souveraenitaet":"souveränität","naechsten":"nächsten",
+                            "spaeter":"später","erzaehlt":"erzählt","loesungen":"lösungen","wuerdest":"würdest",
+                            "wahrenaehe":"wahre Nähe","mitgefuehl":"mitgefühl","taegliche":"tägliche",
+                            "laengst":"längst","abschliessen":"abschließen"}
+              def correct(match):
+                  source=match.group(0)
+                  fixed=replacements[source.lower()]
+                  return fixed[0].upper()+fixed[1:] if source[0].isupper() else fixed
+              value=re.sub(r"\b(?:"+"|".join(replacements)+r")\b",correct,value,flags=re.IGNORECASE)
+              return re.sub(r"\bTippe auf Speichern, um diesen Impuls für später zu sichern\.",
+                            "Speichere diesen Impuls, wenn du dich später daran erinnern möchtest.",value,flags=re.IGNORECASE)
           # Known malformed generated construction, observed in the 20 Nov day issue.
           # A deterministic guard prevents the same nonsensical German from passing QC.
           malformed_german=re.compile(r"(?i)\b(?:charakter\s+deklarierten\s+wesenszüge|deklarierten\s+wesenszüge|ungespitzt\s+zuzustimmen)\b")
@@ -564,7 +592,7 @@ jobs:
               t=slot["time"]; value=str(slot.get("text","")).strip()
               repaired=repair_known_german(value)
               if repaired!=value:
-                  print("EDITORIAL_GRAMMAR_REPAIRED",target,t,"adjective_agreement")
+                  print("EDITORIAL_GRAMMAR_REPAIRED",target,t,"known_german")
                   value=repaired
                   slot["text"]=value
               card=editorial_today[t]
@@ -586,6 +614,10 @@ jobs:
               aligned=align_cta(value,expected_cta,low,high)
               if aligned==value:
                   aligned=repair_missing_cta(value,expected_cta,low,high,tokens(card["action"]))
+              deduped=repair_repeated_cta(aligned,expected_cta,low,high)
+              if deduped!=aligned:
+                  print("EDITORIAL_CTA_DEDUPED",target,t,"from_words",word_count(aligned),"to_words",word_count(deduped))
+                  aligned=deduped
               if aligned!=value:
                   print("EDITORIAL_CTA_ALIGNED",target,t,"from",cta_kind(value),"to",expected_cta)
                   value=aligned
@@ -604,6 +636,7 @@ jobs:
                   problems.append("non_latin")
               if not has_viewer_cta(value):problems.append("no_cta")
               if cta_kind(value)!=expected_cta:problems.append("cta_rotation")
+              if repeated_cta(value):problems.append("duplicate_cta")
               card_scenarios=scenario_keys(card["hook"]+" "+card["action"])
               if (scenario_keys(value)&recent_scenarios)-card_scenarios:
                   problems.append("semantic_repeat_off_plan")
