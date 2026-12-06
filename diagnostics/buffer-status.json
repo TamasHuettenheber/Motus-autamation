@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-06T07:16:36.353811+00:00",
+  "checked_at_utc": "2026-12-06T16:59:07.932434+00:00",
   "organization": {
     "id": "6ab500dfc949088b0ba1e58f",
     "name": "My organization"
@@ -103,15 +103,15 @@
     {
       "id": "6b134937553e4aa09cc9caa8",
       "text": "Dein Gegenüber wird im Gespräch plötzlich still und du möchtest diese Pause sofort mit weiteren Argumenten oder Worten füllen. Halte den Moment aus und stelle stattdessen eine offene Frage, ob noch etwas unklar geblieben ist. Echtes Verstehen und Verarbeiten braucht oft einfach einen kurzen Moment der inneren Ruhe. So entsteht echte Verbindung statt reiner Rededynamik. Speichere diesen Beitrag, wenn du das im nächsten Gespräch ausprobieren möchtest, um gelassener im Dialog zu bleiben.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Familiar Roads (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-06T11:00:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-06T11:03:21.400Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7716144718618365223",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-06-1200.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b134937553e4aa09cc9caa8_video.mp4"
         }
       ]
     },
