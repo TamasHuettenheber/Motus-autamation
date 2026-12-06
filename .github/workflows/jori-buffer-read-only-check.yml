@@ -81,3 +81,5 @@ jobs:
 # E050 post-QC live queue precheck 2026-12-05 before guarded release.
 
 # E050 post-schedule exact-once verification 2026-12-05 after Buffer post 6b13c08c7dfe7571aa3cbc8e.
+
+# E051 live queue precheck 2026-12-06 before production.
