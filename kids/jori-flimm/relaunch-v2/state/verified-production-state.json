@@ -1,27 +1,27 @@
 {
   "series": "Jori & Flimm",
   "branch": "feature/jori-flimm-neustart-folge001",
-  "updated_at": "2026-12-05T08:44:00+01:00",
-  "latest_fully_qc_episode": 50,
-  "latest_scheduled_episode": 50,
-  "next_episode_number": 51,
-  "latest_title": "Das Fenster aus Frost und Wärme",
-  "next_continuity_anchor": "Am Ende standen vier Türen: Frühlingsblüte, Sommersonne, Herbstblatt und Winterschneeflocke. Über einem Sockel schwebte ein schlafender Samen. Eine leise Stimme fragte: In welcher Jahreszeit erwacht ein Samen zuerst?",
-  "video_path": "published/jori-flimm-2026-12-10-e050-v1.mp4",
+  "updated_at": "2026-12-06T08:36:00+01:00",
+  "latest_fully_qc_episode": 51,
+  "latest_scheduled_episode": 51,
+  "next_episode_number": 52,
+  "latest_title": "Der Samen hinter der Frühlingstür",
+  "next_continuity_anchor": "Oben wartete ein gläserner Garten über den Wolken. Darin schliefen silberne Blüten. Drei Lichtglocken hingen in der Mitte: rosafarbene Morgendämmerung, goldener Mittag und blauer Mond. Welche Glocke weckt die Blüten als Erste?",
+  "video_path": "published/jori-flimm-2026-12-11-e051-v1.mp4",
   "buffer": {
-    "post_id": "6b13c08c7dfe7571aa3cbc8e",
+    "post_id": "6b15100d6f7991d6c5229226",
     "status": "scheduled",
     "channel": "@jori.flimm",
     "channel_id": "6ad948ea778b240e2f839607",
-    "due_at": "2026-12-10T13:00:00.000Z",
-    "local_time": "2026-12-10T14:00:00+01:00"
+    "due_at": "2026-12-11T13:00:00.000Z",
+    "local_time": "2026-12-11T14:00:00+01:00"
   },
   "evidence": {
-    "queue_precheck_run_id": 47495237302,
-    "preview_run_id": 47494518455,
-    "final_qc_run_id": 47494518455,
-    "release_run_id": 47495383546,
-    "postcheck_run_id": 47495493707
+    "queue_precheck_run_id": 47623324531,
+    "preview_run_id": 47622651507,
+    "final_qc_run_id": 47622651507,
+    "release_run_id": 47623468087,
+    "postcheck_run_id": 47623649263
   },
   "holiday_reservations": {
     "christmas": {
