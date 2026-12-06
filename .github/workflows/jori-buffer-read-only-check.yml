@@ -85,3 +85,5 @@ jobs:
 # E051 live queue precheck 2026-12-06 before production.
 
 # E051 post-QC live queue precheck 2026-12-06 before guarded release.
+
+# E051 post-schedule exact-once verification 2026-12-06 after Buffer post 6b15100d6f7991d6c5229226.
