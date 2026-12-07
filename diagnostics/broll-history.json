@@ -1,12 +1,6 @@
 {
   "uses": [
     {
-      "output_name": "motus-2026-11-14-1830",
-      "clip_id": "rain-window-32661246",
-      "source": "https://www.pexels.com/video/rainy-window-view-with-drops-on-glass-32661246/",
-      "used_at_utc": "2026-11-12T22:35:17.735099+00:00"
-    },
-    {
       "output_name": "motus-2026-11-14-0700",
       "clip_id": "study-writing-9198715",
       "source": "https://www.pexels.com/video/woman-thinking-and-writing-in-notebook-9198715/",
@@ -599,6 +593,12 @@
       "clip_id": "desk-thinking-5704904",
       "source": "https://www.pexels.com/video/woman-working-on-the-desk-5704904/",
       "used_at_utc": "2026-12-07T01:21:38.251255+00:00"
+    },
+    {
+      "output_name": "motus-2026-12-09-1200",
+      "clip_id": "work-laptop-8479274",
+      "source": "https://www.pexels.com/video/man-using-laptop-at-work-8479274/",
+      "used_at_utc": "2026-12-07T23:49:28.289268+00:00"
     }
   ]
 }
