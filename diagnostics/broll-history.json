@@ -1,12 +1,6 @@
 {
   "uses": [
     {
-      "output_name": "motus-2026-11-14-0700",
-      "clip_id": "study-writing-9198715",
-      "source": "https://www.pexels.com/video/woman-thinking-and-writing-in-notebook-9198715/",
-      "used_at_utc": "2026-11-12T22:35:24.810664+00:00"
-    },
-    {
       "output_name": "motus-2026-11-14-1200",
       "clip_id": "office-thinking-8873099",
       "source": "https://www.pexels.com/video/a-businesswoman-working-at-an-office-8873099/",
@@ -599,6 +593,12 @@
       "clip_id": "work-laptop-8479274",
       "source": "https://www.pexels.com/video/man-using-laptop-at-work-8479274/",
       "used_at_utc": "2026-12-07T23:49:28.289268+00:00"
+    },
+    {
+      "output_name": "motus-2026-12-09-0700",
+      "clip_id": "morning-writing-8085706",
+      "source": "https://www.pexels.com/video/a-person-writing-in-a-notebook-8085706/",
+      "used_at_utc": "2026-12-07T23:49:33.577375+00:00"
     }
   ]
 }
