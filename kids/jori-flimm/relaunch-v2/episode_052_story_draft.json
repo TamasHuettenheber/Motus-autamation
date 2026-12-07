@@ -1,0 +1,87 @@
+{
+  "series": "Jori & Flimm",
+  "season": "Neustart",
+  "episode_number": 52,
+  "series_version": "relaunch-v2",
+  "title": "Die Glocke des ersten Lichts",
+  "hook": "Im gläsernen Garten über den Wolken standen Jori, Flimm und der Sternenvogel vor den geschlossenen Silberblüten. Über ihnen hingen die rosafarbene Morgen-, die goldene Mittags- und die blaue Mondglocke.",
+  "story": "Jori hielt den Sternenkompass unter jede Glocke. Bei der blauen Mondglocke spiegelte sich nur die vergangene Nacht. Unter der goldenen Mittagsglocke stand die Sonne schon hoch. Als Jori zur rosafarbenen Glocke trat, fiel der allererste Lichtstrahl des Tages durch das Glasdach. Die Silberblüten drehten ihre geschlossenen Köpfe sofort zu ihm. Flimm zeigte auf einen feinen rosa Schimmer an den Blütenrändern, während der Sternenvogel einen leisen Morgenruf sang.",
+  "question": "Welche Glocke weckt die Silberblüten als Erste: A die rosafarbene Morgenglocke, B die goldene Mittagsglocke, C die blaue Mondglocke oder D alle drei gleichzeitig?",
+  "answer": "A, die rosafarbene Morgenglocke!",
+  "after": "Die Morgendämmerung bringt das erste Licht des neuen Tages. Sie erreicht die Blüten vor dem Mittag, während der Mond zur Nacht gehört. Jori zog am rosafarbenen Seil. Ein heller Glockenton glitt durch den Garten, und die Silberblüten öffneten sich eine nach der anderen. Flimm hüpfte zwischen funkelnden Blütenblättern, und der Sternenvogel flog eine goldene Spirale. Aus den Blüten stieg leuchtender Pollen auf. Er verband sich zu einer schmalen Brücke, die aus dem gläsernen Garten hinaus über die Wolken führte. Jori ging voraus, Flimm folgte mit vorsichtigen Sprüngen, und der Sternenvogel wies ihnen den Weg.",
+  "cliff": "Am anderen Ende wartete ein Kristallbrunnen. Vier Schalen standen um ihn: eine mit einer Wolke, eine mit einer Sonne, eine mit einem Mond und eine mit einem Stern. Unter dem Glasboden schliefen trockene Wurzeln. Nur von einer Schale führte ein feiner Kanal hinunter zu ihnen. Eine Tafel fragte: Welche Schale bringt das Wasser zu den Wurzeln?",
+  "riddle": {
+    "type": "first_light_wakes_flowers",
+    "question": "Welche Glocke weckt die Silberblüten als Erste: A die rosafarbene Morgenglocke, B die goldene Mittagsglocke, C die blaue Mondglocke oder D alle drei gleichzeitig?",
+    "answer": "A – rosafarbene Morgenglocke",
+    "evidence_in_story": "Die Mondglocke gehört zur vergangenen Nacht, beim Mittag steht die Sonne schon hoch. Nur bei der Morgenglocke fällt der allererste Lichtstrahl ein und die Blüten reagieren sofort.",
+    "pause_seconds": 7
+  },
+  "clue_mode": "match_first_daily_light_to_dawn",
+  "clues": [
+    "A: rosafarbene Morgenglocke",
+    "B: goldene Mittagsglocke",
+    "C: blaue Mondglocke",
+    "D: alle drei gleichzeitig"
+  ],
+  "correct": 0,
+  "puzzle_visual": "Ein TikTok-sicheres Rätselschild zeigt vier Antworten: rosafarbene Morgenglocke, goldene Mittagsglocke, blaue Mondglocke und alle drei gleichzeitig. Frage, Hinweis und alle Optionen liegen vollständig zwischen x=60 und x=540 und unterhalb y=180; rechter Bedienbereich und untere Beschriftungszone bleiben frei.",
+  "continuity": "Setzt ohne Zeitsprung im gläsernen Wolkengarten am Lichtglocken-Cliffhanger von Folge 051 ein.",
+  "voice": {
+    "provider": "Gemini TTS 3.8",
+    "model": "gemini-3.8-flash-lite-tts",
+    "speaker_id": "Sulafat"
+  },
+  "tts_status": "pending_verified_free_tier",
+  "scene_briefs": [
+    "Direkter Anschluss: Jori, Flimm und Sternenvogel im gläsernen Wolkengarten vor geschlossenen Silberblüten und drei Lichtglocken.",
+    "Jori prüft blaue Mond- und goldene Mittagsglocke; Nachtspiegel und hochstehende Sonne zeigen, dass beide nicht das erste Licht sind.",
+    "Bei der rosafarbenen Morgenglocke fällt der erste Tagesstrahl ein; Silberblüten drehen sich und schimmern rosa.",
+    "Rätselszene mit vier klaren Antworten: Morgen, Mittag, Mond oder alle gleichzeitig.",
+    "Lösung: Jori zieht das rosa Seil; Silberblüten öffnen sich, Flimm hüpft, der Sternenvogel fliegt eine goldene Spirale.",
+    "Leuchtender Pollen bildet eine schmale Brücke über den Wolken; Jori und Flimm überqueren sie mit dem Sternenvogel.",
+    "Cliffhanger: Kristallbrunnen mit vier Symbolschalen; nur ein feiner Kanal führt zu trockenen Wurzeln unter dem Glasboden."
+  ],
+  "visuals": [
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-052-v1/scene-01.jpg",
+      "scene": 1,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-052-v1/scene-02.jpg",
+      "scene": 2,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-052-v1/scene-03.jpg",
+      "scene": 3,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-052-v1/scene-04.jpg",
+      "scene": 4,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-052-v1/scene-05.jpg",
+      "scene": 5,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-052-v1/scene-06.jpg",
+      "scene": 6,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-052-v1/scene-07.jpg",
+      "scene": 7,
+      "generated": true
+    }
+  ],
+  "created_at": "2026-12-07T08:18:00+01:00",
+  "status": "STORY_READY_SEVEN_NEW_IMAGES_PENDING",
+  "previous_cliffhanger": "In der Mitte hingen drei Lichtglocken: eine rosafarbene für die Morgendämmerung, eine goldene für den Mittag und eine blaue für den Mond. Eine Tafel fragte: Welche Glocke weckt die Blüten als Erste?",
+  "narration": "Im gläsernen Garten über den Wolken standen Jori, Flimm und der Sternenvogel vor den geschlossenen Silberblüten. Über ihnen hingen die rosafarbene Morgen-, die goldene Mittags- und die blaue Mondglocke. [[SEGMENT]] Jori hielt den Sternenkompass unter jede Glocke. Bei der blauen Mondglocke spiegelte sich nur die vergangene Nacht. Unter der goldenen Mittagsglocke stand die Sonne schon hoch. Als Jori zur rosafarbenen Glocke trat, fiel der allererste Lichtstrahl des Tages durch das Glasdach. Die Silberblüten drehten ihre geschlossenen Köpfe sofort zu ihm. Flimm zeigte auf einen feinen rosa Schimmer an den Blütenrändern, während der Sternenvogel einen leisen Morgenruf sang. [[SEGMENT]] Welche Glocke weckt die Silberblüten als Erste: A die rosafarbene Morgenglocke, B die goldene Mittagsglocke, C die blaue Mondglocke oder D alle drei gleichzeitig? [[PAUSE:7]] A, die rosafarbene Morgenglocke! Die Morgendämmerung bringt das erste Licht des neuen Tages. Sie erreicht die Blüten vor dem Mittag, während der Mond zur Nacht gehört. Jori zog am rosafarbenen Seil. Ein heller Glockenton glitt durch den Garten, und die Silberblüten öffneten sich eine nach der anderen. Flimm hüpfte zwischen funkelnden Blütenblättern, und der Sternenvogel flog eine goldene Spirale. Aus den Blüten stieg leuchtender Pollen auf. Er verband sich zu einer schmalen Brücke, die aus dem gläsernen Garten hinaus über die Wolken führte. Jori ging voraus, Flimm folgte mit vorsichtigen Sprüngen, und der Sternenvogel wies ihnen den Weg. Am anderen Ende wartete ein Kristallbrunnen. Vier Schalen standen um ihn: eine mit einer Wolke, eine mit einer Sonne, eine mit einem Mond und eine mit einem Stern. Unter dem Glasboden schliefen trockene Wurzeln. Nur von einer Schale führte ein feiner Kanal hinunter zu ihnen. Eine Tafel fragte: Welche Schale bringt das Wasser zu den Wurzeln?",
+  "narration_tts": "Im gläsernen Garten über den Wolken standen Jori, Flimm und der Sternenvogel vor den geschlossenen Silberblüten. Über ihnen hingen die rosafarbene Morgen-, die goldene Mittags- und die blaue Mondglocke. [[SEGMENT]] Jori hielt den Sternenkompass unter jede Glocke. Bei der blauen Mondglocke spiegelte sich nur die vergangene Nacht. Unter der goldenen Mittagsglocke stand die Sonne schon hoch. Als Jori zur rosafarbenen Glocke trat, fiel der allererste Lichtstrahl des Tages durch das Glasdach. Die Silberblüten drehten ihre geschlossenen Köpfe sofort zu ihm. Flimm zeigte auf einen feinen rosa Schimmer an den Blütenrändern, während der Sternenvogel einen leisen Morgenruf sang. [[SEGMENT]] Welche Glocke weckt die Silberblüten als Erste: A die rosafarbene Morgenglocke, B die goldene Mittagsglocke, C die blaue Mondglocke oder D alle drei gleichzeitig? [[PAUSE:7]] A, die rosafarbene Morgenglocke! Die Morgendämmerung bringt das erste Licht des neuen Tages. Sie erreicht die Blüten vor dem Mittag, während der Mond zur Nacht gehört. Jori zog am rosafarbenen Seil. Ein heller Glockenton glitt durch den Garten, und die Silberblüten öffneten sich eine nach der anderen. Flimm hüpfte zwischen funkelnden Blütenblättern, und der Sternenvogel flog eine goldene Spirale. Aus den Blüten stieg leuchtender Pollen auf. Er verband sich zu einer schmalen Brücke, die aus dem gläsernen Garten hinaus über die Wolken führte. Jori ging voraus, Flimm folgte mit vorsichtigen Sprüngen, und der Sternenvogel wies ihnen den Weg. Am anderen Ende wartete ein Kristallbrunnen. Vier Schalen standen um ihn: eine mit einer Wolke, eine mit einer Sonne, eine mit einem Mond und eine mit einem Stern. Unter dem Glasboden schliefen trockene Wurzeln. Nur von einer Schale führte ein feiner Kanal hinunter zu ihnen. Eine Tafel fragte: Welche Schale bringt das Wasser zu den Wurzeln?"
+}
