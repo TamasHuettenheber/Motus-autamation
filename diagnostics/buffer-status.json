@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-07T07:51:15.631939+00:00",
+  "checked_at_utc": "2026-12-07T21:44:21.924109+00:00",
   "organization": {
     "id": "6ab500dfc949088b0ba1e58f",
     "name": "My organization"
@@ -73,45 +73,45 @@
     {
       "id": "6b14c0a46f7991d6c5017c51",
       "text": "Der Plan für morgen kreist in deinem Kopf, obwohl du laengst alles Notwendige vorbereitet hast. Unterscheide jetzt bewusst zwischen sinnvoller Vorbereitung und endloser Kontrolle. Du darfst den Tag beruhigt abschliessen. Welcher Gedanke hilft dir am besten beim Abschalten?\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Fate (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-07T21:00:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-07T21:04:34.698Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7716670650533907751",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-07-2200.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b14c0a46f7991d6c5017c51_video.mp4"
         }
       ]
     },
     {
       "id": "6b14c0cb1835e1e9e90710db",
       "text": "Ein Familienmitglied erzaehlt dir am Abend von einem aktuellen Problem und in dir steigen sofort drei fertige Loesungen auf, die du am liebsten direkt aussprechen wuerdest. Halte kurz inne und frag stattdessen bewusst, ob jetzt gerade ein konkreter Rat oder einfach nur ein offenes Ohr gebraucht wird. Wahrenaehe entsteht nicht durch voreilige Antworten, sondern durch echtes Mitgefuehl und Geduld im Augenblick. Folge uns für taegliche Impulse.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Faith (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-07T17:30:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-07T17:33:34.172Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7716616254450060583",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-07-1830.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b14c0cb1835e1e9e90710db_video.mp4"
         }
       ]
     },
     {
       "id": "6b14c0a48f3fff7d72abe3a2",
       "text": "Alle reden durcheinander und niemand weiß, was nun beschlossen wurde. Fasse die offenen Punkte zusammen und frage nach dem nächsten Verantwortlichen. Klarheit ist wirksamer als Lautstärke. Verantwortung braucht eine klare Absprache. Teile diesen Impuls mit jemandem, der diese Situation gut kennt.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Find You (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-07T11:00:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-07T11:03:48.318Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7716515938270448935",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-07-1200.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b14c0a48f3fff7d72abe3a2_video.mp4"
         }
       ]
     },
