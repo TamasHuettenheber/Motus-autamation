@@ -28,13 +28,11 @@ jobs:
       - name: Download and verify seven generated scenes
         run: |
           set -euo pipefail
+          python3 -m pip install --user --disable-pip-version-check Pillow
           python3 - <<'PY'
           import hashlib,urllib.request
           from pathlib import Path
-          try:
-              from PIL import Image
-          except ImportError:
-              raise SystemExit('Pillow missing on runner')
+          from PIL import Image
           rows=[
             ('https://cdn.creativeclaw.co/u/69e143dc/images/699be737-e6cc-4b08-8df4-ec8c7388a9d5.jpg','ff03b2e302ce76f4e046a42a92c616ba93826f41848eb88fba5c814f0a19435c'),
             ('https://cdn.creativeclaw.co/u/69e143dc/images/d99c95c2-0ec6-49f1-b805-cce8125ad32d.jpg','a9da226d92f464b9d7e2d4f78cbd5494a36eb6e71f7ee652caa5630ca8a91cb7'),
