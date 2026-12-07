@@ -134,6 +134,7 @@ jobs:
               "absage_rueckmeldung": (r"\b(?:absage\w*|abgelehn\w*|ablehnung\w*)\b", r"\b(?:frag\w*|bitt\w*)\b", r"\b(?:rückmeld\w*|grund|gründe|begründ\w*|feedback)\b", r"\b(?:fähigkeiten|persönlich|person|können|selbstwert|urteil)\b"),
               "einladung_freiraum": (r"\b(?:einladung\w*|verabredung\w*)\b", r"\b(?:erschöpft|zeit für dich|freiraum|ausruh\w*|ruhe)\b", r"\b(?:antwort\w*|erklär\w*|absag\w*|termin|verfügbar)\b"),
               "unsichtbare_arbeit_wuerdigen": (r"\b(?:hintergrund|unsichtbar\w*|unscheinbar\w*|unauffällig\w*)\b", r"\b(?:arbeit|tätigkeit\w*|aufgabe\w*|geleistet|beitrag)\b", r"\b(?:dank\w*|anerkennung|würdig\w*|rückmeldung)\b"),
+              "gute_begegnung_abends_wuerdigen": (r"\b(?:begegnung\w*|freundlich\w*\s+geste\w*|schön\w*\s+moment\w*)\b", r"\b(?:erinner\w*|wieder\s+ein|untergegangen|zurückdenk\w*|zurückblick\w*)\b", r"\b(?:gutgetan|gut\s+getan|bedeutung|bewusst|würdig\w*)\b"),
               "anfaenger_lernen_statt_perfektion": (r"\b(?:anfänger\w*|neues\s+(?:zu\s+lernen|versuch\w*|ausprobier\w*))\b", r"\b(?:lern\w*|entwicklung\w*|weiterentwicklung\w*|fehler\w*)\b", r"\b(?:erfolg\w*|standard\w*|versuch\w*|perfekt\w*|unperfekt\w*|ergebnis\w*)\b"),
           }
           def scenario_keys(value):
@@ -142,7 +143,7 @@ jobs:
                       if all(re.search(pattern,value) for pattern in patterns)}
           prior_scenarios=[scenario_keys(text) for text in past_editorial_texts]
           def scenario_cooldown(key):
-              return 14 if key=="einladung_freiraum" else 7
+              return 14 if key in {"einladung_freiraum","gute_begegnung_abends_wuerdigen"} else 7
           recent_scenarios={key for keys,age in zip(prior_scenarios,past_editorial_ages)
                             for key in keys if age<=scenario_cooldown(key)}
           def recent_hook_matches(card):
@@ -568,6 +569,11 @@ jobs:
           def repair_known_german(value):
               # #125: narrow singular adjective agreement repair; preserves wording and word count.
               value=re.sub(r"\b(deine|meine|seine|ihre|unsere|eure) echten Enttäuschung\b",r"\1 echte Enttäuschung",value,flags=re.IGNORECASE)
+              # #130: avoid a circular instruction and an unrealistic promise of immediate resolution.
+              value=re.sub(r"\bKlär den konkreten Punkt im klärenden Gespräch\.",
+                            "Frag nach, wie deine Nachricht angekommen ist, und erkläre deine Absicht.",value,flags=re.IGNORECASE)
+              value=re.sub(r"\bdie sich mit wenigen klaren Worten sofort aus der Welt schaffen lassen\b",
+                            "die sich durch eine ruhige Rückfrage oft entschärfen lassen",value,flags=re.IGNORECASE)
               # #129: verified ASCII spellings, not a global ae/oe/ue substitution.
               replacements={"faellt":"fällt","zoegerst":"zögerst","rueckmeldung":"rückmeldung",
                             "aushaeltst":"aushältst","souveraenitaet":"souveränität","naechsten":"nächsten",
