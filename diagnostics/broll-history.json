@@ -1,12 +1,6 @@
 {
   "uses": [
     {
-      "output_name": "motus-2026-11-14-1200",
-      "clip_id": "office-thinking-8873099",
-      "source": "https://www.pexels.com/video/a-businesswoman-working-at-an-office-8873099/",
-      "used_at_utc": "2026-11-12T22:35:30.028404+00:00"
-    },
-    {
       "output_name": "motus-2026-11-14-2200",
       "clip_id": "sunset-ocean-7975481",
       "source": "https://www.pexels.com/video/vertical-video-of-sunset-7975481/",
@@ -599,6 +593,12 @@
       "clip_id": "morning-writing-8085706",
       "source": "https://www.pexels.com/video/a-person-writing-in-a-notebook-8085706/",
       "used_at_utc": "2026-12-07T23:49:33.577375+00:00"
+    },
+    {
+      "output_name": "motus-2026-12-09-1830",
+      "clip_id": "friends-cafe-talk-5359021",
+      "source": "https://www.pexels.com/video/man-at-a-coffee-bar-talking-to-his-friend-5359021/",
+      "used_at_utc": "2026-12-07T23:49:42.192483+00:00"
     }
   ]
 }
