@@ -1,0 +1,42 @@
+{
+  "items": [
+    {
+      "kind": "speech",
+      "text": "Im gläsernen Garten über den Wolken standen Jori, Flimm und der Sternenvogel vor den geschlossenen Silberblüten. Über ihnen hingen die rosafarbene Morgen-, die goldene Mittags- und die blaue Mondglocke.",
+      "start": 0.0,
+      "end": 16.87,
+      "duration": 16.87
+    },
+    {
+      "kind": "speech",
+      "text": "Jori hielt den Sternenkompass unter jede Glocke. Bei der blauen Mondglocke spiegelte sich nur die vergangene Nacht. Unter der goldenen Mittagsglocke stand die Sonne schon hoch. Als Jori zur rosafarbenen Glocke trat, fiel der allererste Lichtstrahl des Tages durch das Glasdach. Die Silberblüten drehten ihre geschlossenen Köpfe sofort zu ihm. Flimm zeigte auf einen feinen rosa Schimmer an den Blütenrändern, während der Sternenvogel einen leisen Morgenruf sang.",
+      "start": 16.87,
+      "end": 52.42,
+      "duration": 35.55
+    },
+    {
+      "kind": "speech",
+      "text": "Welche Glocke weckt die Silberblüten als Erste: A die rosafarbene Morgenglocke, B die goldene Mittagsglocke, C die blaue Mondglocke oder D alle drei gleichzeitig?",
+      "start": 52.42,
+      "end": 69.13,
+      "duration": 16.71
+    },
+    {
+      "kind": "pause",
+      "text": "",
+      "start": 69.13,
+      "end": 76.13,
+      "duration": 7.0
+    },
+    {
+      "kind": "speech",
+      "text": "A, die rosafarbene Morgenglocke! Die Morgendämmerung bringt das erste Licht des neuen Tages. Sie erreicht die Blüten vor dem Mittag, während der Mond zur Nacht gehört. Jori zog am rosafarbenen Seil. Ein heller Glockenton glitt durch den Garten, und die Silberblüten öffneten sich eine nach der anderen. Flimm hüpfte zwischen funkelnden Blütenblättern, und der Sternenvogel flog eine goldene Spirale. Aus den Blüten stieg leuchtender Pollen auf. Er verband sich zu einer schmalen Brücke, die aus dem gläsernen Garten hinaus über die Wolken führte. Jori ging voraus, Flimm folgte mit vorsichtigen Sprüngen, und der Sternenvogel wies ihnen den Weg. Am anderen Ende wartete ein Kristallbrunnen. Vier Schalen standen um ihn: eine mit einer Wolke, eine mit einer Sonne, eine mit einem Mond und eine mit einem Stern. Unter dem Glasboden schliefen trockene Wurzeln. Nur von einer Schale führte ein feiner Kanal hinunter zu ihnen. Eine Tafel fragte: Welche Schale bringt das Wasser zu den Wurzeln?",
+      "start": 76.13,
+      "end": 153.35,
+      "duration": 77.22
+    }
+  ],
+  "duration": 153.35,
+  "provider": "Gemini TTS 3.8",
+  "speaker_id": "Sulafat"
+}
