@@ -1,0 +1,66 @@
+name: Jori E052 import generated scene assets
+
+on:
+  push:
+    branches: [feature/jori-flimm-neustart-folge001]
+    paths:
+      - .github/workflows/jori-e052-import-assets.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: jori-e052-import-assets
+  cancel-in-progress: false
+
+jobs:
+  import:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: feature/jori-flimm-neustart-folge001
+          fetch-depth: 1
+          sparse-checkout: |
+            kids/jori-flimm/relaunch-v2/assets
+            .github/workflows/jori-e052-import-assets.yml
+      - name: Download and verify seven generated scenes
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import hashlib,urllib.request
+          from pathlib import Path
+          try:
+              from PIL import Image
+          except ImportError:
+              raise SystemExit('Pillow missing on runner')
+          rows=[
+            ('https://cdn.creativeclaw.co/u/69e143dc/images/699be737-e6cc-4b08-8df4-ec8c7388a9d5.jpg','ff03b2e302ce76f4e046a42a92c616ba93826f41848eb88fba5c814f0a19435c'),
+            ('https://cdn.creativeclaw.co/u/69e143dc/images/d99c95c2-0ec6-49f1-b805-cce8125ad32d.jpg','a9da226d92f464b9d7e2d4f78cbd5494a36eb6e71f7ee652caa5630ca8a91cb7'),
+            ('https://cdn.creativeclaw.co/u/69e143dc/images/b878e9ba-1b1b-405a-a78f-c4a833cb8b0c.jpg','bc309770d140a6101b9d4905280541a11a8a8a973f42676a05c018209b9a3b21'),
+            ('https://cdn.creativeclaw.co/u/69e143dc/images/ab031cc7-a4c6-4708-b2bd-b7331116baf4.jpg','508488348af6f0fa39afffef202f6b2f4db5c5fbb29abc5c4e9ba314455f15a9'),
+            ('https://cdn.creativeclaw.co/u/69e143dc/images/6bee3fa5-8295-4cc2-9c4f-8e4a483dd911.jpg','32da4afbe1a6919470a4e4358c4da3779c4b84e4018b664ca8e88c71bfd68089'),
+            ('https://cdn.creativeclaw.co/u/69e143dc/images/4d1fc411-de99-4529-bdb8-862544e99355.jpg','a4e46f2a62aeab5fae3f1c3696ea1404cb0c572b49910c3c0d31ad2467180e71'),
+            ('https://cdn.creativeclaw.co/u/69e143dc/images/5bee578a-15dd-4b69-b05c-f79a44e83c41.jpg','03a491e69624567d314eb2c16a3ad0a0bda6c20ae901f0c2225b906a0601fca7'),
+          ]
+          out=Path('kids/jori-flimm/relaunch-v2/assets/episode-052-v1');out.mkdir(parents=True,exist_ok=True)
+          for i,(url,expected) in enumerate(rows,1):
+              p=out/f'scene-{i:02d}.jpg'
+              with urllib.request.urlopen(url,timeout=90) as r:p.write_bytes(r.read())
+              actual=hashlib.sha256(p.read_bytes()).hexdigest();assert actual==expected,(p,actual,expected)
+              with Image.open(p) as im:assert im.size==(720,1280),(p,im.size)
+          assert len({p.read_bytes() for p in out.glob('scene-*.jpg')})==7
+          print('JORI_E052_ASSETS_VERIFIED unique=7 dimensions=720x1280')
+          PY
+      - name: Commit only episode 052 scene assets
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add --sparse kids/jori-flimm/relaunch-v2/assets/episode-052-v1
+          git commit -m 'kids: add seven generated scenes for Jori episode 052'
+          git pull --rebase origin feature/jori-flimm-neustart-folge001
+          git push origin HEAD:feature/jori-flimm-neustart-folge001
+
+# Temporary isolated importer for E052; remove after verified asset commit.
