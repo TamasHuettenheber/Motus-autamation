@@ -1885,3 +1885,20 @@ D=07.12.: #129 einmal geschlossen, Original-Abschlusskommentar 7449568379 QC/Ren
 | 2026-12-07T01:21:52.1528935Z | 6b160a30e154bdb5d43ca441 | 2026-12-08T21:00:00.000Z | scheduled | nicht im Log ausgegeben |
 
 Renderer-Runs/Jobs in Slotreihenfolge: 47728150006/146331098483, 47728152404/146331105790, 47728154898/146331113543, 47728157187/146331120444. Vier unterschiedliche IDs und Solltermine, kein doppelter Renderer/Producer-Auftrag. D=07.12. vier korrekte geplante Slots laut unverändertem Buffer-Snapshot b10b6222977bdfba4d101c0da57b0fb621609f4b (23:14:20Z am 06.12.); zusammen acht unterschiedliche nachgewiesene IDs. Vollständige aktuelle Buffer-Duplikatprüfung für D+1 noch offen, da der Snapshot vor #130 liegt; bestehende Reconciliation bestätigt mindestens einen passenden Post pro Slot, nicht Ausschluss aller zusätzlichen Posts. Nächster regulärer Snapshot/05:00-Kontrolle; keine Zusatzläufe. D+2 09.12. erst nach 22:37 MEZ. Für Qualitätsrolle MOTUS-Q01: Original-Producer-Log 146330947048 zeigt vier EDITORIAL_QC_PASS / LENGTH_AB_QC (35/67/38/65 Wörter), Issue #130 als Lieferobjekt; redaktionelle Abnahme bleibt dort. START_HIER auf ID-verifizierter CH-WKST04 gelesen, AgentMail-Delta seit 22:00Z eine irrelevante Frantic-Benachrichtigung, keine Aktion. Kein Eingriff in Produktion, keine zusätzlichen Issues/Posts/Läufe, keine Kosten.
+
+
+## MOTUS-T-20261207-0700-LIVE / MOTUS-T-20261208-DUP – 07.12.2026, 08:54 MEZ
+**Besitzer:** MOTUS – Technik & Reparatur. **Status:** Morgennachweis und D/D+1-Duplikatprüfung ERLEDIGT (datierter Snapshot). Original `diagnostics/buffer-status.json`, Blob dfbf6dde9835c792fba4df096544b973c17dc884, checked_at 2026-12-07T07:51:15.631939+00:00; 50 Posts, im Prüfzeitraum genau 8 Posts / 8 eindeutige IDs / 8 eindeutige Solltermine, jeweils 4 pro Tag. Morgenpost sentAt 2026-12-07T06:02:04.238Z, externer TikTok-Link vorhanden. Original-Abschlusskommentare #129/7449568379 und #130/7468809543 erneut gelesen: QC/Renderer success für alle Slots. Sieben künftige Termine scheduled, MP4-Quellen passend.
+
+| checked_at (UTC) | postId | dueAt (UTC) | status | externalLink |
+|---|---|---|---|---|
+| 2026-12-07T07:51:15.631939+00:00 | 6b14c0bb6f7991d6c50185bd | 2026-12-07T06:00:00.000Z | sent | https://tiktok.com/@motus614/video/7716438112338971937 |
+| 2026-12-07T07:51:15.631939+00:00 | 6b14c0a48f3fff7d72abe3a2 | 2026-12-07T11:00:00.000Z | scheduled | null |
+| 2026-12-07T07:51:15.631939+00:00 | 6b14c0cb1835e1e9e90710db | 2026-12-07T17:30:00.000Z | scheduled | null |
+| 2026-12-07T07:51:15.631939+00:00 | 6b14c0a46f7991d6c5017c51 | 2026-12-07T21:00:00.000Z | scheduled | null |
+| 2026-12-07T07:51:15.631939+00:00 | 6b160a3716d4a81b5a0b271d | 2026-12-08T06:00:00.000Z | scheduled | null |
+| 2026-12-07T07:51:15.631939+00:00 | 6b160a3ae73672f5f7dbb820 | 2026-12-08T11:00:00.000Z | scheduled | null |
+| 2026-12-07T07:51:15.631939+00:00 | 6b160a37e73672f5f7dbb423 | 2026-12-08T17:30:00.000Z | scheduled | null |
+| 2026-12-07T07:51:15.631939+00:00 | 6b160a30e154bdb5d43ca441 | 2026-12-08T21:00:00.000Z | scheduled | null |
+
+MOTUS-T-SCHEDULER weiterhin USCHI/WARTET_EXTERN, kein neuer Ursachenbeleg; keine technische Recovery begründet. D+2 09.12. erst nach 22:37 MEZ. START_HIER Stand 07.12. auf eindeutig ID-verifizierter CH-WKST04 gelesen. AgentMail-Delta seit 06:50Z: eine GitHub-Benachrichtigung zum separaten Jori-E052-Assetimport (07:38:18Z), nicht MOTUS-Produktion; keine Aktion oder Nachricht, Zuständigkeit Jori. Keine zusätzlichen Läufe, Posts, Geräte-Schreibaktionen, Aktivierungs- oder Produktionsänderungen.
