@@ -1,0 +1,62 @@
+name: Jori E053 import generated scene assets
+on:
+  push:
+    branches:
+      - feature/jori-flimm-neustart-folge001
+    paths:
+      - .github/workflows/jori-e053-import-assets.yml
+permissions:
+  contents: write
+jobs:
+  import-assets:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: feature/jori-flimm-neustart-folge001
+          fetch-depth: 1
+      - name: Download seven generated scenes
+        run: |
+          set -euo pipefail
+          dest='kids/jori-flimm/relaunch-v2/assets/episode-053-v1'
+          mkdir -p "$dest"
+          curl --fail --silent --show-error --location 'https://cdn.creativeclaw.co/u/69e143dc/images/450aa773-202a-4593-9a41-7c0bfe319dfb.jpg' -o "$dest/scene-01.jpg"
+          curl --fail --silent --show-error --location 'https://cdn.creativeclaw.co/u/69e143dc/images/f617f0a2-78e8-4613-9930-0f01ebab21e3.jpg' -o "$dest/scene-02.jpg"
+          curl --fail --silent --show-error --location 'https://cdn.creativeclaw.co/u/69e143dc/images/6deb9b0e-01d2-489c-a95b-1786503d2192.jpg' -o "$dest/scene-03.jpg"
+          curl --fail --silent --show-error --location 'https://cdn.creativeclaw.co/u/69e143dc/images/e487eb2a-ba81-4d1e-9e26-c27120d13ae7.jpg' -o "$dest/scene-04.jpg"
+          curl --fail --silent --show-error --location 'https://cdn.creativeclaw.co/u/69e143dc/images/10d2df5b-6505-4938-a1b0-b4c7a3d73062.jpg' -o "$dest/scene-05.jpg"
+          curl --fail --silent --show-error --location 'https://cdn.creativeclaw.co/u/69e143dc/images/ef082522-f6bd-4734-9b7b-16b5a069c0f4.jpg' -o "$dest/scene-06.jpg"
+          curl --fail --silent --show-error --location 'https://cdn.creativeclaw.co/u/69e143dc/images/868a4c94-ffe8-403c-a296-985a5c3e57f0.jpg' -o "$dest/scene-07.jpg"
+      - name: Validate dimensions, hashes, uniqueness and right edge
+        run: |
+          python3 -m pip install --user --disable-pip-version-check Pillow
+          python3 - <<'PY'
+          from PIL import Image,ImageStat
+          from pathlib import Path
+          import hashlib
+          d=Path('kids/jori-flimm/relaunch-v2/assets/episode-053-v1')
+          expected=["2948751f8586b0207ee528c65e51a99a9f3610005005237ca14b4f1523a80d64","662830fa449d31c991f12da1cbebed44604b4975f9a27a8b2cedef885404880a","287d7da340da48f18ef6c47e9dab2c1ca5463c4ab79ec0f3949c20657b3b7d1c","7d002513b45baf594c754328e4ad4efddb3387c2c4109c484d7b283f8ace53af","53890bf2831f2f213f8584bdd2d0540be551e7520b1dcacd33878713d3a2c76a","92d11a61c13eaca9517c6d0d62e8ede85ad3c08a483e0714390e177724ecd710","dfc9cece3293d8bc40c9d03e60be476a53ef98d14c8d6eaffcca52874a6d743d"]
+          files=sorted(d.glob('scene-*.jpg'))
+          assert len(files)==7
+          got=[]
+          for p in files:
+              im=Image.open(p).convert('RGB')
+              assert im.size==(720,1280),(p,im.size)
+              assert sum(ImageStat.Stat(im.crop((640,0,720,1280))).stddev)/3>8,p
+              got.append(hashlib.sha256(p.read_bytes()).hexdigest())
+          assert got==expected,(got,expected)
+          assert len(set(got))==7
+          old={hashlib.sha256(p.read_bytes()).hexdigest() for x in d.parent.glob('episode-*-v*') if x!=d for p in x.glob('scene-*')}
+          assert not set(got)&old,'episode 053 reused a previous scene'
+          print('JORI_E053_SEVEN_NEW_SCENES_VERIFIED',got)
+          PY
+      - name: Commit only validated E053 assets
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add kids/jori-flimm/relaunch-v2/assets/episode-053-v1
+          git commit -m 'kids: import seven generated scenes for Jori episode 053'
+          git pull --rebase origin feature/jori-flimm-neustart-folge001
+          git push origin HEAD:feature/jori-flimm-neustart-folge001
