@@ -1,27 +1,27 @@
 {
   "series": "Jori & Flimm",
   "branch": "feature/jori-flimm-neustart-folge001",
-  "updated_at": "2026-12-07T08:57:00+01:00",
-  "latest_fully_qc_episode": 52,
-  "latest_scheduled_episode": 52,
-  "next_episode_number": 53,
-  "latest_title": "Die Glocke des ersten Lichts",
-  "next_continuity_anchor": "Am anderen Ende wartete ein Kristallbrunnen. Vier Schalen standen um ihn: eine mit einer Wolke, eine mit einer Sonne, eine mit einem Mond und eine mit einem Stern. Unter dem Glasboden schliefen trockene Wurzeln. Nur von einer Schale führte ein feiner Kanal hinunter zu ihnen. Welche Schale bringt das Wasser zu den Wurzeln?",
-  "video_path": "published/jori-flimm-2026-12-12-e052-v1.mp4",
+  "updated_at": "2026-12-08T08:51:00+01:00",
+  "latest_fully_qc_episode": 53,
+  "latest_scheduled_episode": 53,
+  "next_episode_number": 54,
+  "latest_title": "Der Kanal zu den Wurzeln",
+  "next_continuity_anchor": "Unter einer angehobenen Glasplatte entdeckten sie eine runde Samenkammer. Vier Kristallsamen ruhten in eigenen Nischen: einer in dunklen Dornen, einer unter blauem Eis, einer halb im goldenen Sand und einer auf weichem grünen Moos. Nur an einem Samen war ein winziger grüner Trieb zu sehen. Eine Tafel fragte: Welcher Samen ist bereits lebendig?",
+  "video_path": "published/jori-flimm-2026-12-13-e053-v1.mp4",
   "buffer": {
-    "post_id": "6b166653a5bed0ae3e4e0196",
+    "post_id": "6b17b68b7206e7ff6218613a",
     "status": "scheduled",
     "channel": "@jori.flimm",
     "channel_id": "6ad948ea778b240e2f839607",
-    "due_at": "2026-12-12T13:00:00.000Z",
-    "local_time": "2026-12-12T14:00:00+01:00"
+    "due_at": "2026-12-13T13:00:00.000Z",
+    "local_time": "2026-12-13T14:00:00+01:00"
   },
   "evidence": {
-    "queue_precheck_run_id": 47775405277,
-    "preview_run_id": 47773686687,
-    "final_qc_run_id": 47773686687,
-    "release_run_id": 47775607168,
-    "postcheck_run_id": 47775861113
+    "queue_precheck_run_id": 48013360063,
+    "preview_run_id": 48011263235,
+    "final_qc_run_id": 48011263235,
+    "release_run_id": 48013792906,
+    "postcheck_run_id": 48014090741
   },
   "holiday_reservations": {
     "christmas": {

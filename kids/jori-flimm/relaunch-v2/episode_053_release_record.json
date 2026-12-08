@@ -27,9 +27,19 @@
   "title_layout_qc_passed": true,
   "title_layout_safe_y_min": 180,
   "title_layout_max_lines": 2,
-  "status": "READY_FOR_BUFFER",
+  "status": "SCHEDULED",
   "publication_state": "planned_not_published",
   "video_url": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/feature/jori-flimm-neustart-folge001/published/jori-flimm-2026-12-13-e053-v1.mp4",
   "scheduler_fix_commit": "4ddcbe853762432056a4f00a1d9e28551b997e69",
-  "release_retry_reason": "Shared Jori scheduler whitelist advanced through episode 053 after safe pre-Buffer stop."
+  "release_retry_reason": "Shared Jori scheduler whitelist advanced through episode 053 after safe pre-Buffer stop.",
+  "buffer_post_id": "6b17b68b7206e7ff6218613a",
+  "buffer_status": "scheduled",
+  "buffer_channel_id": "6ad948ea778b240e2f839607",
+  "buffer_due_at": "2026-12-13T13:00:00.000Z",
+  "buffer_local_time": "2026-12-13T14:00:00+01:00",
+  "buffer_release_run_id": 48013792906,
+  "buffer_external_link": null,
+  "buffer_postcheck_run_id": 48014090741,
+  "buffer_postcheck_verified_exactly_once": true,
+  "initial_safe_stop_run_id": 48013494044
 }
