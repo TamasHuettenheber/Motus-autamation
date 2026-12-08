@@ -1,0 +1,42 @@
+{
+  "items": [
+    {
+      "kind": "speech",
+      "text": "Am Ende der leuchtenden Pollenbrücke wartete der Kristallbrunnen. Um ihn standen vier Schalen mit einer Wolke, einer Sonne, einem Mond und einem Stern. Unter dem klaren Glasboden lagen trockene Wurzeln.",
+      "start": 0.0,
+      "end": 19.9,
+      "duration": 19.9
+    },
+    {
+      "kind": "speech",
+      "text": "Jori kniete sich an den Glasboden und hielt den Sternenkompass darüber. Vom Brunnen liefen vier feine Kanäle in verschiedene Richtungen. Flimm legte sein Ohr an das Glas, während der Sternenvogel die Linien mit goldenem Licht nachzeichnete. Der Weg der Sonnenschale endete an einem goldenen Stein. Der Mondkanal drehte sich zu einem leeren Ring, und der Sternenkanal zerfiel in funkelnde Seitenwege. Nur der Kanal der Wolkenschale zog sich ununterbrochen bis zu den trockenen Wurzeln. Der Sternenvogel flog die Linie entlang und ließ sie blau aufleuchten.",
+      "start": 19.9,
+      "end": 63.89,
+      "duration": 43.99
+    },
+    {
+      "kind": "speech",
+      "text": "Welche Schale bringt das Wasser zu den Wurzeln: A die Wolkenschale, B die Sonnenschale, C die Mondschale oder D die Sternenschale?",
+      "start": 63.89,
+      "end": 79.33,
+      "duration": 15.44
+    },
+    {
+      "kind": "pause",
+      "text": "",
+      "start": 79.33,
+      "end": 86.33,
+      "duration": 7.0
+    },
+    {
+      "kind": "speech",
+      "text": "A, die Wolkenschale! Der Wolkenkanal ist der einzige durchgehende Weg zu den Wurzeln. Jori hob die Wolkenschale an und goss das klare Wasser hinein. Es rauschte durch das Glas und erreichte genau die trockenen Wurzeln. Als das Wasser die Wurzeln erreichte, glühten sie grün und golden. Frische Blätter brachen hervor, und die Wurzeln flochten sich zu einer lebendigen Treppe. Jori stieg hinauf, Flimm sprang von Blatt zu Blatt, und der Sternenvogel zog eine funkelnde Spur bis zu einer gläsernen Luke. Unter einer angehobenen Glasplatte entdeckten sie eine runde Samenkammer. Vier Kristallsamen ruhten in eigenen Nischen: einer in dunklen Dornen, einer unter blauem Eis, einer halb im goldenen Sand und einer auf weichem grünen Moos. Nur an einem Samen war ein winziger grüner Trieb zu sehen. Eine Tafel fragte: Welcher Samen ist bereits lebendig?",
+      "start": 86.33,
+      "end": 151.03,
+      "duration": 64.7
+    }
+  ],
+  "duration": 151.03,
+  "provider": "Gemini TTS 3.8",
+  "speaker_id": "Sulafat"
+}
