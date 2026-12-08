@@ -85,6 +85,18 @@
         "hook": "Du hast dich entschieden und suchst trotzdem immer neue Bestätigung.",
         "action": "Gib deinem Entschluss einen fairen Zeitraum. Nicht jede Unsicherheit bedeutet, dass du falschliegst.",
         "motif": "entscheidung"
+      },
+      {
+        "topic": "Aufmerksamkeit zurückholen",
+        "hook": "Du greifst aus Gewohnheit zum Handy, sobald eine kurze Wartezeit entsteht.",
+        "action": "Lass es für diese Minute in der Tasche und nimm wahr, was um dich herum geschieht.",
+        "motif": "aufmerksamkeit_zurueckholen"
+      },
+      {
+        "topic": "Gezielt um Hilfe bitten",
+        "hook": "Du versuchst seit Tagen, ein Problem allein zu lösen, obwohl dir eine bestimmte Fähigkeit fehlt.",
+        "action": "Bitte eine Person gezielt um Hilfe bei diesem einen Schritt. Die Entscheidung bleibt bei dir.",
+        "motif": "hilfe_erbitten"
       }
     ],
     "12:00": [
@@ -610,6 +622,18 @@
       "Frag nach einem Moment, den dein Gegenüber besonders schön fand, statt seine Erinnerung mit deiner zu korrigieren.",
       "Zwei Sichtweisen dürfen nebeneinander bestehen.",
       "Ihr müsst euch nicht auf eine gemeinsame Fassung einigen, wenn es nur darum geht, ein Erlebnis miteinander zu teilen."
+    ],
+    "aufmerksamkeit_zurueckholen": [
+      "Eine kurze Pause muss nicht sofort mit neuen Eindrücken gefüllt werden.",
+      "Achte darauf, welche Gedanken auftauchen, wenn du den Bildschirm bewusst nicht einschaltest.",
+      "So erkennst du, wann du Ablenkung suchst.",
+      "Wenn du anschließend wieder zum Handy greifst, kannst du bewusster entscheiden, ob du es gerade wirklich brauchst."
+    ],
+    "hilfe_erbitten": [
+      "Du musst nicht jede Schwierigkeit ohne Unterstützung bewältigen.",
+      "Sag möglichst genau, an welchem Punkt du festhängst und welche Unterstützung du dafür brauchst.",
+      "Eine konkrete Bitte lässt Raum für ein ehrliches Nein.",
+      "Wenn du die Verantwortung für dein Vorhaben behältst, kann die Erfahrung anderer deinen eigenen Handlungsspielraum erweitern."
     ]
   }
 }
