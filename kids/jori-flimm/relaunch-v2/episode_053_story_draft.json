@@ -1,0 +1,87 @@
+{
+  "series": "Jori & Flimm",
+  "season": "Neustart",
+  "episode_number": 53,
+  "series_version": "relaunch-v2",
+  "title": "Der Kanal zu den Wurzeln",
+  "hook": "Am Ende der leuchtenden Pollenbrücke wartete der Kristallbrunnen. Um ihn standen vier Schalen mit einer Wolke, einer Sonne, einem Mond und einem Stern. Unter dem klaren Glasboden lagen trockene Wurzeln.",
+  "story": "Jori kniete sich an den Glasboden und hielt den Sternenkompass darüber. Vom Brunnen liefen vier feine Kanäle in verschiedene Richtungen. Flimm legte sein Ohr an das Glas, während der Sternenvogel die Linien mit goldenem Licht nachzeichnete. Der Weg der Sonnenschale endete an einem goldenen Stein. Der Mondkanal drehte sich zu einem leeren Ring, und der Sternenkanal zerfiel in funkelnde Seitenwege. Nur der Kanal der Wolkenschale zog sich ununterbrochen bis zu den trockenen Wurzeln. Der Sternenvogel flog die Linie entlang und ließ sie blau aufleuchten.",
+  "question": "Welche Schale bringt das Wasser zu den Wurzeln: A die Wolkenschale, B die Sonnenschale, C die Mondschale oder D die Sternenschale?",
+  "answer": "A, die Wolkenschale!",
+  "after": "Der Wolkenkanal ist der einzige durchgehende Weg zu den Wurzeln. Jori hob die Wolkenschale an und goss das klare Wasser hinein. Es rauschte durch das Glas und erreichte genau die trockenen Wurzeln. Als das Wasser die Wurzeln erreichte, glühten sie grün und golden. Frische Blätter brachen hervor, und die Wurzeln flochten sich zu einer lebendigen Treppe. Jori stieg hinauf, Flimm sprang von Blatt zu Blatt, und der Sternenvogel zog eine funkelnde Spur bis zu einer gläsernen Luke.",
+  "cliff": "Unter einer angehobenen Glasplatte entdeckten sie eine runde Samenkammer. Vier Kristallsamen ruhten in eigenen Nischen: einer in dunklen Dornen, einer unter blauem Eis, einer halb im goldenen Sand und einer auf weichem grünen Moos. Nur an einem Samen war ein winziger grüner Trieb zu sehen. Eine Tafel fragte: Welcher Samen ist bereits lebendig?",
+  "riddle": {
+    "type": "trace_connected_water_channel",
+    "question": "Welche Schale bringt das Wasser zu den Wurzeln: A die Wolkenschale, B die Sonnenschale, C die Mondschale oder D die Sternenschale?",
+    "answer": "A – Wolkenschale",
+    "evidence_in_story": "Sonnen-, Mond- und Sternenkanal enden vorher oder teilen sich. Nur der Wolkenkanal verläuft ohne Unterbrechung bis zu den trockenen Wurzeln.",
+    "pause_seconds": 7
+  },
+  "clue_mode": "trace_unbroken_channel_to_roots",
+  "clues": [
+    "A: Wolkenschale",
+    "B: Sonnenschale",
+    "C: Mondschale",
+    "D: Sternenschale"
+  ],
+  "correct": 0,
+  "puzzle_visual": "Ein TikTok-sicheres Rätselschild zeigt die vier Symbolschalen Wolke, Sonne, Mond und Stern. Frage, Hinweis und alle Optionen liegen vollständig zwischen x=60 und x=540 sowie unterhalb y=180; rechter Bedienbereich und untere Beschriftungszone bleiben frei.",
+  "continuity": "Setzt ohne Zeitsprung am Kristallbrunnen und den vier Symbolschalen aus Folge 052 ein.",
+  "voice": {
+    "provider": "Gemini TTS 3.8",
+    "model": "gemini-3.8-flash-lite-tts",
+    "speaker_id": "Sulafat"
+  },
+  "tts_status": "pending_verified_free_tier",
+  "scene_briefs": [
+    "Direkter Anschluss: Jori, Flimm und Sternenvogel am Kristallbrunnen mit vier Symbolschalen und trockenen Wurzeln unter Glas.",
+    "Jori und Flimm verfolgen vier gläserne Kanäle; Sonne endet am Stein, Mond im Ring, Stern in Seitenwegen.",
+    "Nur der blau leuchtende Kanal der Wolkenschale erreicht die trockenen Wurzeln.",
+    "Rätselszene mit vier klaren Antworten: Wolken-, Sonnen-, Mond- oder Sternenschale.",
+    "Lösung: Wasser aus der Wolkenschale fließt zu den Wurzeln; Jori gießt, Flimm jubelt und der Sternenvogel kreist.",
+    "Bewässerte Wurzeln bilden eine lebendige Blättertreppe zur gläsernen Luke.",
+    "Cliffhanger: Samenkammer mit Dornen-, Eis-, Sand- und Moossamen; nur der Moossamen zeigt einen grünen Trieb."
+  ],
+  "visuals": [
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-053-v1/scene-01.jpg",
+      "scene": 1,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-053-v1/scene-02.jpg",
+      "scene": 2,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-053-v1/scene-03.jpg",
+      "scene": 3,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-053-v1/scene-04.jpg",
+      "scene": 4,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-053-v1/scene-05.jpg",
+      "scene": 5,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-053-v1/scene-06.jpg",
+      "scene": 6,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-053-v1/scene-07.jpg",
+      "scene": 7,
+      "generated": true
+    }
+  ],
+  "created_at": "2026-12-08T08:24:00+01:00",
+  "status": "STORY_READY_SEVEN_NEW_IMAGES_IMPORTED",
+  "previous_cliffhanger": "Am anderen Ende wartete ein Kristallbrunnen. Vier Schalen standen um ihn: eine mit einer Wolke, eine mit einer Sonne, eine mit einem Mond und eine mit einem Stern. Unter dem Glasboden schliefen trockene Wurzeln. Nur von einer Schale führte ein feiner Kanal hinunter zu ihnen. Eine Tafel fragte: Welche Schale bringt das Wasser zu den Wurzeln?",
+  "narration": "Am Ende der leuchtenden Pollenbrücke wartete der Kristallbrunnen. Um ihn standen vier Schalen mit einer Wolke, einer Sonne, einem Mond und einem Stern. Unter dem klaren Glasboden lagen trockene Wurzeln. [[SEGMENT]] Jori kniete sich an den Glasboden und hielt den Sternenkompass darüber. Vom Brunnen liefen vier feine Kanäle in verschiedene Richtungen. Flimm legte sein Ohr an das Glas, während der Sternenvogel die Linien mit goldenem Licht nachzeichnete. Der Weg der Sonnenschale endete an einem goldenen Stein. Der Mondkanal drehte sich zu einem leeren Ring, und der Sternenkanal zerfiel in funkelnde Seitenwege. Nur der Kanal der Wolkenschale zog sich ununterbrochen bis zu den trockenen Wurzeln. Der Sternenvogel flog die Linie entlang und ließ sie blau aufleuchten. [[SEGMENT]] Welche Schale bringt das Wasser zu den Wurzeln: A die Wolkenschale, B die Sonnenschale, C die Mondschale oder D die Sternenschale? [[PAUSE:7]] A, die Wolkenschale! Der Wolkenkanal ist der einzige durchgehende Weg zu den Wurzeln. Jori hob die Wolkenschale an und goss das klare Wasser hinein. Es rauschte durch das Glas und erreichte genau die trockenen Wurzeln. Als das Wasser die Wurzeln erreichte, glühten sie grün und golden. Frische Blätter brachen hervor, und die Wurzeln flochten sich zu einer lebendigen Treppe. Jori stieg hinauf, Flimm sprang von Blatt zu Blatt, und der Sternenvogel zog eine funkelnde Spur bis zu einer gläsernen Luke. Unter einer angehobenen Glasplatte entdeckten sie eine runde Samenkammer. Vier Kristallsamen ruhten in eigenen Nischen: einer in dunklen Dornen, einer unter blauem Eis, einer halb im goldenen Sand und einer auf weichem grünen Moos. Nur an einem Samen war ein winziger grüner Trieb zu sehen. Eine Tafel fragte: Welcher Samen ist bereits lebendig?",
+  "narration_tts": "Am Ende der leuchtenden Pollenbrücke wartete der Kristallbrunnen. Um ihn standen vier Schalen mit einer Wolke, einer Sonne, einem Mond und einem Stern. Unter dem klaren Glasboden lagen trockene Wurzeln. [[SEGMENT]] Jori kniete sich an den Glasboden und hielt den Sternenkompass darüber. Vom Brunnen liefen vier feine Kanäle in verschiedene Richtungen. Flimm legte sein Ohr an das Glas, während der Sternenvogel die Linien mit goldenem Licht nachzeichnete. Der Weg der Sonnenschale endete an einem goldenen Stein. Der Mondkanal drehte sich zu einem leeren Ring, und der Sternenkanal zerfiel in funkelnde Seitenwege. Nur der Kanal der Wolkenschale zog sich ununterbrochen bis zu den trockenen Wurzeln. Der Sternenvogel flog die Linie entlang und ließ sie blau aufleuchten. [[SEGMENT]] Welche Schale bringt das Wasser zu den Wurzeln: A die Wolkenschale, B die Sonnenschale, C die Mondschale oder D die Sternenschale? [[PAUSE:7]] A, die Wolkenschale! Der Wolkenkanal ist der einzige durchgehende Weg zu den Wurzeln. Jori hob die Wolkenschale an und goss das klare Wasser hinein. Es rauschte durch das Glas und erreichte genau die trockenen Wurzeln. Als das Wasser die Wurzeln erreichte, glühten sie grün und golden. Frische Blätter brachen hervor, und die Wurzeln flochten sich zu einer lebendigen Treppe. Jori stieg hinauf, Flimm sprang von Blatt zu Blatt, und der Sternenvogel zog eine funkelnde Spur bis zu einer gläsernen Luke. Unter einer angehobenen Glasplatte entdeckten sie eine runde Samenkammer. Vier Kristallsamen ruhten in eigenen Nischen: einer in dunklen Dornen, einer unter blauem Eis, einer halb im goldenen Sand und einer auf weichem grünen Moos. Nur an einem Samen war ein winziger grüner Trieb zu sehen. Eine Tafel fragte: Welcher Samen ist bereits lebendig?"
+}
