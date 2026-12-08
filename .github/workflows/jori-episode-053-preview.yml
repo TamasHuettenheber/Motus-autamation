@@ -64,7 +64,7 @@ jobs:
           assert prev['episode_number']==52 and 'Kristallbrunnen' in prev['cliff'] and 'Wolke' in prev['cliff'] and 'Sonne' in prev['cliff'] and 'Mond' in prev['cliff'] and 'Stern' in prev['cliff']
           assert e['previous_cliffhanger']==prev['cliff']
           assert e['hook'].startswith('Am Ende der leuchtenden Pollenbrücke')
-          assert e['riddle']['type']=='first_light_wakes_flowers' and e['riddle']['pause_seconds']==7
+          assert e['riddle']['type']=='trace_connected_water_channel' and e['riddle']['pause_seconds']==7
           assert e['question']==e['riddle']['question'] and e['answer']=='A, die Wolkenschale!'
           assert e['clues']==['A: Wolkenschale','B: Sonnenschale','C: Mondschale','D: Sternenschale'] and e['correct']==0
           assert e['narration'].count('[[PAUSE:7]]')==1 and e['narration'].count('[[SEGMENT]]')==2
