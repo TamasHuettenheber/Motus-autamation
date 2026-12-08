@@ -10,7 +10,7 @@ assert key,"BUFFER_API_KEY_MISSING"
 due=datetime(2026,10,22,14,0,tzinfo=ZoneInfo("Europe/Berlin"))+timedelta(days=n-1)
 assert datetime.now(ZoneInfo("Europe/Berlin"))<due,"Requested publishing time passed"
 expected_due_utc=due.astimezone(timezone.utc)
-if n in (6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52):
+if n in (6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53):
     release_path=f"kids/jori-flimm/relaunch-v2/episode_{n:03d}_release_record.json"
     release=json.loads(open(release_path,encoding="utf-8").read())
     assert release.get("user_approved_for_publication") is True,f"Episode {n:03d} has no explicit user release approval"
@@ -212,7 +212,7 @@ if existing:
  assert datetime.fromisoformat(old["dueAt"].replace("Z","+00:00")).astimezone(timezone.utc)==expected_due_utc,{"actual_dueAt":old.get("dueAt"),"expected_dueAt":due.isoformat()}
  print("JORI_EPISODE_ALREADY_SCHEDULED",n,old["id"],old["dueAt"])
  raise SystemExit(0)
-if n in (6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52):
+if n in (6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53):
  e=json.loads(open(f"kids/jori-flimm/relaunch-v2/episode_{n:03d}_story_draft.json",encoding="utf-8").read())
 else:
  data=json.loads(open("kids/jori-flimm/relaunch-v2/staffel1_folgen_001_005.json",encoding="utf-8").read())
