@@ -42,7 +42,7 @@ D=t['duration'];pause=items[pause_index]
 F='/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf';F2='/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf'
 font=lambda size,bold=True:ImageFont.truetype(F if bold else F2,size)
 def cmd(*xs):subprocess.run(list(map(str,xs)),check=True,timeout=600)
-def fit_wrapped_title(text,max_width=440,max_lines=2):
+def fit_wrapped_title(text,max_width=400,max_lines=2):
  # Long titles must stay fully inside the left safe area.
  for size in range(28,17,-1):
   f=font(size);lines=[];line=''
@@ -59,18 +59,18 @@ def draw_scene(section):
  ov=Image.new('RGBA',(720,1280),(0,0,0,0));d=ImageDraw.Draw(ov)
  # TikTok navigation occupies the upper edge. Branding begins below it.
  if section!='puzzle':
-  d.rounded_rectangle((60,180,540,244),radius=17,fill=(15,37,67,210))
-  d.text((80,199),f'JORI & FLIMM   ·   FOLGE {n:03d}',font=font(20),fill='#fff2cf')
+  d.rounded_rectangle((80,180,520,244),radius=17,fill=(15,37,67,210))
+  d.text((96,199),f'JORI & FLIMM   ·   FOLGE {n:03d}',font=font(20),fill='#fff2cf')
  if section=='hook':
   title_text,title_font=fit_wrapped_title(episode['title'])
   lines=title_text.count('\\n')+1;box_bottom=348 if lines==1 else 382
-  d.rounded_rectangle((60,270,540,box_bottom),radius=20,fill=(16,37,62,226))
+  d.rounded_rectangle((80,270,520,box_bottom),radius=20,fill=(16,37,62,226))
   d.multiline_text((300,(270+box_bottom)/2),title_text,font=title_font,anchor='mm',align='center',spacing=5,fill='white')
  if section=='puzzle':
-  # Puzzle and clues begin below TikTok's top navigation and end at x=540.
-  d.rounded_rectangle((60,190,540,930),radius=26,fill=(13,32,56,244),outline=(246,211,127,255),width=4)
+  # The following pre-zoom bounds stay within x=60..540 after the 1.045 scene zoom.
+  d.rounded_rectangle((80,190,520,930),radius=26,fill=(13,32,56,244),outline=(246,211,127,255),width=4)
   d.multiline_text((300,232),'WELCHER SAMEN\nIST BEREITS LEBENDIG?',font=font(17),anchor='mm',align='center',spacing=3,fill='#fff2c9')
-  d.rounded_rectangle((76,270,534,350),radius=16,fill=(54,37,83,253),outline=(246,211,127,255),width=3)
+  d.rounded_rectangle((94,270,506,350),radius=16,fill=(54,37,83,253),outline=(246,211,127,255),width=3)
   d.text((300,294),'HINWEIS:',font=font(15),anchor='mm',fill='#fff2c9')
   d.text((300,324),'SUCHE TRIEB UND LEBENDIGE WURZELN',font=font(14),anchor='mm',fill='white')
   options=[
@@ -81,15 +81,15 @@ def draw_scene(section):
   ]
   y=370
   for label,sequence,color in options:
-   d.rounded_rectangle((76,y,534,y+76),radius=15,fill=(27,51,79,253),outline=color,width=3)
-   d.ellipse((91,y+15,137,y+61),fill=color)
-   d.text((114,y+38),label,font=font(22),anchor='mm',fill='#10253b')
-   d.text((150,y+38),sequence,font=font(12),anchor='lm',fill='white')
+   d.rounded_rectangle((94,y,506,y+76),radius=15,fill=(27,51,79,253),outline=color,width=3)
+   d.ellipse((108,y+15,148,y+55),fill=color)
+   d.text((128,y+35),label,font=font(20),anchor='mm',fill='#10253b')
+   d.text((158,y+38),sequence,font=font(12),anchor='lm',fill='white')
    y+=90
-  d.rounded_rectangle((94,753,506,840),radius=18,fill=(54,37,83,253),outline=(246,211,127,255),width=3)
+  d.rounded_rectangle((106,753,494,840),radius=18,fill=(54,37,83,253),outline=(246,211,127,255),width=3)
   d.text((300,796),'A, B, C ODER D?',font=font(23),anchor='mm',fill='#fff2c9')
  if section=='answer':
-  d.rounded_rectangle((60,270,540,350),radius=20,fill=(16,37,62,224),outline=(246,211,127,255),width=3)
+  d.rounded_rectangle((80,270,520,350),radius=20,fill=(16,37,62,224),outline=(246,211,127,255),width=3)
   d.text((300,310),'MOOSSAMEN D!',font=font(25),anchor='mm',fill='white')
  return Image.alpha_composite(im.convert('RGBA'),ov).convert('RGB')
 for section in SCENES:draw_scene(section).save(W/f'{section}.png')
