@@ -1,0 +1,42 @@
+{
+  "items": [
+    {
+      "kind": "speech",
+      "text": "Direkt hinter der angehobenen Glasplatte lag die runde Samenkammer. In vier Nischen ruhten ein Dornensamen, ein Eissamen, ein Sandsamen und ein Moossamen. Nur am Moossamen war ein winziger grüner Trieb zu sehen.",
+      "start": 0.0,
+      "end": 20.22,
+      "duration": 20.22
+    },
+    {
+      "kind": "speech",
+      "text": "Jori kniete sich vor die vier Nischen und hob den Sternenkompass. Flimm schnupperte vorsichtig an jedem Samen, während der Sternenvogel warmes Licht über die Kammer legte. Der Dornensamen lag reglos zwischen den schwarzen Ranken. Unter dem Eis war kein Blatt zu erkennen, und der Sandsamen war trocken und fest. Nur aus dem Moossamen wuchs ein kleiner grüner Trieb. Als der Sternenvogel ihn anleuchtete, erschienen darunter feine, lebendige Wurzeln.",
+      "start": 20.22,
+      "end": 55.65,
+      "duration": 35.43
+    },
+    {
+      "kind": "speech",
+      "text": "Welcher Samen ist bereits lebendig: A der Dornensamen, B der Eissamen, C der Sandsamen oder D der Moossamen?",
+      "start": 55.65,
+      "end": 69.23,
+      "duration": 13.58
+    },
+    {
+      "kind": "pause",
+      "text": "",
+      "start": 69.23,
+      "end": 76.23,
+      "duration": 7.0
+    },
+    {
+      "kind": "speech",
+      "text": "D, der Moossamen! Der grüne Trieb und die feinen Wurzeln zeigen, dass dieser Samen bereits lebt. Jori nahm den Moossamen behutsam aus seiner Nische. Flimm hüpfte vor Freude, und der Sternenvogel zog einen goldenen Kreis darum. Als Jori den Moossamen in die Mitte der Kammer setzte, wuchs der Samen zu einer leuchtenden Ranke. Blätter und goldene Wurzeln flochten sich zu einem Bogen. Jori ging hindurch, Flimm sprang von Blatt zu Blatt, und der Sternenvogel flog voraus. Hinter dem Blätterbogen öffnete sich eine Taukammer. Vier große Glastropfen schwebten über Blattschalen: ein silberner fiel nach unten, ein blauer hing seitlich, ein goldener stand still und ein violetter stieg nach oben. Eine Tafel fragte: Welcher Tropfen bewegt sich gegen die Schwerkraft?",
+      "start": 76.23,
+      "end": 134.8,
+      "duration": 58.57
+    }
+  ],
+  "duration": 134.8,
+  "provider": "Gemini TTS 3.8",
+  "speaker_id": "Sulafat"
+}
