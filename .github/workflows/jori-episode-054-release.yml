@@ -86,7 +86,7 @@ jobs:
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           GITHUB_REPOSITORY: ${{ github.repository }}
-        run: python3 kids/jori-flimm/relaunch-v2/scripts/github_followup_buffer.py --episode 53
+        run: python3 kids/jori-flimm/relaunch-v2/scripts/github_followup_buffer.py --episode 54
 
 # E054 isolated Jori Buffer release for the 2026-12-14 candidate slot; release requires a fresh live Buffer precheck run recorded in the release record.
 
