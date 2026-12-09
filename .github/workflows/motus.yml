@@ -206,6 +206,8 @@ jobs:
           # A personal disagreement with a question or advice is also an interaction,
           # even if the speaker never says the literal word Gespraech.
           conversation_scene=conversation_scene or (social_scene and re.search(r'(?<![a-z])(?:frag\w*|ratschlaeg\w*|rat)(?![a-z])',text) is not None)
+          # #132: explicitly discussing a loved one's mistake is a spoken interaction.
+          conversation_scene=conversation_scene or (output.endswith('-1830') and social_scene and re.search(r'(?<![a-z])(?:besprecht|besprich|besprechen)(?![a-z])',text) is not None)
           # Naming another person's strengths is a spoken supportive interaction (#123).
           support_scene=(output.endswith('-1830') and re.search(r'(?<![a-z])(?:mensch in deiner naehe|nahestehend\w*\s+mensch|freund\w*|familienmitglied)(?![a-z])',text) is not None
                          and re.search(r'(?<![a-z])(?:nenne|benenne)\s+[^.!?]{0,80}\b(?:staerke|anerkennung|lob)\w*\b',text) is not None)
@@ -226,7 +228,7 @@ jobs:
                           and re.search(r'(?<![a-z])(?:arbeit|arbeitsmodus|beruf\w*)(?![a-z])',text) is not None
                           and re.search(r'(?<![a-z])(?:abendessen|feierabend|abschalten|wiedereinstiegspunkt)(?![a-z])',text) is not None)
           # Explicit bedtime reflection should not illustrate the unfinished work.
-          bedtime_scene=(output.endswith('-2200') and re.search(r'(?<![a-z])(?:im bett|schlafzimmer|nachtruhe)(?![a-z])',text) is not None)
+          bedtime_scene=(output.endswith('-2200') and re.search(r'(?<![a-z])(?:im bett|schlafzimmer|nachtruhe|im dunklen zimmer)(?![a-z])',text) is not None)
           # Remembering a meaningful moment is reflection, not work (#123).
           evening_memory_scene=(output.endswith('-2200') and re.search(r'(?<![a-z])(?:erinnere dich|rueckblick)(?![a-z])',text) is not None
                                 and re.search(r'(?<![a-z])(?:begegnung|moment|augenblick|geste)\w*(?![a-z])',text) is not None)
