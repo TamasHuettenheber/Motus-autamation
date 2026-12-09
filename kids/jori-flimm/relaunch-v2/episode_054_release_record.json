@@ -31,5 +31,7 @@
   "status": "READY_FOR_BUFFER",
   "publication_state": "planned_not_published",
   "video_url": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/feature/jori-flimm-neustart-folge001/published/jori-flimm-2026-12-14-e054-v1.mp4",
-  "safezone_fix_commit": "468569e86c66b8854ea70531a4cc9a27a60159e0"
+  "safezone_fix_commit": "468569e86c66b8854ea70531a4cc9a27a60159e0",
+  "initial_safe_stop_run_id": 48255403085,
+  "release_retry_reason": "Guarded release stopped before Buffer because the copied workflow invariant still expected episode 53; corrected to episode 54."
 }
