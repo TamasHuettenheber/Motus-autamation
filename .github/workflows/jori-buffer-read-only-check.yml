@@ -103,3 +103,5 @@ jobs:
 # E054 live queue precheck 2026-12-09 before production.
 
 # E054 post-QC live queue precheck 2026-12-09 before guarded release.
+
+# E054 post-schedule exact-once verification 2026-12-09 after Buffer post 6b190a0aa36ac38d49b3063c.
