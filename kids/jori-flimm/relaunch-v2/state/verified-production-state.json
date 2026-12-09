@@ -1,27 +1,27 @@
 {
   "series": "Jori & Flimm",
   "branch": "feature/jori-flimm-neustart-folge001",
-  "updated_at": "2026-12-08T08:51:00+01:00",
-  "latest_fully_qc_episode": 53,
-  "latest_scheduled_episode": 53,
-  "next_episode_number": 54,
-  "latest_title": "Der Kanal zu den Wurzeln",
-  "next_continuity_anchor": "Unter einer angehobenen Glasplatte entdeckten sie eine runde Samenkammer. Vier Kristallsamen ruhten in eigenen Nischen: einer in dunklen Dornen, einer unter blauem Eis, einer halb im goldenen Sand und einer auf weichem grünen Moos. Nur an einem Samen war ein winziger grüner Trieb zu sehen. Eine Tafel fragte: Welcher Samen ist bereits lebendig?",
-  "video_path": "published/jori-flimm-2026-12-13-e053-v1.mp4",
+  "updated_at": "2026-12-09T08:59:00+01:00",
+  "latest_fully_qc_episode": 54,
+  "latest_scheduled_episode": 54,
+  "next_episode_number": 55,
+  "latest_title": "Der Samen mit dem grünen Trieb",
+  "next_continuity_anchor": "Hinter dem Blätterbogen öffnete sich eine Taukammer. Vier große Glastropfen schwebten über Blattschalen: ein silberner fiel nach unten, ein blauer hing seitlich, ein goldener stand still und ein violetter stieg nach oben. Eine Tafel fragte: Welcher Tropfen bewegt sich gegen die Schwerkraft?",
+  "video_path": "published/jori-flimm-2026-12-14-e054-v1.mp4",
   "buffer": {
-    "post_id": "6b17b68b7206e7ff6218613a",
+    "post_id": "6b190a0aa36ac38d49b3063c",
     "status": "scheduled",
     "channel": "@jori.flimm",
     "channel_id": "6ad948ea778b240e2f839607",
-    "due_at": "2026-12-13T13:00:00.000Z",
-    "local_time": "2026-12-13T14:00:00+01:00"
+    "due_at": "2026-12-14T13:00:00.000Z",
+    "local_time": "2026-12-14T14:00:00+01:00"
   },
   "evidence": {
-    "queue_precheck_run_id": 48013360063,
-    "preview_run_id": 48011263235,
-    "final_qc_run_id": 48011263235,
-    "release_run_id": 48013792906,
-    "postcheck_run_id": 48014090741
+    "queue_precheck_run_id": 48254105618,
+    "preview_run_id": 48254502235,
+    "final_qc_run_id": 48254502235,
+    "release_run_id": 48256331338,
+    "postcheck_run_id": 48256627526
   },
   "holiday_reservations": {
     "christmas": {
