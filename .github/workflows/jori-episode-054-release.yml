@@ -49,7 +49,7 @@ jobs:
           from datetime import datetime
           base=Path('kids/jori-flimm/relaunch-v2')
           r=json.loads((base/'episode_054_release_record.json').read_text(encoding='utf-8'))
-          assert r['episode_number']==53 and r['title']=='Der Samen mit dem grünen Trieb'
+          assert r['episode_number']==54 and r['title']=='Der Samen mit dem grünen Trieb'
           assert r['user_approved_for_publication'] is True and r['status'] in {'READY_FOR_BUFFER','SCHEDULED'}
           if r['status']=='SCHEDULED':
               assert r.get('buffer_status')=='scheduled'
