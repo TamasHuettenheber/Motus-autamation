@@ -583,7 +583,7 @@ jobs:
                             "aushaeltst":"aushältst","souveraenitaet":"souveränität","naechsten":"nächsten",
                             "spaeter":"später","erzaehlt":"erzählt","loesungen":"lösungen","wuerdest":"würdest",
                             "wahrenaehe":"wahre Nähe","mitgefuehl":"mitgefühl","taegliche":"tägliche",
-                            "laengst":"längst","abschliessen":"abschließen"}
+                            "laengst":"längst","abschliessen":"abschließen","strassenbahn":"straßenbahn"}
               def correct(match):
                   source=match.group(0)
                   fixed=replacements[source.lower()]
