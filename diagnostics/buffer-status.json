@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-09T05:34:06.664526+00:00",
+  "checked_at_utc": "2026-12-09T20:37:57.642695+00:00",
   "organization": {
     "id": "6ab500dfc949088b0ba1e58f",
     "name": "My organization"
@@ -88,45 +88,45 @@
     {
       "id": "6b17463761413e7533a121de",
       "text": "Jemand vertritt im Gespräch eine Meinung, die du am liebsten sofort laut ablehnen möchtest. Dein innerer Widerstand steigt augenblicklich an und blockiert jedes sachliche Zuhören. Lass dich von dieser ersten emotionalen Welle nicht komplett mitreißen. Bitte stattdessen zuerst um den wichtigsten Hintergrund oder den zentralen Grund für diesen Standpunkt. Verstehen ist nicht dasselbe wie Zustimmen, schafft aber sofort eine sachliche Grundlage für echte Kommunikation. Speichere diesen Beitrag, wenn du das nächste Mal besonnen bleiben willst.\n\n#motus #kommunikation #alltagspsychologie #selbstentwicklung #mentaleklarheit\n\nMusik: Tanner Helland – A Memory Away (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-09T17:30:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-09T17:34:20.879Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7717358526544317729",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-09-1830.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b17463761413e7533a121de_video.mp4"
         }
       ]
     },
     {
       "id": "6b174666445a8fbaced96fbc",
       "text": "Du sollst eine Aufgabe übernehmen, aber das gewünschte Ergebnis bleibt vage. Frag nach dem konkreten Ziel, bevor du unüberlegt loslegst. Das spart dir wertvolle Zeit und unnötige Korrekturen. Gute Arbeit beginnt mit gemeinsamem Verständnis. Schreib uns deine Erfahrungen dazu in den Kommentar.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Syntheticity (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-09T11:00:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-09T11:04:12.586Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7717258020413132065",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-09-1200.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b174666445a8fbaced96fbc_video.mp4"
         }
       ]
     },
     {
       "id": "6b174610445a8fbaced93e8a",
       "text": "Dir fällt eine wichtige Frage ein, doch du befürchtest eine dumme Reaktion. Der Gedanke kreist im Kopf und lässt dich zögern, den Mund aufzumachen. Genau in diesem Moment entsteht echter Stillstand. Stell die Frage trotzdem und halte die kurze Unsicherheit aus, statt dich selbst zu zensieren. Mut beginnt oft dort, wo du deine Bedenken überwindest und deine Stimme erhebst. Folge unserem Kanal für tägliche Impulse zu mehr innerer Stärke.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Wild Waters (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-09T06:00:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-09T06:03:03.557Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7717180311091662119",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-09-0700.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b174610445a8fbaced93e8a_video.mp4"
         }
       ]
     },
