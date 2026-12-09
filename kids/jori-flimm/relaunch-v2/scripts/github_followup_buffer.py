@@ -155,8 +155,11 @@ if n in (6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,
     if n==53:
         assert release.get("render_qc_passed") is True and release.get("video_path")=="published/jori-flimm-2026-12-13-e053-v1.mp4","Episode 053 has no passing render QC record"
         assert release.get("final_qc_run_id") and release.get("queue_check_run_id"),"Episode 053 is missing final QC or live queue verification"
+    if n==54:
+        assert release.get("render_qc_passed") is True and release.get("video_path")=="published/jori-flimm-2026-12-14-e054-v1.mp4","Episode 054 has no passing render QC record"
+        assert release.get("final_qc_run_id") and release.get("queue_check_run_id"),"Episode 054 is missing final QC or live queue verification"
 repo=os.environ["GITHUB_REPOSITORY"]
-version_suffix={6:"-v2",7:"-v1",8:"-v2",9:"-v2",10:"-v2",11:"-v1",12:"-v1",13:"-v1",14:"-v1",15:"-v1",16:"-v1",17:"-v1",18:"-v1",19:"-v1",20:"-v1",21:"-v1",22:"-v1",23:"-v1",24:"-v1",25:"-v1",26:"-v1",27:"-v1",28:"-v1",29:"-v1",30:"-v1",31:"-v1",32:"-v1",33:"-v1",34:"-v1",35:"-v1",36:"-v1",37:"-v1",38:"-v1",39:"-v1",40:"-v1",41:"-v1",42:"-v1",43:"-v1",44:"-v1",45:"-v1",46:"-v1",47:"-v1",48:"-v1",49:"-v1",50:"-v1",51:"-v1",52:"-v1",53:"-v1"}.get(n,"")
+version_suffix={6:"-v2",7:"-v1",8:"-v2",9:"-v2",10:"-v2",11:"-v1",12:"-v1",13:"-v1",14:"-v1",15:"-v1",16:"-v1",17:"-v1",18:"-v1",19:"-v1",20:"-v1",21:"-v1",22:"-v1",23:"-v1",24:"-v1",25:"-v1",26:"-v1",27:"-v1",28:"-v1",29:"-v1",30:"-v1",31:"-v1",32:"-v1",33:"-v1",34:"-v1",35:"-v1",36:"-v1",37:"-v1",38:"-v1",39:"-v1",40:"-v1",41:"-v1",42:"-v1",43:"-v1",44:"-v1",45:"-v1",46:"-v1",47:"-v1",48:"-v1",49:"-v1",50:"-v1",51:"-v1",52:"-v1",53:"-v1",54:"-v1"}.get(n,"")
 media=f"https://raw.githubusercontent.com/{repo}/feature/jori-flimm-neustart-folge001/published/jori-flimm-{due.date().isoformat()}-e{n:03d}{version_suffix}.mp4"
 def gql(query,variables=None):
  req=urllib.request.Request("https://api.buffer.com",method="POST",data=json.dumps({"query":query,"variables":variables or {}}).encode(),headers={"Authorization":"Bearer "+key,"Content-Type":"application/json"})
