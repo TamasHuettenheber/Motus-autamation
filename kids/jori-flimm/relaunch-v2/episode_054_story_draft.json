@@ -1,0 +1,87 @@
+{
+  "series": "Jori & Flimm",
+  "season": "Neustart",
+  "episode_number": 54,
+  "series_version": "relaunch-v2",
+  "title": "Der Samen mit dem grünen Trieb",
+  "hook": "Direkt hinter der angehobenen Glasplatte lag die runde Samenkammer. In vier Nischen ruhten ein Dornensamen, ein Eissamen, ein Sandsamen und ein Moossamen. Nur am Moossamen war ein winziger grüner Trieb zu sehen.",
+  "story": "Jori kniete sich vor die vier Nischen und hob den Sternenkompass. Flimm schnupperte vorsichtig an jedem Samen, während der Sternenvogel warmes Licht über die Kammer legte. Der Dornensamen lag reglos zwischen den schwarzen Ranken. Unter dem Eis war kein Blatt zu erkennen, und der Sandsamen war trocken und fest. Nur aus dem Moossamen wuchs ein kleiner grüner Trieb. Als der Sternenvogel ihn anleuchtete, erschienen darunter feine, lebendige Wurzeln.",
+  "question": "Welcher Samen ist bereits lebendig: A der Dornensamen, B der Eissamen, C der Sandsamen oder D der Moossamen?",
+  "answer": "D, der Moossamen!",
+  "after": "Der grüne Trieb und die feinen Wurzeln zeigen, dass dieser Samen bereits lebt. Jori nahm den Moossamen behutsam aus seiner Nische. Flimm hüpfte vor Freude, und der Sternenvogel zog einen goldenen Kreis darum. Als Jori den Moossamen in die Mitte der Kammer setzte, wuchs er zu einer leuchtenden Ranke. Blätter und goldene Wurzeln flochten sich zu einem Bogen. Jori ging hindurch, Flimm sprang von Blatt zu Blatt, und der Sternenvogel flog voraus.",
+  "cliff": "Hinter dem Blätterbogen öffnete sich eine Taukammer. Vier große Glastropfen schwebten über Blattschalen: ein silberner fiel nach unten, ein blauer hing seitlich, ein goldener stand still und ein violetter stieg nach oben. Eine Tafel fragte: Welcher Tropfen bewegt sich gegen die Schwerkraft?",
+  "riddle": {
+    "type": "identify_living_seed_by_shoot",
+    "question": "Welcher Samen ist bereits lebendig: A der Dornensamen, B der Eissamen, C der Sandsamen oder D der Moossamen?",
+    "answer": "D – Moossamen",
+    "evidence_in_story": "Nur der Moossamen zeigt einen grünen Trieb und feine lebendige Wurzeln.",
+    "pause_seconds": 7
+  },
+  "clue_mode": "identify_visible_sign_of_life",
+  "clues": [
+    "A: Dornensamen",
+    "B: Eissamen",
+    "C: Sandsamen",
+    "D: Moossamen"
+  ],
+  "correct": 3,
+  "puzzle_visual": "Ein TikTok-sicheres Rätselschild zeigt die vier Samen Dornen, Eis, Sand und Moos. Frage, Hinweis und alle Optionen liegen vollständig zwischen x=60 und x=540 sowie unterhalb y=180; rechter Bedienbereich und untere Beschriftungszone bleiben frei.",
+  "continuity": "Setzt ohne Zeitsprung in der Samenkammer aus Folge 053 ein.",
+  "voice": {
+    "provider": "Gemini TTS 3.8",
+    "model": "gemini-3.8-flash-lite-tts",
+    "speaker_id": "Sulafat"
+  },
+  "tts_status": "pending_verified_free_tier",
+  "scene_briefs": [
+    "Direkter Anschluss: Jori, Flimm und Sternenvogel in der Samenkammer mit Dornen-, Eis-, Sand- und Moossamen.",
+    "Jori und Flimm vergleichen die vier Samen; drei bleiben sichtbar reglos.",
+    "Nur der Moossamen zeigt einen grünen Trieb und leuchtende feine Wurzeln.",
+    "Rätselszene mit vier klaren Antworten: Dornen-, Eis-, Sand- oder Moossamen.",
+    "Lösung: Jori hebt den lebendigen Moossamen; Flimm jubelt und der Sternenvogel kreist.",
+    "Der Moossamen wächst zu einem Blätterbogen mit goldenen Wurzeln.",
+    "Cliffhanger: Taukammer mit vier Tropfen; nur der violette steigt gegen die Schwerkraft."
+  ],
+  "visuals": [
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-054-v1/scene-01.jpg",
+      "scene": 1,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-054-v1/scene-02.jpg",
+      "scene": 2,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-054-v1/scene-03.jpg",
+      "scene": 3,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-054-v1/scene-04.jpg",
+      "scene": 4,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-054-v1/scene-05.jpg",
+      "scene": 5,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-054-v1/scene-06.jpg",
+      "scene": 6,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-054-v1/scene-07.jpg",
+      "scene": 7,
+      "generated": true
+    }
+  ],
+  "created_at": "2026-12-09T08:30:00+01:00",
+  "status": "STORY_READY_SEVEN_NEW_IMAGES_IMPORTED",
+  "previous_cliffhanger": "Unter einer angehobenen Glasplatte entdeckten sie eine runde Samenkammer. Vier Kristallsamen ruhten in eigenen Nischen: einer in dunklen Dornen, einer unter blauem Eis, einer halb im goldenen Sand und einer auf weichem grünen Moos. Nur an einem Samen war ein winziger grüner Trieb zu sehen. Eine Tafel fragte: Welcher Samen ist bereits lebendig?",
+  "narration": "Direkt hinter der angehobenen Glasplatte lag die runde Samenkammer. In vier Nischen ruhten ein Dornensamen, ein Eissamen, ein Sandsamen und ein Moossamen. Nur am Moossamen war ein winziger grüner Trieb zu sehen. [[SEGMENT]] Jori kniete sich vor die vier Nischen und hob den Sternenkompass. Flimm schnupperte vorsichtig an jedem Samen, während der Sternenvogel warmes Licht über die Kammer legte. Der Dornensamen lag reglos zwischen den schwarzen Ranken. Unter dem Eis war kein Blatt zu erkennen, und der Sandsamen war trocken und fest. Nur aus dem Moossamen wuchs ein kleiner grüner Trieb. Als der Sternenvogel ihn anleuchtete, erschienen darunter feine, lebendige Wurzeln. [[SEGMENT]] Welcher Samen ist bereits lebendig: A der Dornensamen, B der Eissamen, C der Sandsamen oder D der Moossamen? [[PAUSE:7]] D, der Moossamen! Der grüne Trieb und die feinen Wurzeln zeigen, dass dieser Samen bereits lebt. Jori nahm den Moossamen behutsam aus seiner Nische. Flimm hüpfte vor Freude, und der Sternenvogel zog einen goldenen Kreis darum. Als Jori den Moossamen in die Mitte der Kammer setzte, wuchs er zu einer leuchtenden Ranke. Blätter und goldene Wurzeln flochten sich zu einem Bogen. Jori ging hindurch, Flimm sprang von Blatt zu Blatt, und der Sternenvogel flog voraus. Hinter dem Blätterbogen öffnete sich eine Taukammer. Vier große Glastropfen schwebten über Blattschalen: ein silberner fiel nach unten, ein blauer hing seitlich, ein goldener stand still und ein violetter stieg nach oben. Eine Tafel fragte: Welcher Tropfen bewegt sich gegen die Schwerkraft?",
+  "narration_tts": "Direkt hinter der angehobenen Glasplatte lag die runde Samenkammer. In vier Nischen ruhten ein Dornensamen, ein Eissamen, ein Sandsamen und ein Moossamen. Nur am Moossamen war ein winziger grüner Trieb zu sehen. [[SEGMENT]] Jori kniete sich vor die vier Nischen und hob den Sternenkompass. Flimm schnupperte vorsichtig an jedem Samen, während der Sternenvogel warmes Licht über die Kammer legte. Der Dornensamen lag reglos zwischen den schwarzen Ranken. Unter dem Eis war kein Blatt zu erkennen, und der Sandsamen war trocken und fest. Nur aus dem Moossamen wuchs ein kleiner grüner Trieb. Als der Sternenvogel ihn anleuchtete, erschienen darunter feine, lebendige Wurzeln. [[SEGMENT]] Welcher Samen ist bereits lebendig: A der Dornensamen, B der Eissamen, C der Sandsamen oder D der Moossamen? [[PAUSE:7]] D, der Moossamen! Der grüne Trieb und die feinen Wurzeln zeigen, dass dieser Samen bereits lebt. Jori nahm den Moossamen behutsam aus seiner Nische. Flimm hüpfte vor Freude, und der Sternenvogel zog einen goldenen Kreis darum. Als Jori den Moossamen in die Mitte der Kammer setzte, wuchs er zu einer leuchtenden Ranke. Blätter und goldene Wurzeln flochten sich zu einem Bogen. Jori ging hindurch, Flimm sprang von Blatt zu Blatt, und der Sternenvogel flog voraus. Hinter dem Blätterbogen öffnete sich eine Taukammer. Vier große Glastropfen schwebten über Blattschalen: ein silberner fiel nach unten, ein blauer hing seitlich, ein goldener stand still und ein violetter stieg nach oben. Eine Tafel fragte: Welcher Tropfen bewegt sich gegen die Schwerkraft?"
+}
