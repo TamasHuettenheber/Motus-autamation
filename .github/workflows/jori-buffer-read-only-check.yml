@@ -107,3 +107,5 @@ jobs:
 # E054 post-schedule exact-once verification 2026-12-09 after Buffer post 6b190a0aa36ac38d49b3063c.
 
 # E055 live queue precheck 2026-12-10 before production.
+
+# 2026-12-10 E055 final live pre-release check: confirm 2026-12-15 14:00 Europe/Berlin remains free and Folge 055 is absent.
