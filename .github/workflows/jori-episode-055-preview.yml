@@ -52,7 +52,7 @@ jobs:
           from PIL import Image,ImageStat
           base=Path('kids/jori-flimm/relaunch-v2')
           e=json.loads((base/'episode_055_story_draft.json').read_text())
-          p=json.loads((base/'episode_053_story_draft.json').read_text())
+          p=json.loads((base/'episode_054_story_draft.json').read_text())
           assert e['episode_number']==55 and e['title']=='Der Tropfen gegen die Schwerkraft'
           assert e['previous_cliffhanger']==p['cliff']
           assert e['riddle']['type']=='identify_upward_drop_against_gravity' and e['riddle']['pause_seconds']==7
@@ -64,6 +64,7 @@ jobs:
           hashes=[]
           for pth in paths:
               im=Image.open(pth).convert('RGB');assert im.width>=720 and im.height>=1280 and abs(im.width/im.height-9/16)<0.001
+              im=im.resize((720,1280),Image.Resampling.LANCZOS)
               assert sum(ImageStat.Stat(im.crop((640,0,720,1280))).stddev)/3>8,pth
               hashes.append(hashlib.sha256(pth.read_bytes()).hexdigest())
           assert len(set(hashes))==7
