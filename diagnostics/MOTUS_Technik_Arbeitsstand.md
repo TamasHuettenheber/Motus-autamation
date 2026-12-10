@@ -2061,3 +2061,21 @@ Die zwei nachfolgenden regulären Producer [48237182915](https://github.com/Tama
 | 22:00 | 48504578294 / 6812580 / 7eb07cc1e571b81df20df4ec90990af6cbb6bcc2 | 2026-12-10T08:32:27.3081352Z | 6b1a639b1c984e8abe143d19 | 2026-12-11T21:00:00.000Z | scheduled | nicht ausgegeben |
 
 Alle vier Original-Rendererlogs mit MOTUS_ALGENIB_GENERATED, AUDIO_QC_PASS und AUDIO_TAIL_QC_PASS (Video-Tail 0.789/0.795/0.809/0.816 s); vier verschiedene Post-IDs. Status-Reconcile prüft Existenz, nicht Einzigartigkeit (matches[0]); daher vollständige kanalweite Duplikatprüfung für 11.12. noch offen, keine Duplikate im vorliegenden Rendererbestand. D 10.12. vier vorhandene MP4 und #132 geschlossen; letzte drei Slots im datierten Snapshot korrekt geplant. Buffer-Originalblob 699ac93b2cfc15d23781fbbd824f1f5ad2ca39df, checked_at 2026-12-09T20:37:57.642695+00:00, unverändert. Live-Nachweise 09.12. 22:00 und 10.12. 07:00 weiter offen, kein Ausfallbeleg. Kein zusätzlicher Monitor/Producer zulässig; nächste Voraussetzung neuer regulärer Buffer-Snapshot oder autorisierter Fach-Lesezugang. Keine vorzeitige D+2-Prüfung. CH-WKST04 explizite ID bestätigt, DC offline; zentrale Library-Version Stand 15.11. älter, aktuelle Rollenregeln angewandt, kein Gerätezugriff. AgentMail-Delta seit 00:00Z drei Jori-Preview-CI-Meldungen (außerhalb Rolle, spätere erfolgreiche Preview/Release-Runs sichtbar), keine neue MOTUS-Störung im Postfach; Behördenprüfung nach 11 Uhr noch nicht fällig. Keine eigenen zusätzlichen Läufe, Code-/Post-/Aktivierungsänderungen oder Kosten.
+
+## MOTUS-T-20261211-SCHED / Buffer – 10.12.2026 11:09 MEZ: Nachweise und Duplikatprüfung abgeschlossen
+**Besitzer:** MOTUS – Technik & Reparatur. Regulärer [Buffer-Monitor 48514226323](https://github.com/TamasHuettenheber/Motus-autamation/actions/runs/48514226323) erfolgreich; Originalblob bf66ffde784cf1858652d9409a9ccd3c569eaef6, [Snapshot-Commit ec66eb3](https://github.com/TamasHuettenheber/Motus-autamation/commit/ec66eb3b3bfaf30b068bdbe7a15671358418fc95), checked_at UTC 2026-12-10T09:24:41.049550+00:00. Kanal motus614, 50 Posts im Snapshot, für 09.–11.12. exakt 12 erwartete dueAt und 12 eindeutige IDs; jeder Solltermin genau einmal, keine zusätzlichen Posts im Zeitfenster. Beide offenen Veröffentlichungsnachweise jetzt sent mit TikTok-Link. Für 10.12. übrige drei und 11.12. vier Sollslots scheduled. Nachholproduktion 11.12. vollständig abgenommen, Duplikatprüfung ERLEDIGT (Snapshot). Scheduler-Verzögerungsursache bleibt WARTET_EXTERN bei USCHI; kein belegter neuer Codefehler. Keine Recovery nötig. Neuer regulärer Producer 48519776206 erfolgreich. AgentMail-Deltaprüfung nach 11 Uhr seit 09.12. 10:00Z: nur drei bereits bekannte Jori-CI-Fehlermeldungen, deren nachfolgende Preview/Release-Runs erfolgreich; keine Finanz-/Behördenantwort. Zentrale Library-Version weiterhin älter, autorisierte CH-WKST04 in DC offline; keine Geräteaktion. Keine zusätzlichen Läufe, Kosten oder Aktivierungs-/Poständerungen.
+
+| postId | dueAt UTC | status | externalLink |
+|---|---|---|---|
+| 6b174610445a8fbaced93e8a | 2026-12-09T06:00:00.000Z | sent | https://tiktok.com/@motus614/video/7717180311091662119 |
+| 6b174666445a8fbaced96fbc | 2026-12-09T11:00:00.000Z | sent | https://tiktok.com/@motus614/video/7717258020413132065 |
+| 6b17463761413e7533a121de | 2026-12-09T17:30:00.000Z | sent | https://tiktok.com/@motus614/video/7717358526544317729 |
+| 6b174668445a8fbaced9702a | 2026-12-09T21:00:00.000Z | sent | https://tiktok.com/@motus614/video/7717412686560038177 |
+| 6b18e11194ff62185641788c | 2026-12-10T06:00:00.000Z | sent | https://tiktok.com/@motus614/video/7717551315966037281 |
+| 6b18e139ee4647a4ea5cc55a | 2026-12-10T11:00:00.000Z | scheduled | null |
+| 6b18e12b9deff8d778ebe5c1 | 2026-12-10T17:30:00.000Z | scheduled | null |
+| 6b18e13c94ff621856419e17 | 2026-12-10T21:00:00.000Z | scheduled | null |
+| 6b1a63855249862a548fc992 | 2026-12-11T06:00:00.000Z | scheduled | null |
+| 6b1a6387f8bdb4a1b1c2d1e2 | 2026-12-11T11:00:00.000Z | scheduled | null |
+| 6b1a6377ededef7c06ec0c5b | 2026-12-11T17:30:00.000Z | scheduled | null |
+| 6b1a639b1c984e8abe143d19 | 2026-12-11T21:00:00.000Z | scheduled | null |
