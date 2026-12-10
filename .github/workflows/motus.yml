@@ -236,7 +236,15 @@ jobs:
           evening_leisure_scene=(output.endswith('-2200')
                                  and re.search(r'(?<![a-z])(?:freizeit|freie zeit|freie minute[n]?|freier abend)(?![a-z])',text) is not None
                                  and re.search(r'(?<![a-z])(?:freude|geniess\w*|erholung|leistungsdruck)(?![a-z])',text) is not None)
+          # #132: depict the recommended screen-free waiting, not the phone use being avoided.
+          screen_free_wait=(output.endswith('-0700')
+                            and re.search(r'\b(?:wart\w*|wartezeit)\b',text) is not None
+                            and re.search(r'\b(?:handy|telefon|display|bildschirm)\b',text) is not None
+                            and re.search(r'\b(?:lass\s+(?:das|dein)\s+(?:display|handy|telefon|bildschirm)\s+(?:heute\s+|bewusst\s+)?aus|lass\s+(?:es|das handy|dein handy)\s+[^.!?]{0,60}in der tasche|bildschirm\s+bewusst\s+nicht\s+einschalt\w*)\b',text) is not None)
+          screen_free_transit=screen_free_wait and re.search(r'\b(?:strassenbahn|bahn|zug|bus)\b',text) is not None
           for clip in library.get('clips',[]):
+              if screen_free_wait and any(fold(str(tag)) in {'handy','telefon','scrollen'} for tag in clip.get('tags',[])):
+                  continue
               # This vertical dialogue clip fits spoken evening interactions only.
               if clip['id']=='friends-cafe-talk-5359021' and (not output.endswith('-1830') or not conversation_scene):
                   continue
@@ -262,6 +270,8 @@ jobs:
               matching=[fold(str(tag)) for tag in clip.get('tags',[])
                         if fold(str(tag)) not in generic_tags and matches_word(fold(str(tag)))]
               score=sum(2 if len(tag)>=6 else 1 for tag in matching)
+              if screen_free_transit and clip['id']=='train-window-36620147':
+                  score+=4
               if workplace_scene and any(fold(str(tag)) in {'arbeit','office','planung','laptop'} for tag in clip.get('tags',[])):
                   score+=4
               if message_scene and any(fold(str(tag)) == 'nachricht' for tag in clip.get('tags',[])):
