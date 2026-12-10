@@ -55,7 +55,7 @@ def fit_wrapped_title(text,max_width=400,max_lines=2):
    return '\n'.join(lines),f
  raise ValueError('Episode title does not fit the two-line TikTok-safe title box')
 def draw_scene(section):
- im=Image.open(ART/f'scene-{SCENES[section]:02d}.jpg').convert('RGB').resize((720,1280),Image.Resampling.LANCZOS)
+ im=Image.open(ART/f'scene-{SCENES[section]:02d}.png').convert('RGB').resize((720,1280),Image.Resampling.LANCZOS)
  ov=Image.new('RGBA',(720,1280),(0,0,0,0));d=ImageDraw.Draw(ov)
  # TikTok navigation occupies the upper edge. Branding begins below it.
  if section!='puzzle':
