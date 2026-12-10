@@ -2079,3 +2079,14 @@ Alle vier Original-Rendererlogs mit MOTUS_ALGENIB_GENERATED, AUDIO_QC_PASS und A
 | 6b1a6387f8bdb4a1b1c2d1e2 | 2026-12-11T11:00:00.000Z | scheduled | null |
 | 6b1a6377ededef7c06ec0c5b | 2026-12-11T17:30:00.000Z | scheduled | null |
 | 6b1a639b1c984e8abe143d19 | 2026-12-11T21:00:00.000Z | scheduled | null |
+
+
+## MOTUS-T-20261210-1830-LIVE – 10.12.2026 19:09 MEZ
+**Besitzer:** MOTUS – Technik & Reparatur. Neue fällige Nachweisobjekte gegenüber dem letzten dokumentierten Snapshot: 10.12. 12:00 und 18:30. Original `diagnostics/buffer-status.json` unverändert SHA bf66ffde784cf1858652d9409a9ccd3c569eaef6, checked_at 2026-12-10T09:24:41.049550+00:00 (vor beiden Sollzeiten):
+
+| postId | dueAt UTC | status | externalLink |
+|---|---|---|---|
+| 6b18e139ee4647a4ea5cc55a | 2026-12-10T11:00:00.000Z | scheduled | null |
+| 6b18e12b9deff8d778ebe5c1 | 2026-12-10T17:30:00.000Z | scheduled | null |
+
+Beide LIVE_NACHWEIS_AUSSTEHEND, kein Ausfallbeleg; MP4 vorhanden (SHA 30a01a67908bb01b4dcc47be521c6b2a08994838 / 3ecd591879d2a2d668467a4c70093dd30986aecb). #132/#133 geschlossen, acht eindeutige Solltermine/IDs im Snapshot, fünf künftige Slots dort scheduled. Keine neueren Actions-Runs als Producer 48519776206, 0 in_progress, ausschließlich vorbekannter queued Monitor 46844809269. Nächste Voraussetzung regulärer aktueller Buffer-Monitor oder neu verfügbarer autorisierter Fach-Lesezugang. Keine zusätzliche Ausführung oder Recovery ohne Ausfallbeleg. AgentMail-Delta seit 10:00Z nur Buffer-Produktnewsletter, keine neue technische oder behördliche Antwort; keine Mailaktion. CH-WKST04 explizite ID bestätigt, DC offline; zentrale Library-Version älter, aktuelle Rollenregeln maßgeblich; kein Gerätezugriff. Keine D+2-Prüfung vor Sollzeit, Post-/Code-/Aktivierungsänderungen oder Kosten.
