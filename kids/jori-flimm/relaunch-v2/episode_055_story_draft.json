@@ -1,0 +1,87 @@
+{
+  "series": "Jori & Flimm",
+  "season": "Neustart",
+  "episode_number": 55,
+  "series_version": "relaunch-v2",
+  "title": "Der Tropfen gegen die Schwerkraft",
+  "hook": "Hinter dem Blätterbogen öffnete sich eine Taukammer. Vier große Glastropfen schwebten über Blattschalen: ein silberner fiel nach unten, ein blauer hing seitlich, ein goldener stand still und ein violetter stieg nach oben. Eine Tafel fragte: Welcher Tropfen bewegt sich gegen die Schwerkraft?",
+  "story": "Jori trat an die erste Blattschale und hob den Sternenkompass. Flimm folgte den funkelnden Spuren, während der Sternenvogel warmes Licht durch die Taukammer schickte. Der silberne Tropfen fiel gerade nach unten in seine Schale. Der blaue Tropfen schwebte seitwärts, und der goldene Tropfen blieb reglos in der Luft. Nur der violette Tropfen stieg in einer leuchtenden Spirale nach oben. Seine Spur führte deutlich zur Kristallkuppel.",
+  "question": "Welcher Tropfen bewegt sich gegen die Schwerkraft: A der silberne, B der blaue, C der goldene oder D der violette Tropfen?",
+  "answer": "D, der violette Tropfen!",
+  "after": "Er bewegt sich nach oben und damit gegen die Schwerkraft. Jori streckte die Hände aus, Flimm hüpfte begeistert, und der Sternenvogel kreiste funkelnd um die violette Spur. Als Jori den violetten Tropfen mit dem Sternenkompass berührte, stieg er bis zur Kristallkuppel und zerplatzte dort in sanften Sternentau. Aus dem Licht entstand eine Treppe aus umgedrehten Tautropfen. Jori stieg vorsichtig hinauf, Flimm sprang auf die nächste Tropfenstufe, und der Sternenvogel flog voraus.",
+  "cliff": "Oben öffnete sich ein gläserner Windgarten. Vier große Blattwindräder standen über einer schmalen Brücke. Drei drehten sich mit goldenen Spuren nach rechts, doch ein türkisfarbenes Rad drehte sich nach links. Eine Tafel fragte: Welches Blattwindrad dreht sich in die andere Richtung?",
+  "riddle": {
+    "type": "identify_upward_drop_against_gravity",
+    "question": "Welcher Tropfen bewegt sich gegen die Schwerkraft: A der silberne, B der blaue, C der goldene oder D der violette Tropfen?",
+    "answer": "D – violetter Tropfen",
+    "evidence_in_story": "Nur der violette Tropfen steigt nach oben; damit bewegt er sich gegen die Schwerkraft.",
+    "pause_seconds": 7
+  },
+  "clue_mode": "compare_direction_of_motion",
+  "clues": [
+    "A: Silber – fällt nach unten",
+    "B: Blau – schwebt seitwärts",
+    "C: Gold – steht still",
+    "D: Violett – steigt nach oben"
+  ],
+  "correct": 3,
+  "puzzle_visual": "Ein TikTok-sicheres Rätselschild zeigt die vier Bewegungsrichtungen und alle Optionen vollständig zwischen x=60 und x=540 sowie unterhalb y=180; rechter Bedienbereich und untere Beschriftungszone bleiben frei.",
+  "continuity": "Setzt ohne Zeitsprung in der Taukammer aus Folge 054 ein.",
+  "voice": {
+    "provider": "Gemini TTS 3.8",
+    "model": "gemini-3.8-flash-lite-tts",
+    "speaker_id": "Sulafat"
+  },
+  "tts_status": "pending_verified_free_tier",
+  "scene_briefs": [
+    "Direkter Anschluss: Jori, Flimm und Sternenvogel betreten die Taukammer mit vier unterschiedlich bewegten Glastropfen.",
+    "Jori und Flimm vergleichen den fallenden silbernen, seitwärts schwebenden blauen und stillen goldenen Tropfen.",
+    "Nur der violette Tropfen steigt sichtbar in einer Spirale nach oben.",
+    "Rätselszene mit vier klaren Antworten und Bewegungsrichtungen.",
+    "Lösung: der violette Tropfen steigt gegen die Schwerkraft; Flimm jubelt und der Sternenvogel kreist.",
+    "Der violette Tropfen öffnet eine Treppe aus umgedrehten Tautropfen zur Kristallkuppel.",
+    "Cliffhanger: Windgarten mit vier Blattwindrädern; nur das türkise dreht sich entgegengesetzt."
+  ],
+  "visuals": [
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-055-v1/scene-01.png",
+      "scene": 1,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-055-v1/scene-02.png",
+      "scene": 2,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-055-v1/scene-03.png",
+      "scene": 3,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-055-v1/scene-04.png",
+      "scene": 4,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-055-v1/scene-05.png",
+      "scene": 5,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-055-v1/scene-06.png",
+      "scene": 6,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-055-v1/scene-07.png",
+      "scene": 7,
+      "generated": true
+    }
+  ],
+  "created_at": "2026-12-10T08:20:00+01:00",
+  "status": "STORY_READY_SEVEN_NEW_IMAGES_IMPORTED",
+  "previous_cliffhanger": "Hinter dem Blätterbogen öffnete sich eine Taukammer. Vier große Glastropfen schwebten über Blattschalen: ein silberner fiel nach unten, ein blauer hing seitlich, ein goldener stand still und ein violetter stieg nach oben. Eine Tafel fragte: Welcher Tropfen bewegt sich gegen die Schwerkraft?",
+  "narration": "Hinter dem Blätterbogen öffnete sich eine Taukammer. Vier große Glastropfen schwebten über Blattschalen: ein silberner fiel nach unten, ein blauer hing seitlich, ein goldener stand still und ein violetter stieg nach oben. Eine Tafel fragte: Welcher Tropfen bewegt sich gegen die Schwerkraft? [[SEGMENT]] Jori trat an die erste Blattschale und hob den Sternenkompass. Flimm folgte den funkelnden Spuren, während der Sternenvogel warmes Licht durch die Taukammer schickte. Der silberne Tropfen fiel gerade nach unten in seine Schale. Der blaue Tropfen schwebte seitwärts, und der goldene Tropfen blieb reglos in der Luft. Nur der violette Tropfen stieg in einer leuchtenden Spirale nach oben. Seine Spur führte deutlich zur Kristallkuppel. [[SEGMENT]] Welcher Tropfen bewegt sich gegen die Schwerkraft: A der silberne, B der blaue, C der goldene oder D der violette Tropfen? [[PAUSE:7]] D, der violette Tropfen! Er bewegt sich nach oben und damit gegen die Schwerkraft. Jori streckte die Hände aus, Flimm hüpfte begeistert, und der Sternenvogel kreiste funkelnd um die violette Spur. Als Jori den violetten Tropfen mit dem Sternenkompass berührte, stieg er bis zur Kristallkuppel und zerplatzte dort in sanften Sternentau. Aus dem Licht entstand eine Treppe aus umgedrehten Tautropfen. Jori stieg vorsichtig hinauf, Flimm sprang auf die nächste Tropfenstufe, und der Sternenvogel flog voraus. Oben öffnete sich ein gläserner Windgarten. Vier große Blattwindräder standen über einer schmalen Brücke. Drei drehten sich mit goldenen Spuren nach rechts, doch ein türkisfarbenes Rad drehte sich nach links. Eine Tafel fragte: Welches Blattwindrad dreht sich in die andere Richtung?",
+  "narration_tts": "Hinter dem Blätterbogen öffnete sich eine Taukammer. Vier große Glastropfen schwebten über Blattschalen: ein silberner fiel nach unten, ein blauer hing seitlich, ein goldener stand still und ein violetter stieg nach oben. Eine Tafel fragte: Welcher Tropfen bewegt sich gegen die Schwerkraft? [[SEGMENT]] Jori trat an die erste Blattschale und hob den Sternenkompass. Flimm folgte den funkelnden Spuren, während der Sternenvogel warmes Licht durch die Taukammer schickte. Der silberne Tropfen fiel gerade nach unten in seine Schale. Der blaue Tropfen schwebte seitwärts, und der goldene Tropfen blieb reglos in der Luft. Nur der violette Tropfen stieg in einer leuchtenden Spirale nach oben. Seine Spur führte deutlich zur Kristallkuppel. [[SEGMENT]] Welcher Tropfen bewegt sich gegen die Schwerkraft: A der silberne, B der blaue, C der goldene oder D der violette Tropfen? [[PAUSE:7]] D, der violette Tropfen! Er bewegt sich nach oben und damit gegen die Schwerkraft. Jori streckte die Hände aus, Flimm hüpfte begeistert, und der Sternenvogel kreiste funkelnd um die violette Spur. Als Jori den violetten Tropfen mit dem Sternenkompass berührte, stieg er bis zur Kristallkuppel und zerplatzte dort in sanften Sternentau. Aus dem Licht entstand eine Treppe aus umgedrehten Tautropfen. Jori stieg vorsichtig hinauf, Flimm sprang auf die nächste Tropfenstufe, und der Sternenvogel flog voraus. Oben öffnete sich ein gläserner Windgarten. Vier große Blattwindräder standen über einer schmalen Brücke. Drei drehten sich mit goldenen Spuren nach rechts, doch ein türkisfarbenes Rad drehte sich nach links. Eine Tafel fragte: Welches Blattwindrad dreht sich in die andere Richtung?"
+}
