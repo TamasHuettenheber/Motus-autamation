@@ -145,7 +145,7 @@ output=ROOT/'published/jori-flimm-2026-12-15-e055-v1.mp4';output.parent.mkdir(ex
 cmd('ffmpeg','-nostdin','-y','-loglevel','error','-i',video,'-i',audio,'-filter_complex',f'[0:v]ass={sub}[v]','-map','[v]','-map','1:a','-c:v','libx264','-preset','veryfast','-crf','21','-pix_fmt','yuv420p','-r','24','-c:a','aac','-b:a','192k','-movflags','+faststart','-shortest',output)
 rendered=float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','default=noprint_wrappers=1:nokey=1',str(output)],text=True).strip())
 assert output.stat().st_size>1_000_000 and abs(rendered-D)<.25
-print(f'JORI_EPISODE_RENDER_OK episode=54 duration={rendered} bytes={output.stat().st_size} tiktok_safe_right=540')
+print(f'JORI_EPISODE_RENDER_OK episode=55 duration={rendered} bytes={output.stat().st_size} tiktok_safe_right=540')
 
 
 
