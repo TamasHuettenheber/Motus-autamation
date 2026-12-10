@@ -1,0 +1,42 @@
+{
+  "items": [
+    {
+      "kind": "speech",
+      "text": "Hinter dem Blätterbogen öffnete sich eine Taukammer. Vier große Glastropfen schwebten über Blattschalen: ein silberner fiel nach unten, ein blauer hing seitlich, ein goldener stand still und ein violetter stieg nach oben. Eine Tafel fragte: Welcher Tropfen bewegt sich gegen die Schwerkraft?",
+      "start": 0.0,
+      "end": 26.42,
+      "duration": 26.42
+    },
+    {
+      "kind": "speech",
+      "text": "Jori trat an die erste Blattschale und hob den Sternenkompass. Flimm folgte den funkelnden Spuren, während der Sternenvogel warmes Licht durch die Taukammer schickte. Der silberne Tropfen fiel gerade nach unten in seine Schale. Der blaue Tropfen schwebte seitwärts, und der goldene Tropfen blieb reglos in der Luft. Nur der violette Tropfen stieg in einer leuchtenden Spirale nach oben. Seine Spur führte deutlich zur Kristallkuppel.",
+      "start": 26.42,
+      "end": 62.35,
+      "duration": 35.93
+    },
+    {
+      "kind": "speech",
+      "text": "Welcher Tropfen bewegt sich gegen die Schwerkraft: A der silberne, B der blaue, C der goldene oder D der violette Tropfen?",
+      "start": 62.35,
+      "end": 78.41,
+      "duration": 16.06
+    },
+    {
+      "kind": "pause",
+      "text": "",
+      "start": 78.41,
+      "end": 85.41,
+      "duration": 7.0
+    },
+    {
+      "kind": "speech",
+      "text": "D, der violette Tropfen! Er bewegt sich nach oben und damit gegen die Schwerkraft. Jori streckte die Hände aus, Flimm hüpfte begeistert, und der Sternenvogel kreiste funkelnd um die violette Spur. Als Jori den violetten Tropfen mit dem Sternenkompass berührte, stieg der Tropfen bis zur Kristallkuppel und zerplatzte dort in sanften Sternentau. Aus dem Licht entstand eine Treppe aus umgedrehten Tautropfen. Jori stieg vorsichtig hinauf, Flimm sprang auf die nächste Tropfenstufe, und der Sternenvogel flog voraus. Oben öffnete sich ein gläserner Windgarten. Vier große Blattwindräder standen über einer schmalen Brücke. Drei drehten sich mit goldenen Spuren nach rechts, doch ein türkisfarbenes Rad drehte sich nach links. Eine Tafel fragte: Welches Blattwindrad dreht sich in die andere Richtung?",
+      "start": 85.41,
+      "end": 151.94,
+      "duration": 66.53
+    }
+  ],
+  "duration": 151.94,
+  "provider": "Gemini TTS 3.8",
+  "speaker_id": "Sulafat"
+}
