@@ -1,0 +1,87 @@
+{
+  "series": "Jori & Flimm",
+  "season": "Neustart",
+  "episode_number": 56,
+  "series_version": "relaunch-v2",
+  "title": "Das Windrad in der Gegenrichtung",
+  "hook": "Oben öffnete sich ein gläserner Windgarten. Vier große Blattwindräder standen über einer schmalen Brücke. Drei drehten sich mit goldenen Spuren nach rechts, doch ein türkisfarbenes Rad drehte sich nach links. Eine Tafel fragte: Welches Blattwindrad dreht sich in die andere Richtung?",
+  "story": "Jori stellte sich mit Flimm an das Geländer und beobachtete die leuchtenden Spuren. Der Sternenvogel flog an jedem Rad vorbei und ließ seine Drehrichtung heller aufglimmen. Das erste goldene Blattwindrad drehte sich nach rechts. Auch das mittlere und das letzte goldene Rad drehten sich nach rechts. Das türkise Blattwindrad dagegen drehte sich deutlich nach links. Seine kühle Lichtspur lief genau entgegengesetzt zu den drei goldenen Spuren.",
+  "question": "Welches Blattwindrad dreht sich in die andere Richtung: A das erste goldene, B das mittlere goldene, C das türkise oder D das letzte goldene Blattwindrad?",
+  "answer": "C, das türkise Blattwindrad!",
+  "after": "Es dreht sich nach links, während die drei goldenen Räder nach rechts laufen. Jori zeigte auf die türkisfarbene Spur, Flimm hüpfte zustimmend, und der Sternenvogel zog einen goldenen Kreis um die richtige Lösung. Als Jori das türkise Blattwindrad mit dem Sternenkompass berührte, schossen goldene und türkisfarbene Windbänder aus allen vier Rädern. Sie verflochten sich zu einer festen Luftbrücke. Jori ging vorsichtig voran, Flimm sprang federnd neben ihr her, und der Sternenvogel führte sie durch einen leuchtenden Wolkenbogen.",
+  "cliff": "Hinter dem Wolkenbogen öffnete sich eine Halle der Glockenblumen. Eine rote Blüte schwang einmal, eine blaue zweimal und eine goldene dreimal. Nur eine silberne Blüte blieb vollkommen still. Eine Tafel fragte: Welche Glockenblume gibt keinen Ton von sich?",
+  "riddle": {
+    "type": "identify_opposite_leaf_windmill_direction",
+    "question": "Welches Blattwindrad dreht sich in die andere Richtung: A das erste goldene, B das mittlere goldene, C das türkise oder D das letzte goldene Blattwindrad?",
+    "answer": "C – das türkise Blattwindrad",
+    "evidence_in_story": "Drei goldene Blattwindräder drehen sich nach rechts; nur das türkise dreht sich nach links.",
+    "pause_seconds": 7
+  },
+  "clue_mode": "compare_rotation_direction",
+  "clues": [
+    "A: Erstes Gold – nach rechts",
+    "B: Mittleres Gold – nach rechts",
+    "C: Türkis – nach links",
+    "D: Letztes Gold – nach rechts"
+  ],
+  "correct": 2,
+  "puzzle_visual": "Ein TikTok-sicheres Rätselschild zeigt die vier Blattwindräder, ihre Drehrichtungen und alle Optionen vollständig zwischen x=60 und x=540 sowie unterhalb y=180; rechter Bedienbereich und untere Beschriftungszone bleiben frei.",
+  "continuity": "Setzt ohne Zeitsprung im gläsernen Windgarten aus Folge 055 ein.",
+  "voice": {
+    "provider": "Gemini TTS 3.8",
+    "model": "gemini-3.8-flash-lite-tts",
+    "speaker_id": "Sulafat"
+  },
+  "tts_status": "pending_verified_free_tier",
+  "scene_briefs": [
+    "Direkter Anschluss: Jori, Flimm und Sternenvogel stehen vor vier Blattwindrädern im gläsernen Windgarten.",
+    "Jori und Flimm vergleichen die drei goldenen Räder, die alle nach rechts drehen.",
+    "Nur das türkise Blattwindrad dreht klar in die entgegengesetzte Richtung nach links.",
+    "Rätselszene mit vier klaren Antworten und sichtbaren Drehrichtungen.",
+    "Lösung: das türkise Rad dreht entgegengesetzt; Flimm jubelt und der Sternenvogel kreist.",
+    "Goldene und türkise Windbänder bilden eine Luftbrücke durch einen Wolkenbogen.",
+    "Cliffhanger: Halle mit vier Glockenblumen; nur die silberne Blüte bleibt still."
+  ],
+  "visuals": [
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-056-v1/scene-01.png",
+      "scene": 1,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-056-v1/scene-02.png",
+      "scene": 2,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-056-v1/scene-03.png",
+      "scene": 3,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-056-v1/scene-04.png",
+      "scene": 4,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-056-v1/scene-05.png",
+      "scene": 5,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-056-v1/scene-06.png",
+      "scene": 6,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-056-v1/scene-07.png",
+      "scene": 7,
+      "generated": true
+    }
+  ],
+  "created_at": "2026-12-11T08:20:00+01:00",
+  "status": "STORY_READY_SEVEN_NEW_IMAGES_IMPORTED",
+  "previous_cliffhanger": "Oben öffnete sich ein gläserner Windgarten. Vier große Blattwindräder standen über einer schmalen Brücke. Drei drehten sich mit goldenen Spuren nach rechts, doch ein türkisfarbenes Rad drehte sich nach links. Eine Tafel fragte: Welches Blattwindrad dreht sich in die andere Richtung?",
+  "narration": "Oben öffnete sich ein gläserner Windgarten. Vier große Blattwindräder standen über einer schmalen Brücke. Drei drehten sich mit goldenen Spuren nach rechts, doch ein türkisfarbenes Rad drehte sich nach links. Eine Tafel fragte: Welches Blattwindrad dreht sich in die andere Richtung? [[SEGMENT]] Jori stellte sich mit Flimm an das Geländer und beobachtete die leuchtenden Spuren. Der Sternenvogel flog an jedem Rad vorbei und ließ seine Drehrichtung heller aufglimmen. Das erste goldene Blattwindrad drehte sich nach rechts. Auch das mittlere und das letzte goldene Rad drehten sich nach rechts. Das türkise Blattwindrad dagegen drehte sich deutlich nach links. Seine kühle Lichtspur lief genau entgegengesetzt zu den drei goldenen Spuren. [[SEGMENT]] Welches Blattwindrad dreht sich in die andere Richtung: A das erste goldene, B das mittlere goldene, C das türkise oder D das letzte goldene Blattwindrad? [[PAUSE:7]] C, das türkise Blattwindrad! Es dreht sich nach links, während die drei goldenen Räder nach rechts laufen. Jori zeigte auf die türkisfarbene Spur, Flimm hüpfte zustimmend, und der Sternenvogel zog einen goldenen Kreis um die richtige Lösung. Als Jori das türkise Blattwindrad mit dem Sternenkompass berührte, schossen goldene und türkisfarbene Windbänder aus allen vier Rädern. Sie verflochten sich zu einer festen Luftbrücke. Jori ging vorsichtig voran, Flimm sprang federnd neben ihr her, und der Sternenvogel führte sie durch einen leuchtenden Wolkenbogen. Hinter dem Wolkenbogen öffnete sich eine Halle der Glockenblumen. Eine rote Blüte schwang einmal, eine blaue zweimal und eine goldene dreimal. Nur eine silberne Blüte blieb vollkommen still. Eine Tafel fragte: Welche Glockenblume gibt keinen Ton von sich?",
+  "narration_tts": "Oben öffnete sich ein gläserner Windgarten. Vier große Blattwindräder standen über einer schmalen Brücke. Drei drehten sich mit goldenen Spuren nach rechts, doch ein türkisfarbenes Rad drehte sich nach links. Eine Tafel fragte: Welches Blattwindrad dreht sich in die andere Richtung? [[SEGMENT]] Jori stellte sich mit Flimm an das Geländer und beobachtete die leuchtenden Spuren. Der Sternenvogel flog an jedem Rad vorbei und ließ seine Drehrichtung heller aufglimmen. Das erste goldene Blattwindrad drehte sich nach rechts. Auch das mittlere und das letzte goldene Rad drehten sich nach rechts. Das türkise Blattwindrad dagegen drehte sich deutlich nach links. Seine kühle Lichtspur lief genau entgegengesetzt zu den drei goldenen Spuren. [[SEGMENT]] Welches Blattwindrad dreht sich in die andere Richtung: A das erste goldene, B das mittlere goldene, C das türkise oder D das letzte goldene Blattwindrad? [[PAUSE:7]] C, das türkise Blattwindrad! Es dreht sich nach links, während die drei goldenen Räder nach rechts laufen. Jori zeigte auf die türkisfarbene Spur, Flimm hüpfte zustimmend, und der Sternenvogel zog einen goldenen Kreis um die richtige Lösung. Als Jori das türkise Blattwindrad mit dem Sternenkompass berührte, schossen goldene und türkisfarbene Windbänder aus allen vier Rädern. Sie verflochten sich zu einer festen Luftbrücke. Jori ging vorsichtig voran, Flimm sprang federnd neben ihr her, und der Sternenvogel führte sie durch einen leuchtenden Wolkenbogen. Hinter dem Wolkenbogen öffnete sich eine Halle der Glockenblumen. Eine rote Blüte schwang einmal, eine blaue zweimal und eine goldene dreimal. Nur eine silberne Blüte blieb vollkommen still. Eine Tafel fragte: Welche Glockenblume gibt keinen Ton von sich?"
+}
