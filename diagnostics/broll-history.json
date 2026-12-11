@@ -1,12 +1,6 @@
 {
   "uses": [
     {
-      "output_name": "motus-2026-11-17-1830",
-      "clip_id": "work-laptop-8479274",
-      "source": "https://www.pexels.com/video/man-using-laptop-at-work-8479274/",
-      "used_at_utc": "2026-11-15T23:47:31.090536+00:00"
-    },
-    {
       "output_name": "motus-2026-11-17-0700",
       "clip_id": "happy-journal-6951182",
       "source": "https://www.pexels.com/video/happy-woman-writing-in-journal-6951182/",
@@ -599,6 +593,12 @@
       "clip_id": "friends-cafe-talk-5359021",
       "source": "https://www.pexels.com/video/man-at-a-coffee-bar-talking-to-his-friend-5359021/",
       "used_at_utc": "2026-12-11T02:00:25.572802+00:00"
+    },
+    {
+      "output_name": "motus-2026-12-12-2200",
+      "clip_id": "journal-7260657",
+      "source": "https://www.pexels.com/video/a-woman-writing-on-a-journal-7260657/",
+      "used_at_utc": "2026-12-11T02:00:42.817839+00:00"
     }
   ]
 }
