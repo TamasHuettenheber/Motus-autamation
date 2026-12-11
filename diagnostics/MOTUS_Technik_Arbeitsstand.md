@@ -2145,3 +2145,20 @@ AgentMail-Delta seit 00:00 UTC leer (einschließlich heutiger Prüfung nach 11 U
 
 ## MOTUS-T-20261211-1830-LIVE – 11.12.2026 19:09 MEZ
 **Besitzer:** MOTUS – Technik & Reparatur; Scheduler-Zugangsweg USCHI. Status LIVE_NACHWEIS_AUSSTEHEND, kein belegter Ausfall. Jetzt auch 18:30 fällig: Snapshot `538f4d8d62bd7267ec32ff417cbd6f4e13c970be`, checked_at UTC 2026-12-11T03:17:45.859829+00:00, postId `6b1a6377ededef7c06ec0c5b`, dueAt 2026-12-11T17:30:00.000Z, status scheduled, externalLink null (vor Sollzeit). MP4 Blob 79c5fb023036d6af7178276fc558ebc437f6d555, 21854773 Bytes unverändert. #133/#134 geschlossen; alle acht MP4-SHA und Größen im aktuellen Verzeichnis unverändert, acht eindeutige IDs/Termine im alten Snapshot; fünf künftige Slots dort scheduled. 07:00 und 12:00 ebenfalls ohne neueren Live-Nachweis. Kein aktueller kanalweiter Duplikatabgleich möglich. Neuer regulärer [Producer 48842298936](https://github.com/TamasHuettenheber/Motus-autamation/actions/runs/48842298936), Job 150185289524, 17:59:25 UTC: ALREADY_EXISTS 134 closed, keine Doppelproduktion. Runliste seit 04:00 UTC ohne neuen Buffer-Monitor, 0 in_progress. Kein neu belegter Codefehler; nächster notwendiger Nachweis regulärer Monitor oder autorisierter Buffer-Lesezugang. Vorherigen Metricool-Negativbefund nicht ohne geänderte Voraussetzung wiederholen. Keine D+2-Prüfung vor 22:37 MEZ. AgentMail-Delta seit 10:00 UTC leer. Zentrale Library älter; CH-WKST04 explizite ID bestätigt, DC offline, keine Geräteaktion. Kein neuer Library-Schreibversuch, keine Produktions-, Code-, Post- oder Aktivierungsänderung, keine Kosten. Keine erneute Nutzermeldung zum bekannten Nachweisproblem.
+
+
+## MOTUS-T-20261211-1830-LIVE / 2200 – 11.12.2026 22:08 MEZ
+**Besitzer:** MOTUS – Technik & Reparatur; Scheduler-Zugangsweg USCHI. Regulärer [Buffer Status Monitor 48871661740](https://github.com/TamasHuettenheber/Motus-autamation/actions/runs/48871661740), Job 150289493103, success einschließlich Live-Abfrage und Snapshot-Commit. Quelle [136e9f3133b832faf940053400e989b0884a4bfb](https://github.com/TamasHuettenheber/Motus-autamation/commit/136e9f3133b832faf940053400e989b0884a4bfb), checked_at UTC 2026-12-11T20:42:50.014897+00:00. Die drei offenen Nachweise 07:00/12:00/18:30 sind ERLEDIGT (sent und TikTok-Links). 22:00 noch LIVE_NACHWEIS_AUSSTEHEND, Abfrage vor Sollzeit; keine Ausfallfeststellung. D+1 vier korrekte scheduled-Termine. Acht eindeutige IDs und Solltermine im aktuellen 50-Post-Snapshot; keine Duplikate für D/D+1 darin.
+
+| postId | dueAt UTC | status | externalLink |
+|---|---|---|---|
+| 6b1a63855249862a548fc992 | 2026-12-11T06:00:00.000Z | sent | https://tiktok.com/@motus614/video/7717922616467590433 |
+| 6b1a6387f8bdb4a1b1c2d1e2 | 2026-12-11T11:00:00.000Z | sent | https://tiktok.com/@motus614/video/7718000216187735329 |
+| 6b1a6377ededef7c06ec0c5b | 2026-12-11T17:30:00.000Z | sent | https://tiktok.com/@motus614/video/7718100675435023649 |
+| 6b1a639b1c984e8abe143d19 | 2026-12-11T21:00:00.000Z | scheduled | null |
+| 6b1b59ac9b8eb9c2dd0a8d3f | 2026-12-12T06:00:00.000Z | scheduled | null |
+| 6b1b5973a46e408d20976fe6 | 2026-12-12T11:00:00.000Z | scheduled | null |
+| 6b1b596aa46e408d20975c36 | 2026-12-12T17:30:00.000Z | scheduled | null |
+| 6b1b596b9b8eb9c2dd0a72c0 | 2026-12-12T21:00:00.000Z | scheduled | null |
+
+#133/#134 geschlossen, Original-Abschlusskommentare bestätigen QC/Renderer und MP4 je Slot. Monitor wieder ausgeführt, dauerhafte Scheduler-Stabilität/Ursache nicht nachgewiesen. AgentMail-Delta seit 19:00 UTC leer. Library-Altstand unverändert; CH-WKST04 explizite ID verifiziert, DC offline, keine Geräteaktion. Kein D+2 vor 22:37 MEZ. Keine neue Produktion, Code-/Post-/Aktivierungsänderung, Kosten oder Library-Schreibwiederholung.
