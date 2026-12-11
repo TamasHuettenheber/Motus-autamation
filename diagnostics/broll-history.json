@@ -1,12 +1,6 @@
 {
   "uses": [
     {
-      "output_name": "motus-2026-11-17-0700",
-      "clip_id": "happy-journal-6951182",
-      "source": "https://www.pexels.com/video/happy-woman-writing-in-journal-6951182/",
-      "used_at_utc": "2026-11-15T23:47:41.363568+00:00"
-    },
-    {
       "output_name": "motus-2026-11-17-1200",
       "clip_id": "office-thinking-8873099",
       "source": "https://www.pexels.com/video/a-businesswoman-working-at-an-office-8873099/",
@@ -599,6 +593,12 @@
       "clip_id": "journal-7260657",
       "source": "https://www.pexels.com/video/a-woman-writing-on-a-journal-7260657/",
       "used_at_utc": "2026-12-11T02:00:42.817839+00:00"
+    },
+    {
+      "output_name": "motus-2026-12-12-1200",
+      "clip_id": "desk-thinking-5704904",
+      "source": "https://www.pexels.com/video/woman-working-on-the-desk-5704904/",
+      "used_at_utc": "2026-12-11T02:01:00.469708+00:00"
     }
   ]
 }
