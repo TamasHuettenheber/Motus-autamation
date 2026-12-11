@@ -1,0 +1,42 @@
+{
+  "items": [
+    {
+      "kind": "speech",
+      "text": "Oben öffnete sich ein gläserner Windgarten. Vier große Blattwindräder standen über einer schmalen Brücke. Drei drehten sich mit goldenen Spuren nach rechts, doch ein türkisfarbenes Rad drehte sich nach links. Eine Tafel fragte: Welches Blattwindrad dreht sich in die andere Richtung?",
+      "start": 0.0,
+      "end": 24.37,
+      "duration": 24.37
+    },
+    {
+      "kind": "speech",
+      "text": "Jori stellte sich mit Flimm an das Geländer und beobachtete die leuchtenden Spuren. Der Sternenvogel flog an jedem Rad vorbei und ließ seine Drehrichtung heller aufglimmen. Das erste goldene Blattwindrad drehte sich nach rechts. Auch das mittlere und das letzte goldene Rad drehten sich nach rechts. Das türkise Blattwindrad dagegen drehte sich deutlich nach links. Seine kühle Lichtspur lief genau entgegengesetzt zu den drei goldenen Spuren.",
+      "start": 24.37,
+      "end": 60.25,
+      "duration": 35.88
+    },
+    {
+      "kind": "speech",
+      "text": "Welches Blattwindrad dreht sich in die andere Richtung: A das erste goldene, B das mittlere goldene, C das türkise oder D das letzte goldene Blattwindrad?",
+      "start": 60.25,
+      "end": 76.47,
+      "duration": 16.22
+    },
+    {
+      "kind": "pause",
+      "text": "",
+      "start": 76.47,
+      "end": 83.47,
+      "duration": 7.0
+    },
+    {
+      "kind": "speech",
+      "text": "C, das türkise Blattwindrad! Es dreht sich nach links, während die drei goldenen Räder nach rechts laufen. Jori zeigte auf die türkisfarbene Spur, Flimm hüpfte zustimmend, und der Sternenvogel zog einen goldenen Kreis um die richtige Lösung. Als Jori das türkise Blattwindrad mit dem Sternenkompass berührte, schossen goldene und türkisfarbene Windbänder aus allen vier Rädern. Sie verflochten sich zu einer festen Luftbrücke. Jori ging vorsichtig voran, Flimm sprang federnd neben ihr her, und der Sternenvogel führte sie durch einen leuchtenden Wolkenbogen. Hinter dem Wolkenbogen öffnete sich eine Halle der Glockenblumen. Eine rote Blüte schwang einmal, eine blaue zweimal und eine goldene dreimal. Nur eine silberne Blüte blieb vollkommen still. Eine Tafel fragte: Welche Glockenblume gibt keinen Ton von sich?",
+      "start": 83.47,
+      "end": 141.05,
+      "duration": 57.58
+    }
+  ],
+  "duration": 141.05,
+  "provider": "Gemini TTS 3.8",
+  "speaker_id": "Sulafat"
+}
