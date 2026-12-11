@@ -238,9 +238,9 @@ jobs:
                                  and re.search(r'(?<![a-z])(?:freude|geniess\w*|erholung|leistungsdruck)(?![a-z])',text) is not None)
           # #132: depict the recommended screen-free waiting, not the phone use being avoided.
           screen_free_wait=(output.endswith('-0700')
-                            and re.search(r'\b(?:wart\w*|wartezeit)\b',text) is not None
+                            and re.search(r'\b(?:haltestelle\w*|wart\w*|wartezeit)\b',text) is not None
                             and re.search(r'\b(?:handy|telefon|display|bildschirm)\b',text) is not None
-                            and re.search(r'\b(?:lass\s+(?:das|dein)\s+(?:display|handy|telefon|bildschirm)\s+(?:heute\s+|bewusst\s+)?aus|lass\s+(?:es|das handy|dein handy)\s+[^.!?]{0,60}in der tasche|bildschirm\s+bewusst\s+nicht\s+einschalt\w*)\b',text) is not None)
+                            and re.search(r'\b(?:lass\s+(?:das|dein)\s+(?:display|handy|telefon|bildschirm)\s+(?:heute\s+|bewusst\s+)?aus|lass\s+(?:es|das geraet|das handy|dein handy|das telefon|dein telefon)\s+[^.!?]{0,80}in\s+(?:der|deiner)\s+(?:mantel|jacken)?tasche|bildschirm\s+bewusst\s+nicht\s+einschalt\w*)\b',text) is not None)
           screen_free_transit=screen_free_wait and re.search(r'\b(?:strassenbahn|bahn|zug|bus)\b',text) is not None
           for clip in library.get('clips',[]):
               if screen_free_wait and any(fold(str(tag)) in {'handy','telefon','scrollen'} for tag in clip.get('tags',[])):
