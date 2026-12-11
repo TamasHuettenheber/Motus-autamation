@@ -1,12 +1,6 @@
 {
   "uses": [
     {
-      "output_name": "motus-2026-11-17-1200",
-      "clip_id": "office-thinking-8873099",
-      "source": "https://www.pexels.com/video/a-businesswoman-working-at-an-office-8873099/",
-      "used_at_utc": "2026-11-15T23:48:40.970472+00:00"
-    },
-    {
       "output_name": "motus-2026-11-18-1830",
       "clip_id": "phone-cafe-5075207",
       "source": "https://www.pexels.com/video/a-woman-is-using-her-phone-to-take-a-picture-of-her-coffee-5075207/",
@@ -599,6 +593,12 @@
       "clip_id": "desk-thinking-5704904",
       "source": "https://www.pexels.com/video/woman-working-on-the-desk-5704904/",
       "used_at_utc": "2026-12-11T02:01:00.469708+00:00"
+    },
+    {
+      "output_name": "motus-2026-12-12-0700",
+      "clip_id": "city-phone-13802094",
+      "source": "https://www.pexels.com/video/a-man-in-a-suit-looking-at-his-phone-while-walking-in-the-city-13802094/",
+      "used_at_utc": "2026-12-11T02:01:37.387644+00:00"
     }
   ]
 }
