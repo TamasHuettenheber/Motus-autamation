@@ -130,6 +130,7 @@ jobs:
           # Narrow scenario signatures: synonyms count only when the concrete conflict
           # and action occur together; broad psychological motifs alone do not count.
           semantic_patterns = {
+              "persoenlichen_streit_versachlichen": (r"\b(?:diskussion|gespräch|streit)\b", r"\bpersönlich\w*\b", r"\b(?:sachthema|sachlich\w*|fakten|gemeinsam\w*\s+ziel)\b", r"\b(?:benenn\w*|kehr\w*|lenk\w*|trenn\w*)\b"),
               "handypause_wartezeit": (r"\b(?:haltestelle\w*|wart\w*|wartezeit)\b", r"\b(?:handy|telefon|display|bildschirm)\b", r"\b(?:lass\s+(?:das|dein)\s+(?:display|handy|telefon|bildschirm)\s+(?:heute\s+|bewusst\s+)?aus|lass\s+(?:es|das gerät|das handy|dein handy|das telefon|dein telefon)\s+[^.!?]{0,80}in\s+(?:der|deiner)\s+(?:mantel|jacken)?tasche|bildschirm\s+bewusst\s+nicht\s+einschalt\w*)\b"),
               "unbequeme_aufrichtigkeit_fair_pruefen": (r"\b(?:unbequem\w*|unangenehm\w*)\b", r"\b(?:wahrheit|gespräch|grenze)\b", r"\b(?:fair|sachlich)\b", r"\b(?:prüf\w*|überprüf\w*)\b"),
               "frage_trotz_angst_stellen": (r"\bfrag(?:e|en)\b", r"\b(?:befürcht\w*|befuercht\w*|angst|zöger\w*|zoeger\w*|unsicherheit|zweifel\w*)\b", r"\b(?:stell\w*\s+(?:diese|die|deine|eine)\s+frag\w*|frag\w*\s+trotzdem|stimme\s+erheb\w*|mund\s+aufzumach\w*)\b"),
@@ -149,7 +150,7 @@ jobs:
                       if all(re.search(pattern,value) for pattern in patterns)}
           prior_scenarios=[scenario_keys(text) for text in past_editorial_texts]
           def scenario_cooldown(key):
-              return 14 if key in {"einladung_freiraum","gute_begegnung_abends_wuerdigen","frage_trotz_angst_stellen","handypause_wartezeit","unbequeme_aufrichtigkeit_fair_pruefen"} else 7
+              return 14 if key in {"einladung_freiraum","gute_begegnung_abends_wuerdigen","frage_trotz_angst_stellen","handypause_wartezeit","unbequeme_aufrichtigkeit_fair_pruefen","gemeinsamen_fehler_offenlegen","persoenlichen_streit_versachlichen"} else 7
           recent_scenarios={key for keys,age in zip(prior_scenarios,past_editorial_ages)
                             for key in keys if age<=scenario_cooldown(key)}
           def recent_hook_matches(card):
