@@ -2110,3 +2110,24 @@ Beide LIVE_NACHWEIS_AUSSTEHEND, kein Ausfallbeleg; MP4 vorhanden (SHA 30a01a6790
 | 22:00 | 48694282016 / 6520290 / 73e158b220c22039bae57a14a6b7baa005053692 | 2026-12-11T02:01:15.5290554Z | 6b1b596b9b8eb9c2dd0a72c0 | 2026-12-12T21:00:00.000Z | scheduled | nicht ausgegeben |
 
 D (11.12.): #133 geschlossen, vier MP4 unverändert, vier geplante Solltermine/IDs im letzten kanalweiten Snapshot bf66ffde784cf1858652d9409a9ccd3c569eaef6 (checked_at 2026-12-10T09:24:41.049550+00:00); alle noch künftig zum Prüfzeitpunkt. Drei alte Live-Nachweise vom 10.12. unverändert offen, kein Ausfallbeleg. Kein neuer regulärer Monitor in Runliste. Nächste Voraussetzung aktueller regulärer Snapshot, anschließend Duplikate prüfen; 05:00-Kontrolle noch nicht fällig. Kein D+2 (13.12.) vor Sollzeit. AgentMail-Delta seit 21:09Z leer. Zentrale Library älter, CH-WKST04 explizite ID in Desktop Commander offline; kein Gerätezugriff. Keine eigenen zusätzlichen Runs, Änderungen an Produktionscode, Posts oder Aktivierungen, keine Kosten. Dokumentation im bestehenden GitHub-Ersatzprotokoll; zentrale Datei unverändert.
+
+
+## MOTUS-T-20261212-SCHED / Buffer – 11.12.2026 05:09 MEZ: Duplikat- und Publikationsnachweise abgeschlossen
+**Besitzer:** MOTUS – Technik & Reparatur. **Status:** ERLEDIGT für die drei offenen Live-Nachweise vom 10.12. und den Duplikatabgleich des 12.12. im aktuellen Snapshot. Regulärer [Buffer-Monitor 48704687656](https://github.com/TamasHuettenheber/Motus-autamation/actions/runs/48704687656) completed/success; Originalsnapshot Blob 538f4d8d62bd7267ec32ff417cbd6f4e13c970be, checked_at UTC 2026-12-11T03:17:45.859829+00:00. Kanal motus614, 50 nach dueAt absteigend sortierte Posts (scheduled/sent/error); ältester dueAt 30.11., damit Zeitfenster 10.–12.12. vollständig innerhalb des abgefragten Bestands. Exakt 12 Solltermine, 12 eindeutige IDs, jeder Termin einmal, keine zusätzlichen Posts im Zeitfenster. Drei zuvor offene Posts vom 10.12. jetzt sent mit TikTok-Link. Alle acht künftigen Slots 11.–12.12. scheduled mit korrektem dueAt und passender MP4-Quelle; MP4-Größen/SHA identisch zu den bereits abgenommenen Renderer-Nachweisen #133/#134. Kein erneutes Rendering oder QC nötig.
+
+| postId | dueAt UTC | status | externalLink |
+|---|---|---|---|
+| 6b18e11194ff62185641788c | 2026-12-10T06:00:00.000Z | sent | https://tiktok.com/@motus614/video/7717551315966037281 |
+| 6b18e139ee4647a4ea5cc55a | 2026-12-10T11:00:00.000Z | sent | https://tiktok.com/@motus614/video/7717628926482255137 |
+| 6b18e12b9deff8d778ebe5c1 | 2026-12-10T17:30:00.000Z | sent | https://tiktok.com/@motus614/video/7717729673400093991 |
+| 6b18e13c94ff621856419e17 | 2026-12-10T21:00:00.000Z | sent | https://tiktok.com/@motus614/video/7717783832799268135 |
+| 6b1a63855249862a548fc992 | 2026-12-11T06:00:00.000Z | scheduled | null |
+| 6b1a6387f8bdb4a1b1c2d1e2 | 2026-12-11T11:00:00.000Z | scheduled | null |
+| 6b1a6377ededef7c06ec0c5b | 2026-12-11T17:30:00.000Z | scheduled | null |
+| 6b1a639b1c984e8abe143d19 | 2026-12-11T21:00:00.000Z | scheduled | null |
+| 6b1b59ac9b8eb9c2dd0a8d3f | 2026-12-12T06:00:00.000Z | scheduled | null |
+| 6b1b5973a46e408d20976fe6 | 2026-12-12T11:00:00.000Z | scheduled | null |
+| 6b1b596aa46e408d20975c36 | 2026-12-12T17:30:00.000Z | scheduled | null |
+| 6b1b596b9b8eb9c2dd0a72c0 | 2026-12-12T21:00:00.000Z | scheduled | null |
+
+Erste Prüfung nach 05:00: GitHub-Runliste ab 04:00 UTC leer, 05:00-Kontrolle noch nicht sichtbar; 0 in_progress, ausschließlich vorbekannter queued Monitor 46844809269. Keine neue Codeursache nachgewiesen; Scheduler-Verzögerung weiterhin WARTET_EXTERN (USCHI Zugangsweg). Keine zusätzliche Ausführung oder Poständerung; D+2 13.12. erst nach regulärer Sollzeit prüfen. AgentMail-Delta seit 03:00 UTC leer, Behördencheck nach 11 Uhr noch nicht fällig. Library-START_HIER Altstand gelesen, CH-WKST04 explizite ID bestätigt, in Desktop Commander offline; kein Gerätezugriff. Kein neuer Library-Schreibversuch ohne geänderte Voraussetzung; bestehendes technisches GitHub-Ersatzprotokoll fortgeschrieben. Keine Kosten oder Aktivierungsänderungen.
