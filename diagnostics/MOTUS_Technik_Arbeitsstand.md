@@ -2194,3 +2194,21 @@ Besitzer MOTUS-Technik. Ursache des verspäteten Starts weiterhin nicht abschlie
 Status TAGESPRODUKTION_WIEDERHERGESTELLT; vier Solltermine durch nachgelagerte direkte Buffer-Prüfung in #135 bestätigt; vier verschiedene IDs, keine doppelte Tagesproduktion im gelisteten Bestand. Scheduler-Dauerstabilität und tatsächliche spätere Veröffentlichung nicht nachgewiesen. Alt-Snapshot diagnostics/buffer-status.json checked_at 2026-12-11T20:42:50.014897+00:00 unverändert; offene Live-Nachweise 11.12. 22:00 / 12.12. 07:00 bleiben offen, kein Ausfallbeleg. Keine Änderung von Workflows, Posts, Produktionszeitplänen oder Aktivierungen. AgentMail Tagesdelta: nur überholter Jori-Preview-Fehler, keine neue Finanz-/Gewerbeamtsantwort. CH-WKST04 in DC weiterhin offline, kein Gerätezugriff; zentrale Library-Version vom 15.11. überholt.
 
 **Übergabe MOTUS-Q01 an Motus Analyse & Optimierung:** tatsächliche #135-Videos und obige Artefakte/Jobs zur redaktionellen Abnahme bereit; Producer Job 150579004991: 70/42/71/43 Wörter, zwei QC_REPLACED (07:00 CTA/Länge, 18:30 Länge), zwei QC_PASS; 07:00 B-Roll train-window-36620147, 18:30 friends-cafe-talk-5359021. Redaktionelle Passung und vollständige Aussprache an den Originalen durch Qualitätsrolle prüfen; kein neuer Render. Nächste technische Voraussetzung regulärer Producer-Nachweis und frischer Live-Status. D+2 14.12. vor regulärer Sollzeit nicht geprüft.
+
+
+### MOTUS-T-20261212-LIVE – 12.12.2026 12:09 MEZ (Delta)
+Besitzer MOTUS-Technik. Neuer regulärer Buffer-Monitor 48965980602, Job 150605766125, success / BUFFER_STATUS_COMMIT_OK (b6e8182), Snapshot-Blob f256567e9ed656b8b1f89b523dcb1382d3c62746, checked_at_utc 2026-12-12T10:58:17.066291+00:00. Kanal motus614 (6ab5124fea19ca0bded4aa0b). MOTUS-T-20261211-2200-LIVE und MOTUS-T-20261212-0700-LIVE: ERLEDIGT (sent + externer TikTok-Link). 12.12. 12:00 ist inzwischen fällig, aber Snapshot 11:58:17 MEZ vor Sollzeit; LIVE_NACHWEIS_AUSSTEHEND, kein Ausfallbeleg. Nächster Nachweis regulärer Monitor nach Sollzeit; kein Zusatzlauf. 13.12. vier Sollslots unabhängig erneut bestätigt. Im Snapshot 11.–13.12. 12 Datensätze, 0 doppelte Solltermine, eindeutige IDs: ja.
+
+| postId | dueAt UTC | status | externalLink |
+|---|---|---|---|
+| 6b1a639b1c984e8abe143d19 | 2026-12-11T21:00:00.000Z | sent | https://www.tiktok.com/@motus614/video/7718154724553280801?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| 6b1b59ac9b8eb9c2dd0a8d3f | 2026-12-12T06:00:00.000Z | sent | https://www.tiktok.com/@motus614/video/7718293264046083361?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| 6b1b5973a46e408d20976fe6 | 2026-12-12T11:00:00.000Z | scheduled | null |
+| 6b1b596aa46e408d20975c36 | 2026-12-12T17:30:00.000Z | scheduled | null |
+| 6b1b596b9b8eb9c2dd0a72c0 | 2026-12-12T21:00:00.000Z | scheduled | null |
+| 6b1d1456f30f22d706b99727 | 2026-12-13T06:00:00.000Z | scheduled | null |
+| 6b1d140ae4127730e1515d67 | 2026-12-13T11:00:00.000Z | scheduled | null |
+| 6b1d145eeb81417f37fdf590 | 2026-12-13T17:30:00.000Z | scheduled | null |
+| 6b1d14226424bceeb20b0d44 | 2026-12-13T21:00:00.000Z | scheduled | null |
+
+MOTUS-T-20261213-SCHED: neuer geplanter Producer 48964637339, Job 150601509078, 11:43 MEZ, success; DELAYED_SCHEDULE_D_PLUS_1_RECONCILIATION und ALREADY_EXISTS 135 closed. Kein erneuter Tagesauftrag/Renderer; ursprüngliche Startverzögerung weiterhin ohne abschließende Ursache. #135 Originalabschluss 7649191960 unverändert, Qualitätsübergabe wie zuvor. Kein D+2 14.12. vor Sollzeit. AgentMail received seit 10:00 UTC leer. CH-WKST04 nach Name/ID 39dff9c5-15b0-4fe3-81de-9ee4544d9eb4 online; ausschließlich dort aktuelle START_HIER (Stand 08.12.) gelesen, Library vom 15.11. historisch. Keine Änderung der zentralen Datei, kein Backoffice/Rezeption-Zugriff, keine Produktions-/Workflow-/Post-/Aktivierungsänderung, keine Kosten. Keine zusätzliche Produktion; vorhandener Monitor hat die offenen Nachweise geliefert.
