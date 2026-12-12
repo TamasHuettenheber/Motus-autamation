@@ -1,27 +1,27 @@
 {
   "series": "Jori & Flimm",
   "branch": "feature/jori-flimm-neustart-folge001",
-  "updated_at": "2026-12-11T08:36:00+01:00",
-  "latest_fully_qc_episode": 56,
-  "latest_scheduled_episode": 56,
-  "next_episode_number": 57,
-  "latest_title": "Das Windrad in der Gegenrichtung",
-  "next_continuity_anchor": "Hinter dem Wolkenbogen öffnete sich eine Halle der Glockenblumen. Eine rote Blüte schwang einmal, eine blaue zweimal und eine goldene dreimal. Nur eine silberne Blüte blieb vollkommen still. Eine Tafel fragte: Welche Glockenblume gibt keinen Ton von sich?",
-  "video_path": "published/jori-flimm-2026-12-16-e056-v1.mp4",
+  "updated_at": "2026-12-12T08:42:00+01:00",
+  "latest_fully_qc_episode": 57,
+  "latest_scheduled_episode": 57,
+  "next_episode_number": 58,
+  "latest_title": "Die Glockenblume ohne Klang",
+  "next_continuity_anchor": "Hinter dem Tor lag ein Mondschatten-Gewächshaus. Vier Leuchtschmetterlinge in Rot, Blau, Gold und Violett saßen vor einer runden Mondscheibe. Rot, Blau und Gold warfen passende Schatten. Nur der violette Schatten hatte eine zusätzliche Flügelspitze. Eine Tafel fragte: Welcher Schatten passt nicht zu seinem Schmetterling?",
+  "video_path": "published/jori-flimm-2026-12-17-e057-v1.mp4",
   "buffer": {
-    "post_id": "6b1ba766f8a960ad80f4faf5",
+    "post_id": "6b1cfa60e4127730e14a2134",
     "status": "scheduled",
     "channel": "@jori.flimm",
     "channel_id": "6ad948ea778b240e2f839607",
-    "due_at": "2026-12-16T13:00:00.000Z",
-    "local_time": "2026-12-16T14:00:00+01:00"
+    "due_at": "2026-12-17T13:00:00.000Z",
+    "local_time": "2026-12-17T14:00:00+01:00"
   },
   "evidence": {
-    "queue_precheck_run_id": 48736959763,
-    "preview_run_id": 48735687087,
-    "final_qc_run_id": 48735687087,
-    "release_run_id": 48737149026,
-    "postcheck_run_id": 48737512869
+    "queue_precheck_run_id": 48947971943,
+    "preview_run_id": 48947093541,
+    "final_qc_run_id": 48947093541,
+    "release_run_id": 48948051513,
+    "postcheck_run_id": 48948237124
   },
   "holiday_reservations": {
     "christmas": {
