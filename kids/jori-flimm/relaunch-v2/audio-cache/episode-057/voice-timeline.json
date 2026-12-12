@@ -1,0 +1,42 @@
+{
+  "items": [
+    {
+      "kind": "speech",
+      "text": "Hinter dem Wolkenbogen öffnete sich die Halle der Glockenblumen. Eine rote Blüte schwang einmal, eine blaue zweimal und eine goldene dreimal. Nur die silberne Blüte blieb vollkommen still. Eine Tafel fragte: Welche Glockenblume gibt keinen Ton von sich?",
+      "start": 0.0,
+      "end": 23.57,
+      "duration": 23.57
+    },
+    {
+      "kind": "speech",
+      "text": "Jori blieb mit Flimm unter den vier riesigen Blüten stehen. Der Sternenvogel flog langsam an ihnen vorbei und ließ jeden Klang als leuchtenden Ring sichtbar werden. Die rote Glockenblume schwang einmal und schickte einen roten Ring durch die Halle. Die blaue Blüte antwortete mit zwei Ringen, die goldene mit drei. Flimm zählte aufmerksam mit seinen Pfoten. Die silberne Glockenblume blieb dagegen völlig still. Kein Ring, kein Schwingen und kein Ton kam aus ihrem Kelch.",
+      "start": 23.57,
+      "end": 63.56,
+      "duration": 39.99
+    },
+    {
+      "kind": "speech",
+      "text": "Welche Glockenblume gibt keinen Ton von sich: A die rote, B die blaue, C die goldene oder D die silberne Glockenblume?",
+      "start": 63.56,
+      "end": 77.31,
+      "duration": 13.75
+    },
+    {
+      "kind": "pause",
+      "text": "",
+      "start": 77.31,
+      "end": 84.31,
+      "duration": 7.0
+    },
+    {
+      "kind": "speech",
+      "text": "D, die silberne Glockenblume! Sie bleibt still, während Rot einmal, Blau zweimal und Gold dreimal klingt. Jori zeigte auf den ruhigen silbernen Kelch, Flimm hüpfte begeistert, und der Sternenvogel zog einen goldenen Kreis um die richtige Lösung. Jori hob den Sternenkompass zur silbernen Blüte. Statt eines Tons leuchtete in ihrem Inneren ein sanfter perlmuttfarbener Stern auf. Die drei klingenden Blüten schickten rote, blaue und goldene Klangbänder zu ihm. Das stille Silberlicht verband sie zu einem schimmernden Tor. Jori ging hindurch, Flimm sprang neben ihr her, und der Sternenvogel flog voraus. Hinter dem Tor lag ein Mondschatten-Gewächshaus. Vier Leuchtschmetterlinge in Rot, Blau, Gold und Violett saßen vor einer runden Mondscheibe. Rot, Blau und Gold warfen passende Schatten. Nur der violette Schatten hatte eine zusätzliche Flügelspitze. Eine Tafel fragte: Welcher Schatten passt nicht zu seinem Schmetterling?",
+      "start": 84.31,
+      "end": 156.74,
+      "duration": 72.43
+    }
+  ],
+  "duration": 156.74,
+  "provider": "Gemini TTS 3.8",
+  "speaker_id": "Sulafat"
+}
