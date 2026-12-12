@@ -2186,10 +2186,10 @@ Besitzer MOTUS-Technik. Ursache des verspäteten Starts weiterhin nicht abschlie
 
 | Slot MEZ | Renderer / Artefakt | MP4 Bytes / Dauer | Buffer postId | dueAt UTC | Status / externalLink | checked_at UTC (Rendererbestätigung) |
 |---|---|---|---|---|---|---|
-| 07:00 | 48957598023 / 16609678312 | 34010228 / 33,011 s | 6b1d1456f30f22d706b99727 | 2026-12-13T06:00:00.000Z | scheduled / null (noch zukünftig; Link nicht im Log ausgegeben) | 2026-12-12T09:31:03Z |
-| 12:00 | 48957599817 / 16609946520 | 5016423 / 21,051 s | 6b1d140ae4127730e1515d67 | 2026-12-13T11:00:00.000Z | scheduled / null (noch zukünftig; Link nicht im Log ausgegeben) | 2026-12-12T09:29:46Z |
-| 18:30 | 48957601592 / 16609672236 | 9873727 / 43,022 s | 6b1d145eeb81417f37fdf590 | 2026-12-13T17:30:00.000Z | scheduled / null (noch zukünftig; Link nicht im Log ausgegeben) | 2026-12-12T09:31:10Z |
-| 22:00 | 48957603191 / 16609723102 | 4939577 / 20,691 s | 6b1d14226424bceeb20b0d44 | 2026-12-13T21:00:00.000Z | scheduled / null (noch zukünftig; Link nicht im Log ausgegeben) | 2026-12-12T09:30:10Z |
+| 07:00 | 48957598023 / 16609678312 | 34010228 / 33,011 s | 6b1d1456f30f22d706b99727 | 2026-12-13T06:00:00.000Z | scheduled / UNBEKANNT (noch zukünftig; Link nicht im Log ausgegeben) | 2026-12-12T09:31:03Z |
+| 12:00 | 48957599817 / 16609946520 | 5016423 / 21,051 s | 6b1d140ae4127730e1515d67 | 2026-12-13T11:00:00.000Z | scheduled / UNBEKANNT (noch zukünftig; Link nicht im Log ausgegeben) | 2026-12-12T09:29:46Z |
+| 18:30 | 48957601592 / 16609672236 | 9873727 / 43,022 s | 6b1d145eeb81417f37fdf590 | 2026-12-13T17:30:00.000Z | scheduled / UNBEKANNT (noch zukünftig; Link nicht im Log ausgegeben) | 2026-12-12T09:31:10Z |
+| 22:00 | 48957603191 / 16609723102 | 4939577 / 20,691 s | 6b1d14226424bceeb20b0d44 | 2026-12-13T21:00:00.000Z | scheduled / UNBEKANNT (noch zukünftig; Link nicht im Log ausgegeben) | 2026-12-12T09:30:10Z |
 
 Status TAGESPRODUKTION_WIEDERHERGESTELLT; vier Solltermine durch nachgelagerte direkte Buffer-Prüfung in #135 bestätigt; vier verschiedene IDs, keine doppelte Tagesproduktion im gelisteten Bestand. Scheduler-Dauerstabilität und tatsächliche spätere Veröffentlichung nicht nachgewiesen. Alt-Snapshot diagnostics/buffer-status.json checked_at 2026-12-11T20:42:50.014897+00:00 unverändert; offene Live-Nachweise 11.12. 22:00 / 12.12. 07:00 bleiben offen, kein Ausfallbeleg. Keine Änderung von Workflows, Posts, Produktionszeitplänen oder Aktivierungen. AgentMail Tagesdelta: nur überholter Jori-Preview-Fehler, keine neue Finanz-/Gewerbeamtsantwort. CH-WKST04 in DC weiterhin offline, kein Gerätezugriff; zentrale Library-Version vom 15.11. überholt.
 
