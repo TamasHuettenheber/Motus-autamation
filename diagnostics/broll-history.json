@@ -1,12 +1,6 @@
 {
   "uses": [
     {
-      "output_name": "motus-2026-11-18-2200",
-      "clip_id": "study-breakfast-5387028",
-      "source": "https://www.pexels.com/video/a-person-studying-while-having-breakfast-5387028/",
-      "used_at_utc": "2026-11-17T03:11:29.678476+00:00"
-    },
-    {
       "output_name": "motus-2026-11-19-1200",
       "clip_id": "desk-thinking-5704904",
       "source": "https://www.pexels.com/video/woman-working-on-the-desk-5704904/",
@@ -599,6 +593,12 @@
       "clip_id": "train-window-36620147",
       "source": "https://www.pexels.com/video/scenic-views-through-train-window-36620147/",
       "used_at_utc": "2026-12-12T09:29:29.477561+00:00"
+    },
+    {
+      "output_name": "motus-2026-12-13-1830",
+      "clip_id": "friends-cafe-talk-5359021",
+      "source": "https://www.pexels.com/video/man-at-a-coffee-bar-talking-to-his-friend-5359021/",
+      "used_at_utc": "2026-12-12T09:31:07.344740+00:00"
     }
   ]
 }
