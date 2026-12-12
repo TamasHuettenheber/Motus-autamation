@@ -1,12 +1,6 @@
 {
   "uses": [
     {
-      "output_name": "motus-2026-11-18-1830",
-      "clip_id": "phone-cafe-5075207",
-      "source": "https://www.pexels.com/video/a-woman-is-using-her-phone-to-take-a-picture-of-her-coffee-5075207/",
-      "used_at_utc": "2026-11-17T03:09:27.775095+00:00"
-    },
-    {
       "output_name": "motus-2026-11-18-1200",
       "clip_id": "planner-writing-7744197",
       "source": "https://www.pexels.com/video/woman-writing-on-a-notebook-at-the-office-7744197/",
@@ -599,6 +593,12 @@
       "clip_id": "city-phone-13802094",
       "source": "https://www.pexels.com/video/a-man-in-a-suit-looking-at-his-phone-while-walking-in-the-city-13802094/",
       "used_at_utc": "2026-12-11T02:01:37.387644+00:00"
+    },
+    {
+      "output_name": "motus-2026-12-13-1200",
+      "clip_id": "work-laptop-8479274",
+      "source": "https://www.pexels.com/video/man-using-laptop-at-work-8479274/",
+      "used_at_utc": "2026-12-12T09:29:04.171887+00:00"
     }
   ]
 }
