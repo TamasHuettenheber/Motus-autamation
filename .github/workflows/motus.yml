@@ -187,7 +187,7 @@ jobs:
           # select a train/phone scene merely because its metadata contains that word.
           generic_tags={'alltag','walking','city','social','bewegung','gedanken',
                         'ruhe','entscheidung','beziehung','motivation','fokus','menschen',
-                        'klarheit','abstand','reflexion','stress','entspannung',
+                        'klarheit','abstand','reflexion','stress','entspannung','perspektive',
                         'entwicklung','positiv','abend','nacht'}
           # Explicit workplace scenes outrank generic emotional scenery (future renders only).
           workplace_scene=(any(cue in text for cue in ('schreibtisch','arbeitsplatz','buero','meetingraum','im team','kollege','besprechung','bewerbung','beruflich'))
