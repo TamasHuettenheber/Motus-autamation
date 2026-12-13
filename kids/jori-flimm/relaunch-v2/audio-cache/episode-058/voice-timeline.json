@@ -1,0 +1,42 @@
+{
+  "items": [
+    {
+      "kind": "speech",
+      "text": "Im Mondschatten-Gewächshaus saßen vier Leuchtschmetterlinge in Rot, Blau, Gold und Violett vor der runden Mondscheibe. Rot, Blau und Gold warfen passende Schatten. Nur der violette Schatten trug eine zusätzliche Flügelspitze. Die Tafel fragte: Welcher Schatten passt nicht zu seinem Schmetterling?",
+      "start": 0.0,
+      "end": 25.52,
+      "duration": 25.52
+    },
+    {
+      "kind": "speech",
+      "text": "Jori trat näher an die vier Kristallsockel. Der Sternenvogel flog zuerst am roten, dann am blauen und schließlich am goldenen Schmetterling vorbei. Jeder bewegte seine Flügel, und sein Schatten bewegte sich genau gleich. Flimm stellte sich neben jeden Sockel und verglich die Flügelspitzen. Beim violetten Schmetterling blieb er überrascht stehen: Der echte Schmetterling hatte zwei runde obere Spitzen, sein Schatten aber noch eine dritte, scharfe Spitze. Jori zeigte auf den Unterschied, während der Sternenvogel die falsche Spitze mit einem Lichtkreis markierte.",
+      "start": 25.52,
+      "end": 66.86,
+      "duration": 41.34
+    },
+    {
+      "kind": "speech",
+      "text": "Welcher Schatten passt nicht zu seinem Schmetterling: A Rot, B Blau, C Gold oder D Violett?",
+      "start": 66.86,
+      "end": 80.36,
+      "duration": 13.5
+    },
+    {
+      "kind": "pause",
+      "text": "",
+      "start": 80.36,
+      "end": 87.36,
+      "duration": 7.0
+    },
+    {
+      "kind": "speech",
+      "text": "D, der violette Schatten! Er hat eine zusätzliche Flügelspitze, die der echte violette Schmetterling nicht besitzt. Jori zeigte auf die falsche Spitze, Flimm hüpfte begeistert, und der Sternenvogel zog einen goldenen Kreis um die richtige Lösung. Jori hob den Sternenkompass zum violetten Schatten. Die zusätzliche Spitze löste sich aus der Mondfläche und verwandelte sich in einen kleinen silbernen Schlüssel. Als der Schlüssel im sternförmigen Schloss steckte, öffneten sich die silbernen Ranken zu einem Kristalltunnel. Flimm sprang hinein. Gleich darauf folgte Jori in den Tunnel, und der Sternenvogel flog voraus. Hinter dem geöffneten Kristalltunnel begann ein Mondspiegel-Korridor. Vier Laternen in Grün, Blau, Gold und Pink hingen über vier Spiegeln. Grün, Blau und Gold zeigten jeweils denselben Stern wie ihre Laterne. Nur der pinke Spiegel zeigte eine Raute statt des Sterns. Eine Tafel fragte: Welches Spiegelbild passt nicht zu seiner Laterne?",
+      "start": 87.36,
+      "end": 155.08,
+      "duration": 67.72
+    }
+  ],
+  "duration": 155.08,
+  "provider": "Gemini TTS 3.8",
+  "speaker_id": "Sulafat"
+}
