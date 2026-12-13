@@ -2252,3 +2252,7 @@ Besitzer MOTUS-Technik; neuer regulärer Buffer Status Monitor 49057932688 succe
 | 6b1df65074fb13340925b885 | 2026-12-14T11:00:00.000Z | scheduled | null |
 | 6b1df63f4e5641fbcc949351 | 2026-12-14T17:30:00.000Z | scheduled | null |
 | 6b1df6864e5641fbcc94a291 | 2026-12-14T21:00:00.000Z | scheduled | null |
+
+
+### MOTUS-T-20261213-ACTIONS – 13.12.2026 05:08 MEZ
+Besitzer MOTUS-Technik; neuer funktionierender lesender Fach-API-Weg für die zuvor offene Actions-Gesamtprüfung: GET /repos/TamasHuettenheber/Motus-autamation/actions/runs?per_page=10 (total_count 3419; neuester Run 49057932688, success, created_at 2026-12-13T02:44:51Z). Zeitgefilterte Abfrage ab 04:00 UTC liefert total_count 0. Die 05:00-Kontrolle ist damit zum Prüfzeitpunkt noch nicht gestartet/nachgewiesen; keine behauptete endgültige Störung oder GitHub-Ursache. Issue-Delta: je ein geschlossener Tagesauftrag #135/#136, keine weiteren; kein neuer Produktionslauf. Letzter Buffer-Snapshot unverändert checked_at 2026-12-13T02:44:56.671190+00:00 (acht eindeutige scheduled-Solltermine D/D+1, IDs im vorigen Abschnitt); erster Slot 07:00 noch zukünftig. Kein neuer Live-Postnachweis erforderlich vor Sollzeit; keine Recovery. Nächste Voraussetzung: neuer regulärer 05:00-Kontrolllauf und gegebenenfalls frischer Buffer-Snapshot, keine Wiederholung alter Vollprüfung. AgentMail seit 03:00 UTC leer. START_HIER Stand 08.12. auf explizit identifizierter CH-WKST04 gelesen, unverändert. Keine zusätzliche Produktion, Kosten, Workflow-/Post-/Aktivierungsänderungen. Scheduler-Ursache offen.
