@@ -2233,3 +2233,22 @@ checked_at 2026-12-13T03:08:56+01:00; Besitzer MOTUS-Technik. Regulärer schedul
 | 22:00 | 49051494962 / 16649718149 | 6b1df6864e5641fbcc94a291 | 2026-12-14T21:00:00.000Z | scheduled | nicht erhoben | 2026-12-13T01:36:06Z |
 Technisches Lieferobjekt #136 ERLEDIGT / geplant, nicht veröffentlicht. Scheduler-Ursache und dauerhafte Pünktlichkeit weiter OFFEN; kein belegter Codefehler, keine Änderung an Workflows/Zeitplänen. Übergabe an alleinigen redaktionellen Besitzer Motus Analyse & Optimierung: erreichbarer #136 und Producer-Job 150881231554; vier LENGTH_AB_QC (44/72/43/68), EDITORIAL_QC_PASS für 07/12/18:30, REPLACED für 22, HISTORY_SELECTION nearest_strong_age 15 für vier Slots; redaktionelle Abnahme bleibt dort, keine eigene Inhaltsänderung.
 D 13.12.: vier MP4-Einträge, vier Artefakte und vier scheduled-Solltermine im unveränderten Buffer-Snapshot f256567e9ed656b8b1f89b523dcb1382d3c62746 (checked_at 12.12. 10:58:17 UTC), erster Slot noch zukünftig. Keine neue Live-Bestätigung für 12.12. 12/18:30/22; Metricool TKPO02/03/05 weiterhin nur bekannte 07/12-Datensätze. Kein Ausfallbeleg; nächste Voraussetzung frischer regulärer Buffer-Monitor. AgentMail seit 12.12. 22:00 UTC leer. Library-START_HIER historisch; aktuelle Fassung Stand 08.12. ausschließlich auf bestätigter CH-WKST04 ID 39dff9c5-15b0-4fe3-81de-9ee4544d9eb4 gelesen, unverändert. Kein gesperrter Gerätezugriff, kein Zusatzlauf, keine Post-/Produktions-/Workflow-/Aktivierungsänderung, keine Kosten.
+
+
+### MOTUS-T-20261212-LIVE – 13.12.2026 04:08 MEZ (Abschluss)
+Besitzer MOTUS-Technik; neuer regulärer Buffer Status Monitor 49057932688 success, Snapshot checked_at 2026-12-13T02:44:56.671190+00:00; Blob 9d98ad5c978314478c3483220b3bc68ff85559eb, Commit https://github.com/TamasHuettenheber/Motus-autamation/commit/6fe86d7edf974fa7936eb721d67f7d440b3d0d4d. Alle vier Slots 12.12. sent mit externem TikTok-Link; zuvor offene 12/18:30/22 Uhr abschließend belegt. D und D+1 je vier eindeutige scheduled-Solltermine, kein Duplikat im Snapshot; keine Veröffentlichung vor Sollzeit behauptet. #135/#136 closed, keine neuen Tagesaufträge. Keine Recovery nötig. 05:00-Kontrolle noch zukünftig; Scheduler-Ursache bleibt offen. AgentMail seit 01:00 UTC leer. START_HIER Stand 08.12. auf identifizierter CH-WKST04 gelesen, unverändert. gh CLI auf Workstation nicht verfügbar; Fach-API lieferte neuen Monitor und Snapshot, keine vollständige Actions-Gesamtliste aus diesem Weg. Keine zusätzliche Produktion, Kosten oder Änderung geplanter Posts.
+
+| postId | dueAt UTC | status | externalLink |
+|---|---|---|---|
+| 6b1b59ac9b8eb9c2dd0a8d3f | 2026-12-12T06:00:00.000Z | sent | https://www.tiktok.com/@motus614/video/7718293264046083361?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| 6b1b5973a46e408d20976fe6 | 2026-12-12T11:00:00.000Z | sent | https://tiktok.com/@motus614/video/7718371243585473831 |
+| 6b1b596aa46e408d20975c36 | 2026-12-12T17:30:00.000Z | sent | https://tiktok.com/@motus614/video/7718471672923196711 |
+| 6b1b596b9b8eb9c2dd0a72c0 | 2026-12-12T21:00:00.000Z | sent | https://tiktok.com/@motus614/video/7718525726273621287 |
+| 6b1d1456f30f22d706b99727 | 2026-12-13T06:00:00.000Z | scheduled | null |
+| 6b1d140ae4127730e1515d67 | 2026-12-13T11:00:00.000Z | scheduled | null |
+| 6b1d145eeb81417f37fdf590 | 2026-12-13T17:30:00.000Z | scheduled | null |
+| 6b1d14226424bceeb20b0d44 | 2026-12-13T21:00:00.000Z | scheduled | null |
+| 6b1df61e2efac0defcecb242 | 2026-12-14T06:00:00.000Z | scheduled | null |
+| 6b1df65074fb13340925b885 | 2026-12-14T11:00:00.000Z | scheduled | null |
+| 6b1df63f4e5641fbcc949351 | 2026-12-14T17:30:00.000Z | scheduled | null |
+| 6b1df6864e5641fbcc94a291 | 2026-12-14T21:00:00.000Z | scheduled | null |
