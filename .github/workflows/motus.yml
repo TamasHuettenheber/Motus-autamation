@@ -294,7 +294,7 @@ jobs:
               if off_work_scene or evening_self_recognition:
                   if clip['id']=='journal-7260657':score+=6
                   elif clip['id'] in {'rain-window-32661246','sunset-ocean-7975481','night-walk-4121893'}:score+=4
-              if (bedtime_scene or evening_memory_scene or evening_leisure_scene or evening_self_recognition) and clip['id'] in {'rain-window-32661246','sunset-ocean-7975481','night-walk-4121893'}:
+              if (bedtime_scene or evening_memory_scene or evening_leisure_scene) and clip['id'] in {'rain-window-32661246','sunset-ocean-7975481','night-walk-4121893'}:
                   score+=4
               cooldown=1 if clip['id'] in recent_ids else 0
               tie=int(hashlib.sha256((output+'|'+clip['id']).encode()).hexdigest()[:12],16)
