@@ -131,6 +131,7 @@ jobs:
           # and action occur together; broad psychological motifs alone do not count.
           semantic_patterns = {
               "persoenlichen_streit_versachlichen": (r"\b(?:diskussion|gespräch|streit)\b", r"\bpersönlich\w*\b", r"\b(?:sachthema|sachlich\w*|fakten|gemeinsam\w*\s+ziel)\b", r"\b(?:benenn\w*|kehr\w*|lenk\w*|trenn\w*)\b"),
+              "abendessen_arbeitsmodus_wiedereinstieg": (r"\babendessen\b", r"\b(?:arbeit|arbeitsmodus|beruf\w*|büro|buero)\b", r"\bwiedereinstiegspunkt\b", r"\b(?:notier\w*|schreib\w*|aufzeichn\w*)\b"),
               "handypause_wartezeit": (r"\b(?:haltestelle\w*|wart\w*|wartezeit)\b", r"\b(?:handy|telefon|display|bildschirm)\b", r"\b(?:lass\s+(?:das|dein)\s+(?:display|handy|telefon|bildschirm)\s+(?:heute\s+|bewusst\s+)?aus|lass\s+(?:es|das gerät|das handy|dein handy|das telefon|dein telefon)\s+[^.!?]{0,80}in\s+(?:der|deiner)\s+(?:mantel|jacken)?tasche|bildschirm\s+bewusst\s+nicht\s+einschalt\w*)\b"),
               "unbequeme_aufrichtigkeit_fair_pruefen": (r"\b(?:unbequem\w*|unangenehm\w*)\b", r"\b(?:wahrheit|gespräch|grenze)\b", r"\b(?:fair|sachlich)\b", r"\b(?:prüf\w*|überprüf\w*)\b"),
               "frage_trotz_angst_stellen": (r"\bfrag(?:e|en)\b", r"\b(?:befürcht\w*|befuercht\w*|angst|zöger\w*|zoeger\w*|unsicherheit|zweifel\w*)\b", r"\b(?:stell\w*\s+(?:diese|die|deine|eine)\s+frag\w*|frag\w*\s+trotzdem|stimme\s+erheb\w*|mund\s+aufzumach\w*)\b"),
@@ -150,7 +151,7 @@ jobs:
                       if all(re.search(pattern,value) for pattern in patterns)}
           prior_scenarios=[scenario_keys(text) for text in past_editorial_texts]
           def scenario_cooldown(key):
-              return 14 if key in {"einladung_freiraum","gute_begegnung_abends_wuerdigen","frage_trotz_angst_stellen","handypause_wartezeit","unbequeme_aufrichtigkeit_fair_pruefen","gemeinsamen_fehler_offenlegen","persoenlichen_streit_versachlichen"} else 7
+              return 14 if key in {"einladung_freiraum","gute_begegnung_abends_wuerdigen","frage_trotz_angst_stellen","handypause_wartezeit","unbequeme_aufrichtigkeit_fair_pruefen","gemeinsamen_fehler_offenlegen","persoenlichen_streit_versachlichen","abendessen_arbeitsmodus_wiedereinstieg"} else 7
           recent_scenarios={key for keys,age in zip(prior_scenarios,past_editorial_ages)
                             for key in keys if age<=scenario_cooldown(key)}
           def recent_hook_matches(card):
@@ -420,6 +421,12 @@ jobs:
               cta_variant=(editorial_ordinal//4+slot_index)%4
               cta=cta_options[cta_type][cta_variant]
               first,second,bridge,extended=editorial_insights[card["motif"]]
+              # #136: self-recognition at night is not the social act of thanking others.
+              if t=="22:00" and card["topic"]=="Leistung anerkennen":
+                  first="Vielleicht hast du heute eine Zusage eingehalten, ein Problem geklärt oder jemanden in einer schwierigen Situation unterstützt."
+                  second="Halte kurz fest, was dein eigener Beitrag bewirkt hat, auch wenn anderes noch offen ist."
+                  bridge="Offene Aufgaben machen deinen Einsatz nicht weniger wertvoll."
+                  extended="Wenn dir das schwerfällt, stell dir vor, wie du die gleiche Leistung bei einem anderen Menschen beurteilen würdest."
               if t in short_times:
                   low,high=35,45
                   options=[base+" "+cta,base+" "+bridge+" "+cta]
