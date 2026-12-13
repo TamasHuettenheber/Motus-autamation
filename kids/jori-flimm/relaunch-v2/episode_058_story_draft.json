@@ -1,0 +1,87 @@
+{
+  "series": "Jori & Flimm",
+  "season": "Neustart",
+  "episode_number": 58,
+  "series_version": "relaunch-v2",
+  "title": "Der Schatten mit der Extra-Spitze",
+  "hook": "Im Mondschatten-Gewächshaus saßen vier Leuchtschmetterlinge in Rot, Blau, Gold und Violett vor der runden Mondscheibe. Rot, Blau und Gold warfen passende Schatten. Nur der violette Schatten trug eine zusätzliche Flügelspitze. Die Tafel fragte: Welcher Schatten passt nicht zu seinem Schmetterling?",
+  "story": "Jori trat näher an die vier Kristallsockel. Der Sternenvogel flog zuerst am roten, dann am blauen und schließlich am goldenen Schmetterling vorbei. Jeder bewegte seine Flügel, und sein Schatten bewegte sich genau gleich. Flimm stellte sich neben jeden Sockel und verglich die Flügelspitzen. Beim violetten Schmetterling blieb er überrascht stehen: Der echte Schmetterling hatte zwei runde obere Spitzen, sein Schatten aber noch eine dritte, scharfe Spitze. Jori zeigte auf den Unterschied, während der Sternenvogel die falsche Spitze mit einem Lichtkreis markierte.",
+  "question": "Welcher Schatten passt nicht zu seinem Schmetterling: A Rot, B Blau, C Gold oder D Violett?",
+  "answer": "D, der violette Schatten!",
+  "after": "Er hat eine zusätzliche Flügelspitze, die der echte violette Schmetterling nicht besitzt. Jori zeigte auf die falsche Spitze, Flimm hüpfte begeistert, und der Sternenvogel zog einen goldenen Kreis um die richtige Lösung. Jori hob den Sternenkompass zum violetten Schatten. Die zusätzliche Spitze löste sich aus der Mondfläche und verwandelte sich in einen kleinen silbernen Schlüssel. Als Jori ihn in ein sternförmiges Schloss steckte, öffneten sich die silbernen Ranken zu einem Kristalltunnel. Flimm sprang hinein, Jori folgte ihm, und der Sternenvogel flog voraus.",
+  "cliff": "Hinter dem geöffneten Kristalltunnel begann ein Mondspiegel-Korridor. Vier Laternen in Grün, Blau, Gold und Pink hingen über vier Spiegeln. Grün, Blau und Gold zeigten jeweils denselben Stern wie ihre Laterne. Nur der pinke Spiegel zeigte eine Raute statt des Sterns. Eine Tafel fragte: Welches Spiegelbild passt nicht zu seiner Laterne?",
+  "riddle": {
+    "type": "identify_mismatched_butterfly_shadow",
+    "question": "Welcher Schatten passt nicht zu seinem Schmetterling: A Rot, B Blau, C Gold oder D Violett?",
+    "answer": "D – der violette Schatten",
+    "evidence_in_story": "Rot, Blau und Gold stimmen überein; nur der violette Schatten besitzt eine zusätzliche scharfe Flügelspitze.",
+    "pause_seconds": 7
+  },
+  "clue_mode": "compare_butterfly_wing_tips",
+  "clues": [
+    "A: Rot – passt",
+    "B: Blau – passt",
+    "C: Gold – passt",
+    "D: Violett – Extra-Spitze"
+  ],
+  "correct": 3,
+  "puzzle_visual": "Ein TikTok-sicheres Rätselschild zeigt vier Schmetterlinge mit ihren Schatten und alle Optionen vollständig zwischen x=60 und x=540 sowie unterhalb y=180; rechter Bedienbereich und untere Beschriftungszone bleiben frei.",
+  "continuity": "Setzt ohne Zeitsprung im Mondschatten-Gewächshaus aus Folge 057 ein.",
+  "voice": {
+    "provider": "Gemini TTS 3.8",
+    "model": "gemini-3.8-flash-lite-tts",
+    "speaker_id": "Sulafat"
+  },
+  "tts_status": "pending_verified_free_tier",
+  "scene_briefs": [
+    "Direkter Anschluss: Jori, Flimm und Sternenvogel stehen vor vier Leuchtschmetterlingen und vier Mondschatten.",
+    "Jori und Flimm vergleichen die passenden Schatten von Rot, Blau und Gold.",
+    "Der violette Schatten zeigt als einziger eine zusätzliche scharfe Flügelspitze.",
+    "Rätselszene mit vier klaren Antworten und sichtbaren Schattenmerkmalen.",
+    "Lösung: der violette Schatten passt nicht; Flimm jubelt und der Sternenvogel kreist.",
+    "Die Extra-Spitze wird zum Mondschlüssel und öffnet einen Kristalltunnel.",
+    "Cliffhanger: vier Laternen und Spiegelbilder; nur Pink zeigt eine Raute statt eines Sterns."
+  ],
+  "visuals": [
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-058-v1/scene-01.png",
+      "scene": 1,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-058-v1/scene-02.png",
+      "scene": 2,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-058-v1/scene-03.png",
+      "scene": 3,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-058-v1/scene-04.png",
+      "scene": 4,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-058-v1/scene-05.png",
+      "scene": 5,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-058-v1/scene-06.png",
+      "scene": 6,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-058-v1/scene-07.png",
+      "scene": 7,
+      "generated": true
+    }
+  ],
+  "created_at": "2026-12-13T08:18:00+01:00",
+  "status": "STORY_READY_SEVEN_NEW_IMAGES_IMPORTED",
+  "previous_cliffhanger": "Hinter dem Tor lag ein Mondschatten-Gewächshaus. Vier Leuchtschmetterlinge in Rot, Blau, Gold und Violett saßen vor einer runden Mondscheibe. Rot, Blau und Gold warfen passende Schatten. Nur der violette Schatten hatte eine zusätzliche Flügelspitze. Eine Tafel fragte: Welcher Schatten passt nicht zu seinem Schmetterling?",
+  "narration": "Im Mondschatten-Gewächshaus saßen vier Leuchtschmetterlinge in Rot, Blau, Gold und Violett vor der runden Mondscheibe. Rot, Blau und Gold warfen passende Schatten. Nur der violette Schatten trug eine zusätzliche Flügelspitze. Die Tafel fragte: Welcher Schatten passt nicht zu seinem Schmetterling? [[SEGMENT]] Jori trat näher an die vier Kristallsockel. Der Sternenvogel flog zuerst am roten, dann am blauen und schließlich am goldenen Schmetterling vorbei. Jeder bewegte seine Flügel, und sein Schatten bewegte sich genau gleich. Flimm stellte sich neben jeden Sockel und verglich die Flügelspitzen. Beim violetten Schmetterling blieb er überrascht stehen: Der echte Schmetterling hatte zwei runde obere Spitzen, sein Schatten aber noch eine dritte, scharfe Spitze. Jori zeigte auf den Unterschied, während der Sternenvogel die falsche Spitze mit einem Lichtkreis markierte. [[SEGMENT]] Welcher Schatten passt nicht zu seinem Schmetterling: A Rot, B Blau, C Gold oder D Violett? [[PAUSE:7]] D, der violette Schatten! Er hat eine zusätzliche Flügelspitze, die der echte violette Schmetterling nicht besitzt. Jori zeigte auf die falsche Spitze, Flimm hüpfte begeistert, und der Sternenvogel zog einen goldenen Kreis um die richtige Lösung. Jori hob den Sternenkompass zum violetten Schatten. Die zusätzliche Spitze löste sich aus der Mondfläche und verwandelte sich in einen kleinen silbernen Schlüssel. Als Jori ihn in ein sternförmiges Schloss steckte, öffneten sich die silbernen Ranken zu einem Kristalltunnel. Flimm sprang hinein, Jori folgte ihm, und der Sternenvogel flog voraus. Hinter dem geöffneten Kristalltunnel begann ein Mondspiegel-Korridor. Vier Laternen in Grün, Blau, Gold und Pink hingen über vier Spiegeln. Grün, Blau und Gold zeigten jeweils denselben Stern wie ihre Laterne. Nur der pinke Spiegel zeigte eine Raute statt des Sterns. Eine Tafel fragte: Welches Spiegelbild passt nicht zu seiner Laterne?",
+  "narration_tts": "Im Mondschatten-Gewächshaus saßen vier Leuchtschmetterlinge in Rot, Blau, Gold und Violett vor der runden Mondscheibe. Rot, Blau und Gold warfen passende Schatten. Nur der violette Schatten trug eine zusätzliche Flügelspitze. Die Tafel fragte: Welcher Schatten passt nicht zu seinem Schmetterling? [[SEGMENT]] Jori trat näher an die vier Kristallsockel. Der Sternenvogel flog zuerst am roten, dann am blauen und schließlich am goldenen Schmetterling vorbei. Jeder bewegte seine Flügel, und sein Schatten bewegte sich genau gleich. Flimm stellte sich neben jeden Sockel und verglich die Flügelspitzen. Beim violetten Schmetterling blieb er überrascht stehen: Der echte Schmetterling hatte zwei runde obere Spitzen, sein Schatten aber noch eine dritte, scharfe Spitze. Jori zeigte auf den Unterschied, während der Sternenvogel die falsche Spitze mit einem Lichtkreis markierte. [[SEGMENT]] Welcher Schatten passt nicht zu seinem Schmetterling: A Rot, B Blau, C Gold oder D Violett? [[PAUSE:7]] D, der violette Schatten! Er hat eine zusätzliche Flügelspitze, die der echte violette Schmetterling nicht besitzt. Jori zeigte auf die falsche Spitze, Flimm hüpfte begeistert, und der Sternenvogel zog einen goldenen Kreis um die richtige Lösung. Jori hob den Sternenkompass zum violetten Schatten. Die zusätzliche Spitze löste sich aus der Mondfläche und verwandelte sich in einen kleinen silbernen Schlüssel. Als Jori ihn in ein sternförmiges Schloss steckte, öffneten sich die silbernen Ranken zu einem Kristalltunnel. Flimm sprang hinein, Jori folgte ihm, und der Sternenvogel flog voraus. Hinter dem geöffneten Kristalltunnel begann ein Mondspiegel-Korridor. Vier Laternen in Grün, Blau, Gold und Pink hingen über vier Spiegeln. Grün, Blau und Gold zeigten jeweils denselben Stern wie ihre Laterne. Nur der pinke Spiegel zeigte eine Raute statt des Sterns. Eine Tafel fragte: Welches Spiegelbild passt nicht zu seiner Laterne?"
+}
