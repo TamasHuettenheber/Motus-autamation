@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-13T02:44:56.671190+00:00",
+  "checked_at_utc": "2026-12-13T17:25:41.762851+00:00",
   "organization": {
     "id": "6ab500dfc949088b0ba1e58f",
     "name": "My organization"
@@ -103,30 +103,30 @@
     {
       "id": "6b1d140ae4127730e1515d67",
       "text": "Jemand erwartet am Küchentisch sofort deine fundierte Einschätzung zu einem Finanzthema, das du kaum kennst. Sag offen, was du weißt und was du in Ruhe prüfen musst. Verlässlichkeit braucht keine Allwissenheit. Welches Thema schiebst du gerade auf? Schreib es in die Kommentare.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Destiny (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-13T11:00:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-13T11:03:02.084Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7718742152271924513",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-13-1200.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b1d140ae4127730e1515d67_video.mp4"
         }
       ]
     },
     {
       "id": "6b1d1456f30f22d706b99727",
       "text": "Du versuchst seit Tagen, ein Problem allein zu lösen, obwohl dir eine bestimmte Fähigkeit fehlt. Bitte eine Person gezielt um Hilfe bei diesem einen Schritt. Die Entscheidung bleibt bei dir. Du musst nicht jede Schwierigkeit ohne Unterstützung bewältigen. Sag möglichst genau, an welchem Punkt du festhängst und welche Unterstützung du dafür brauchst. Eine konkrete Bitte lässt Raum für ein ehrliches Nein. Wenn dich diese Perspektive anspricht, folge MOTUS für mehr.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – The Forest Awakes (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-13T06:00:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-13T06:02:24.804Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7718664373664877857",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-13-0700.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b1d1456f30f22d706b99727_video.mp4"
         }
       ]
     },
