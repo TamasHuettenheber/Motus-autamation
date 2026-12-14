@@ -1,0 +1,59 @@
+{
+  "series": "Jori & Flimm",
+  "season": "Neustart",
+  "episode_number": 59,
+  "series_version": "relaunch-v2",
+  "title": "Die Raute im pinken Spiegel",
+  "hook": "Im Mondspiegel-Korridor hingen vier Laternen in Grün, Blau, Gold und Pink über vier Spiegeln. Grün, Blau und Gold zeigten in Laterne und Spiegel denselben Stern. Nur die pinke Laterne zeigte einen Stern, während ihr Spiegel eine Raute trug. Die Tafel fragte: Welches Spiegelbild passt nicht zu seiner Laterne?",
+  "story": "Jori trat an die grünen, blauen und goldenen Paare. Der Sternenvogel flog von Laterne zu Spiegel und zog jedes Mal eine leuchtende Linie zwischen zwei gleichen Sternen. Flimm stellte sich vor das pinke Paar und legte den Kopf schief. In der Laterne funkelte ein Stern mit acht Spitzen. Im Spiegel darunter erschien jedoch eine Raute mit vier Ecken. Jori zeigte auf den Unterschied, und der Sternenvogel umkreiste die falsche Form mit goldenem Licht.",
+  "question": "Welches Spiegelbild passt nicht zu seiner Laterne: A Grün, B Blau, C Gold oder D Pink?",
+  "answer": "D, das pinke Spiegelbild!",
+  "after": "Es zeigt eine Raute, obwohl in der pinken Laterne ein Stern leuchtet. Jori berührte die Raute. Flimm hüpfte begeistert, und der Sternenvogel zog einen goldenen Kreis um die richtige Lösung. Die Raute löste sich aus dem Spiegel und verwandelte sich in einen durchsichtigen Mondprisma-Schlüssel. Jori hob den Schlüssel zum kristallenen Bogen. Der pinke Spiegel öffnete sich, und eine leuchtende Wendeltreppe führte nach oben. Flimm sprang auf die erste Stufe. Jori stieg hinter Flimm die Treppe hinauf, während der Sternenvogel vorausflog.",
+  "cliff": "Oben wartete eine Mond-Sanduhr-Kammer. Vier Sanduhren in Grün, Blau, Gold und Violett standen nebeneinander. In Grün, Blau und Gold rieselte der Sternenstaub nach unten. Nur in der violetten Sanduhr stieg er nach oben. Eine Tafel fragte: Welche Sanduhr läuft gegen die Schwerkraft?",
+  "riddle": {
+    "type": "identify_mismatched_lantern_reflection",
+    "question": "Welches Spiegelbild passt nicht zu seiner Laterne: A Grün, B Blau, C Gold oder D Pink?",
+    "answer": "D – das pinke Spiegelbild",
+    "evidence_in_story": "Grün, Blau und Gold zeigen jeweils in Laterne und Spiegel denselben Stern; nur der pinke Spiegel zeigt eine Raute statt des Sterns.",
+    "pause_seconds": 7
+  },
+  "clue_mode": "compare_lantern_and_mirror_shapes",
+  "clues": [
+    "A: Grün – Stern passt",
+    "B: Blau – Stern passt",
+    "C: Gold – Stern passt",
+    "D: Pink – Raute statt Stern"
+  ],
+  "correct": 3,
+  "puzzle_visual": "Ein TikTok-sicheres Rätselschild zeigt vier Laternen-Spiegel-Paare und alle Optionen vollständig zwischen x=60 und x=540 sowie unterhalb y=180; rechter Bedienbereich und untere Beschriftungszone bleiben frei.",
+  "continuity": "Setzt ohne Zeitsprung im Mondspiegel-Korridor aus Folge 058 ein.",
+  "voice": {
+    "provider": "Gemini TTS 3.8",
+    "model": "gemini-3.8-flash-lite-tts",
+    "speaker_id": "Sulafat"
+  },
+  "tts_status": "pending_verified_free_tier",
+  "scene_briefs": [
+    "Direkter Anschluss: Jori, Flimm und Sternenvogel stehen vor vier Laternen und vier Spiegeln.",
+    "Jori und der Sternenvogel vergleichen die passenden Sternpaare in Grün, Blau und Gold.",
+    "Die pinke Laterne zeigt einen Stern, der pinke Spiegel als einziger eine Raute.",
+    "Rätselszene mit vier klaren Antworten und sichtbaren Formen.",
+    "Lösung: das pinke Spiegelbild passt nicht; Flimm jubelt und der Sternenvogel kreist.",
+    "Die Raute wird zum Mondprisma-Schlüssel und öffnet eine Wendeltreppe.",
+    "Cliffhanger: vier Sanduhren; nur in Violett steigt der Sternenstaub nach oben."
+  ],
+  "visuals": [
+    {"path": "kids/jori-flimm/relaunch-v2/assets/episode-059-v1/scene-01.png", "scene": 1, "generated": true},
+    {"path": "kids/jori-flimm/relaunch-v2/assets/episode-059-v1/scene-02.png", "scene": 2, "generated": true},
+    {"path": "kids/jori-flimm/relaunch-v2/assets/episode-059-v1/scene-03.png", "scene": 3, "generated": true},
+    {"path": "kids/jori-flimm/relaunch-v2/assets/episode-059-v1/scene-04.png", "scene": 4, "generated": true},
+    {"path": "kids/jori-flimm/relaunch-v2/assets/episode-059-v1/scene-05.png", "scene": 5, "generated": true},
+    {"path": "kids/jori-flimm/relaunch-v2/assets/episode-059-v1/scene-06.png", "scene": 6, "generated": true},
+    {"path": "kids/jori-flimm/relaunch-v2/assets/episode-059-v1/scene-07.png", "scene": 7, "generated": true}
+  ],
+  "created_at": "2026-12-14T08:32:00+01:00",
+  "status": "STORY_READY_SEVEN_NEW_IMAGES_IMPORTED",
+  "previous_cliffhanger": "Hinter dem geöffneten Kristalltunnel begann ein Mondspiegel-Korridor. Vier Laternen in Grün, Blau, Gold und Pink hingen über vier Spiegeln. Grün, Blau und Gold zeigten jeweils denselben Stern wie ihre Laterne. Nur der pinke Spiegel zeigte eine Raute statt des Sterns. Eine Tafel fragte: Welches Spiegelbild passt nicht zu seiner Laterne?",
+  "narration": "Im Mondspiegel-Korridor hingen vier Laternen in Grün, Blau, Gold und Pink über vier Spiegeln. Grün, Blau und Gold zeigten in Laterne und Spiegel denselben Stern. Nur die pinke Laterne zeigte einen Stern, während ihr Spiegel eine Raute trug. Die Tafel fragte: Welches Spiegelbild passt nicht zu seiner Laterne? [[SEGMENT]] Jori trat an die grünen, blauen und goldenen Paare. Der Sternenvogel flog von Laterne zu Spiegel und zog jedes Mal eine leuchtende Linie zwischen zwei gleichen Sternen. Flimm stellte sich vor das pinke Paar und legte den Kopf schief. In der Laterne funkelte ein Stern mit acht Spitzen. Im Spiegel darunter erschien jedoch eine Raute mit vier Ecken. Jori zeigte auf den Unterschied, und der Sternenvogel umkreiste die falsche Form mit goldenem Licht. [[SEGMENT]] Welches Spiegelbild passt nicht zu seiner Laterne: A Grün, B Blau, C Gold oder D Pink? [[PAUSE:7]] D, das pinke Spiegelbild! Es zeigt eine Raute, obwohl in der pinken Laterne ein Stern leuchtet. Jori berührte die Raute. Flimm hüpfte begeistert, und der Sternenvogel zog einen goldenen Kreis um die richtige Lösung. Die Raute löste sich aus dem Spiegel und verwandelte sich in einen durchsichtigen Mondprisma-Schlüssel. Jori hob den Schlüssel zum kristallenen Bogen. Der pinke Spiegel öffnete sich, und eine leuchtende Wendeltreppe führte nach oben. Flimm sprang auf die erste Stufe. Jori stieg hinter Flimm die Treppe hinauf, während der Sternenvogel vorausflog. Oben wartete eine Mond-Sanduhr-Kammer. Vier Sanduhren in Grün, Blau, Gold und Violett standen nebeneinander. In Grün, Blau und Gold rieselte der Sternenstaub nach unten. Nur in der violetten Sanduhr stieg er nach oben. Eine Tafel fragte: Welche Sanduhr läuft gegen die Schwerkraft?",
+  "narration_tts": "Im Mondspiegel-Korridor hingen vier Laternen in Grün, Blau, Gold und Pink über vier Spiegeln. Grün, Blau und Gold zeigten in Laterne und Spiegel denselben Stern. Nur die pinke Laterne zeigte einen Stern, während ihr Spiegel eine Raute trug. Die Tafel fragte: Welches Spiegelbild passt nicht zu seiner Laterne? [[SEGMENT]] Jori trat an die grünen, blauen und goldenen Paare. Der Sternenvogel flog von Laterne zu Spiegel und zog jedes Mal eine leuchtende Linie zwischen zwei gleichen Sternen. Flimm stellte sich vor das pinke Paar und legte den Kopf schief. In der Laterne funkelte ein Stern mit acht Spitzen. Im Spiegel darunter erschien jedoch eine Raute mit vier Ecken. Jori zeigte auf den Unterschied, und der Sternenvogel umkreiste die falsche Form mit goldenem Licht. [[SEGMENT]] Welches Spiegelbild passt nicht zu seiner Laterne: A Grün, B Blau, C Gold oder D Pink? [[PAUSE:7]] D, das pinke Spiegelbild! Es zeigt eine Raute, obwohl in der pinken Laterne ein Stern leuchtet. Jori berührte die Raute. Flimm hüpfte begeistert, und der Sternenvogel zog einen goldenen Kreis um die richtige Lösung. Die Raute löste sich aus dem Spiegel und verwandelte sich in einen durchsichtigen Mondprisma-Schlüssel. Jori hob den Schlüssel zum kristallenen Bogen. Der pinke Spiegel öffnete sich, und eine leuchtende Wendeltreppe führte nach oben. Flimm sprang auf die erste Stufe. Jori stieg hinter Flimm die Treppe hinauf, während der Sternenvogel vorausflog. Oben wartete eine Mond-Sanduhr-Kammer. Vier Sanduhren in Grün, Blau, Gold und Violett standen nebeneinander. In Grün, Blau und Gold rieselte der Sternenstaub nach unten. Nur in der violetten Sanduhr stieg er nach oben. Eine Tafel fragte: Welche Sanduhr läuft gegen die Schwerkraft?"
+}
