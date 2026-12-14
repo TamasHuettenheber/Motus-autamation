@@ -1,12 +1,6 @@
 {
   "uses": [
     {
-      "output_name": "motus-2026-11-20-1830",
-      "clip_id": "rain-city-13961930",
-      "source": "https://www.pexels.com/video/people-walking-in-city-under-rainfall-13961930/",
-      "used_at_utc": "2026-11-18T23:08:21.903456+00:00"
-    },
-    {
       "output_name": "motus-2026-11-20-0700",
       "clip_id": "happy-journal-6951182",
       "source": "https://www.pexels.com/video/happy-woman-writing-in-journal-6951182/",
@@ -599,6 +593,12 @@
       "clip_id": "train-window-36620147",
       "source": "https://www.pexels.com/video/scenic-views-through-train-window-36620147/",
       "used_at_utc": "2026-12-13T01:35:42.718027+00:00"
+    },
+    {
+      "output_name": "motus-2026-12-15-1200",
+      "clip_id": "desk-thinking-5704904",
+      "source": "https://www.pexels.com/video/woman-working-on-the-desk-5704904/",
+      "used_at_utc": "2026-12-14T05:39:47.694028+00:00"
     }
   ]
 }
