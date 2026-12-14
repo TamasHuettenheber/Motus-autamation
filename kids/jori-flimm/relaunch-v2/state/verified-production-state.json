@@ -1,27 +1,27 @@
 {
   "series": "Jori & Flimm",
   "branch": "feature/jori-flimm-neustart-folge001",
-  "updated_at": "2026-12-13T08:39:00+01:00",
-  "latest_fully_qc_episode": 58,
-  "latest_scheduled_episode": 58,
-  "next_episode_number": 59,
-  "latest_title": "Der Schatten mit der Extra-Spitze",
-  "next_continuity_anchor": "Hinter dem geöffneten Kristalltunnel begann ein Mondspiegel-Korridor. Vier Laternen in Grün, Blau, Gold und Pink hingen über vier Spiegeln. Grün, Blau und Gold zeigten jeweils denselben Stern wie ihre Laterne. Nur der pinke Spiegel zeigte eine Raute statt des Sterns. Eine Tafel fragte: Welches Spiegelbild passt nicht zu seiner Laterne?",
-  "video_path": "published/jori-flimm-2026-12-18-e058-v1.mp4",
+  "updated_at": "2026-12-14T09:10:00+01:00",
+  "latest_fully_qc_episode": 59,
+  "latest_scheduled_episode": 59,
+  "next_episode_number": 60,
+  "latest_title": "Die Raute im pinken Spiegel",
+  "next_continuity_anchor": "Oben hinter der Wendeltreppe wartete eine Mond-Sanduhr-Kammer. Vier Sanduhren in Grün, Blau, Gold und Violett standen nebeneinander. In Grün, Blau und Gold rieselte der Sternenstaub nach unten. Nur in der violetten Sanduhr stieg er nach oben. Eine Tafel fragte: Welche Sanduhr läuft gegen die Schwerkraft?",
+  "video_path": "published/jori-flimm-2026-12-19-e059-v1.mp4",
   "buffer": {
-    "post_id": "6b1e4b15bee0e9daaec7d5dd",
+    "post_id": "6b1fa3a1409ff95798be04ad",
     "status": "scheduled",
     "channel": "@jori.flimm",
     "channel_id": "6ad948ea778b240e2f839607",
-    "due_at": "2026-12-18T13:00:00.000Z",
-    "local_time": "2026-12-18T14:00:00+01:00"
+    "due_at": "2026-12-19T13:00:00.000Z",
+    "local_time": "2026-12-19T14:00:00+01:00"
   },
   "evidence": {
-    "queue_precheck_run_id": 49082451928,
-    "preview_run_id": 49081616390,
-    "final_qc_run_id": 49081616390,
-    "release_run_id": 49082598501,
-    "postcheck_run_id": 49082760607
+    "queue_precheck_run_id": 49240478071,
+    "preview_run_id": 49238793012,
+    "final_qc_run_id": 49238793012,
+    "release_run_id": 49240845327,
+    "postcheck_run_id": 49241250994
   },
   "holiday_reservations": {
     "christmas": {
