@@ -52,8 +52,8 @@ jobs:
           from PIL import Image,ImageStat
           base=Path('kids/jori-flimm/relaunch-v2')
           e=json.loads((base/'episode_059_story_draft.json').read_text())
-          p=json.loads((base/'episode_057_story_draft.json').read_text())
-          assert e['episode_number']==58 and e['title']=='Die Raute im pinken Spiegel'
+          p=json.loads((base/'episode_058_story_draft.json').read_text())
+          assert e['episode_number']==59 and e['title']=='Die Raute im pinken Spiegel'
           assert e['previous_cliffhanger']==p['cliff']
           assert e['riddle']['type']=='identify_mismatched_lantern_reflection' and e['riddle']['pause_seconds']==7
           assert e['answer']=='D, das pinke Spiegelbild!' and e['correct']==3
