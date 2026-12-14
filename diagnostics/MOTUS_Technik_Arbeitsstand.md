@@ -2284,3 +2284,24 @@ checked_at 2026-12-14T07:08:54+01:00; Besitzer MOTUS-Technik. Der reguläre sche
 | 18:30 | 49220649627 / 16720637330 | 6b1f81ae4e5641fbcc0705d6 | 2026-12-15T17:30:00.000Z | scheduled | nicht erhoben | 2026-12-14T05:42:06Z |
 | 22:00 | 49220652548 / 16720424970 | 6b1f81655764005428c01a8a | 2026-12-15T21:00:00.000Z | scheduled | nicht erhoben | 2026-12-14T05:40:53Z |
 Produktionsvorbereitung #137 ERLEDIGT, nicht veröffentlicht. Pünktlichkeit und Ursache des späten regulären Starts weiterhin OFFEN; kein belegter Codefehler, keine Zeitplan-/Workflowänderung. Qualitätsrolle MOTUS-Q01: Originalproducer Job 151421084396 und #137 verfügbar; LENGTH_AB_QC 75/38/69/40, 07:00 PASS, übrige drei REPLACED, redaktionelle Wirkung allein dort abnehmen. 14.12. vier MP4 positiv vorhanden, #136 geschlossen; letzter allgemeiner Buffer-Snapshot weiterhin checked_at 2026-12-13T17:25:41.762851+00:00, acht eindeutige IDs/Zeiten 13.–14.12.; 13.12. 18:30/22:00 sowie 14.12. 07:00 nur vor Sollzeit als scheduled dokumentiert (IDs 6b1d145eeb81417f37fdf590, 6b1d14226424bceeb20b0d44, 6b1df61e2efac0defcecb242); LIVE_NACHWEIS_AUSSTEHEND, kein Ausfallbeleg. Metricool TKPO02/03/05 13.12.–14.12. 07:08 leer; kein erneuter identischer lokaler API-Versuch. Nächster Nachweis regulärer Buffer-Monitor. AgentMail seit 04:08 UTC leer. Aktuelle START_HIER Stand 13.12. auf CH-WKST04 nach Name und expliziter ID 39dff9c5-15b0-4fe3-81de-9ee4544d9eb4 gelesen, Library vom 15.11. historisch. Keine zentrale Änderung, keine gesperrten Geräte, keine zusätzlichen Läufe, keine Produktions-/Post-/Workflow-/Aktivierungsänderungen oder Kosten.
+
+
+### MOTUS-T-20261214-LIVE – 14.12.2026 09:08 MEZ
+Besitzer MOTUS-Technik; checked_at 2026-12-14T09:08:54+01:00, Original-Buffer checked_at_utc=2026-12-14T07:41:42.670533+00:00. Regulärer [Buffer-Monitor 49237384063](https://github.com/TamasHuettenheber/Motus-autamation/actions/runs/49237384063), Job 151475405346: BUFFER_GATE_TESTS_OK, BUFFER_GATE_QUERY snapshot_age_12h, BUFFER_STATUS_ONE_REQUEST, BUFFER_STATUS_OK, BUFFER_STATUS_COMMIT_OK; Snapshot-Blob 549e85895312fff948860a13f233f7c1864bacc4, Commit e4bd6b6. Kein Zusatzlauf. Die drei offenen Veröffentlichungsnachweise (13.12. 18:30/22:00, 14.12. 07:00 MEZ) sind durch sent+externalLink nach Sollzeit abgeschlossen. 14.12. 07:00 tatsächlich 07:10:37.811 MEZ, Verspätung 10m37.811s; kein Ausfall. Alle 12 Solltermine 13.–15.12. genau einmal und 12 eindeutige Post-IDs im aktuellen Snapshot; fünf vergangene sent, sieben zukünftige scheduled. #136 und #137 Originalabschlusskommentare erneut gelesen, geschlossen. Keine Recovery nötig.
+
+| postId | dueAt UTC | status | sentAt UTC | externalLink |
+|---|---|---|---|---|
+| 6b1d1456f30f22d706b99727 | 2026-12-13T06:00:00.000Z | sent | 2026-12-13T06:02:24.804Z | https://tiktok.com/@motus614/video/7718664373664877857 |
+| 6b1d140ae4127730e1515d67 | 2026-12-13T11:00:00.000Z | sent | 2026-12-13T11:03:02.084Z | https://tiktok.com/@motus614/video/7718742152271924513 |
+| 6b1d145eeb81417f37fdf590 | 2026-12-13T17:30:00.000Z | sent | 2026-12-13T17:32:43.171Z | https://tiktok.com/@motus614/video/7718842669912378657 |
+| 6b1d14226424bceeb20b0d44 | 2026-12-13T21:00:00.000Z | sent | 2026-12-13T21:02:55.747Z | https://tiktok.com/@motus614/video/7718896763993722145 |
+| 6b1df61e2efac0defcecb242 | 2026-12-14T06:00:00.000Z | sent | 2026-12-14T06:10:37.811Z | https://tiktok.com/@motus614/video/7719035641232657703 |
+| 6b1df65074fb13340925b885 | 2026-12-14T11:00:00.000Z | scheduled | – | – |
+| 6b1df63f4e5641fbcc949351 | 2026-12-14T17:30:00.000Z | scheduled | – | – |
+| 6b1df6864e5641fbcc94a291 | 2026-12-14T21:00:00.000Z | scheduled | – | – |
+| 6b1f81acbee0e9daae247df1 | 2026-12-15T06:00:00.000Z | scheduled | – | – |
+| 6b1f814e409ff95798b37724 | 2026-12-15T11:00:00.000Z | scheduled | – | – |
+| 6b1f81ae4e5641fbcc0705d6 | 2026-12-15T17:30:00.000Z | scheduled | – | – |
+| 6b1f81655764005428c01a8a | 2026-12-15T21:00:00.000Z | scheduled | – | – |
+
+MOTUS-T-20261215-SCHED: Lieferobjekt bleibt erledigt; Ursache der verspäteten Auslösung nicht nachgewiesen, keine neue Produktionsabweichung oder belegte Code-Reparaturgrundlage. Neue AgentMail-Meldungen seit 06:08 UTC betreffen ausschließlich drei Jori-Preview-Fehler (Folge 059, c99a773/4d69247/1a8a76d); nachfolgende Jori-Preview 49238793012 und Release 49240845327 success laut Actions, separate Zuständigkeit; kein Eingriff/Versand. START_HIER Stand 13.12. auf CH-WKST04 nach Name/ID 39dff9c5-15b0-4fe3-81de-9ee4544d9eb4 gelesen, Library vom 15.11. historisch. Keine Wiederholung gesperrter Zugriffswege, keine zusätzlichen Läufe, Änderungen an Posts, Produktion, Workflow oder Aktivierung, keine Kosten. Nächster Nachweis regulärer Monitor nach nächstem Solltermin.
