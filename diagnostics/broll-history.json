@@ -1,12 +1,6 @@
 {
   "uses": [
     {
-      "output_name": "motus-2026-11-21-1200",
-      "clip_id": "coffee-phone-13736547",
-      "source": "https://www.pexels.com/video/a-woman-using-her-phone-and-drinking-a-cup-of-coffee-13736547/",
-      "used_at_utc": "2026-11-19T23:18:32.255396+00:00"
-    },
-    {
       "output_name": "motus-2026-11-21-1830",
       "clip_id": "night-city-13658220",
       "source": "https://www.pexels.com/video/people-walking-in-city-at-night-13658220/",
@@ -599,6 +593,12 @@
       "clip_id": "city-phone-13802094",
       "source": "https://www.pexels.com/video/a-man-in-a-suit-looking-at-his-phone-while-walking-in-the-city-13802094/",
       "used_at_utc": "2026-12-14T23:24:54.290720+00:00"
+    },
+    {
+      "output_name": "motus-2026-12-16-1830",
+      "clip_id": "friends-cafe-talk-5359021",
+      "source": "https://www.pexels.com/video/man-at-a-coffee-bar-talking-to-his-friend-5359021/",
+      "used_at_utc": "2026-12-14T23:25:31.806530+00:00"
     }
   ]
 }
