@@ -1,0 +1,42 @@
+{
+  "items": [
+    {
+      "kind": "speech",
+      "text": "Im Mondspiegel-Korridor hingen vier Laternen in Grün, Blau, Gold und Pink über vier Spiegeln. Grün, Blau und Gold zeigten in Laterne und Spiegel denselben Stern. Nur die pinke Laterne zeigte einen Stern, während ihr Spiegel eine Raute trug. Die Tafel fragte: Welches Spiegelbild passt nicht zu seiner Laterne?",
+      "start": 0.0,
+      "end": 27.91,
+      "duration": 27.91
+    },
+    {
+      "kind": "speech",
+      "text": "Jori trat an die grünen, blauen und goldenen Paare. Der Sternenvogel flog von Laterne zu Spiegel und zog jedes Mal eine leuchtende Linie zwischen zwei gleichen Sternen. Flimm stellte sich vor das pinke Paar und legte den Kopf schief. In der Laterne funkelte ein Stern mit acht Spitzen. Im Spiegel darunter erschien jedoch eine Raute mit vier Ecken. Jori zeigte auf den Unterschied, und der Sternenvogel umkreiste die falsche Form mit goldenem Licht.",
+      "start": 27.91,
+      "end": 66.16,
+      "duration": 38.25
+    },
+    {
+      "kind": "speech",
+      "text": "Welches Spiegelbild passt nicht zu seiner Laterne: A Grün, B Blau, C Gold oder D Pink?",
+      "start": 66.16,
+      "end": 78.58,
+      "duration": 12.42
+    },
+    {
+      "kind": "pause",
+      "text": "",
+      "start": 78.58,
+      "end": 85.58,
+      "duration": 7.0
+    },
+    {
+      "kind": "speech",
+      "text": "D, das pinke Spiegelbild! Es zeigt eine Raute, obwohl in der pinken Laterne ein Stern leuchtet. Jori berührte die Raute. Flimm hüpfte begeistert, und der Sternenvogel zog einen goldenen Kreis um die richtige Lösung. Die Raute löste sich aus dem Spiegel und verwandelte sich in einen durchsichtigen Mondprisma-Schlüssel. Jori hob den Schlüssel zum kristallenen Bogen. Der pinke Spiegel öffnete sich, und eine leuchtende Wendeltreppe führte nach oben. Flimm sprang auf die erste Stufe. Jori stieg hinter Flimm die Treppe hinauf, während der Sternenvogel vorausflog. Oben wartete eine Mond-Sanduhr-Kammer. Vier Sanduhren in Grün, Blau, Gold und Violett standen nebeneinander. In Grün, Blau und Gold rieselte der Sternenstaub nach unten. Nur in der violetten Sanduhr stieg er nach oben. Eine Tafel fragte: Welche Sanduhr läuft gegen die Schwerkraft?",
+      "start": 85.58,
+      "end": 146.39,
+      "duration": 60.81
+    }
+  ],
+  "duration": 146.39,
+  "provider": "Gemini TTS 3.8",
+  "speaker_id": "Sulafat"
+}
