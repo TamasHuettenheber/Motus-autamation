@@ -129,3 +129,5 @@ jobs:
 # 2026-12-13 E058 final live pre-release check after QC: confirm 2026-12-18 14:00 Europe/Berlin remains free and Folge 058 is absent.
 
 # 2026-12-13 E058 post-release exact-once verification: confirm ID 6b1e4b15bee0e9daaec7d5dd, scheduled at 2026-12-18 14:00 Europe/Berlin, and no duplicate.
+
+# 2026-12-14 E059 live precheck: verify current @jori.flimm queue, Folge 059 absence, and next free 14:00 Europe/Berlin slot.
