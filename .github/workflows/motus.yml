@@ -185,7 +185,9 @@ jobs:
           ranked=[]
           # Abstract words are not visual evidence: "Entscheidung" must not
           # select a train/phone scene merely because its metadata contains that word.
-          generic_tags={'alltag','walking','city','social','bewegung','gedanken',
+          # 'Weg' often means personal progress, not transport or smartphone use.
+          # Explicit visual cues (Zug, Reise, Handy, Fenster) still score independently.
+          generic_tags={'weg','alltag','walking','city','social','bewegung','gedanken',
                         'ruhe','entscheidung','beziehung','motivation','fokus','menschen',
                         'klarheit','abstand','reflexion','stress','entspannung','perspektive',
                         'entwicklung','positiv','abend','nacht'}
