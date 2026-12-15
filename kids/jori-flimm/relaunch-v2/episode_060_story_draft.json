@@ -1,0 +1,59 @@
+{
+  "series": "Jori & Flimm",
+  "season": "Neustart",
+  "episode_number": 60,
+  "series_version": "relaunch-v2",
+  "title": "Die Sanduhr gegen die Schwerkraft",
+  "hook": "Oben in der Mond-Sanduhr-Kammer standen vier Sanduhren in Grün, Blau, Gold und Violett. In Grün, Blau und Gold rieselte der Sternenstaub nach unten. Nur in der violetten Sanduhr stieg er nach oben. Die Tafel fragte: Welche Sanduhr läuft gegen die Schwerkraft?",
+  "story": "Jori ging zuerst an der grünen, blauen und goldenen Sanduhr vorbei. Der Sternenvogel zog über jeder einen goldenen Lichtstrich von oben nach unten. Flimm folgte den fallenden Körnern mit den Augen. Vor der violetten Sanduhr hüpfte Flimm plötzlich auf. Dort schwebten die funkelnden Körner aus der unteren Hälfte hinauf. Jori zeigte auf den aufsteigenden Strom, während der Sternenvogel ihn mit einer leuchtenden Spirale umkreiste.",
+  "question": "Welche Sanduhr läuft gegen die Schwerkraft: A Grün, B Blau, C Gold oder D Violett?",
+  "answer": "D, die violette Sanduhr!",
+  "after": "Nur ihr Sternenstaub steigt nach oben, während die drei anderen nach unten rieseln. Jori berührte das violette Sternzeichen. Flimm sprang jubelnd in die Luft, und der Sternenvogel zog einen goldenen Kreis um die richtige Lösung. Der violette Sternenstaub strömte aus der Sanduhr und formte einen durchsichtigen Mondspiral-Schlüssel. Jori hielt ihn vor ein halbmondförmiges Kristalltor. Das Tor öffnete sich, Flimm hüpfte hindurch, und der Sternenvogel flog voraus.",
+  "cliff": "Dahinter lag ein leuchtender Kometengarten. Vier Kometenpfeile in Rot, Blau, Gold und Grün standen nebeneinander. Rot, Blau und Gold zeigten zum hellen Mondtor. Nur der grüne Pfeil zeigte in die entgegengesetzte Richtung zu einem dunklen Bogen. Eine Tafel fragte: Welcher Kometenpfeil zeigt vom Mondtor weg?",
+  "riddle": {
+    "type": "identify_hourglass_against_gravity",
+    "question": "Welche Sanduhr läuft gegen die Schwerkraft: A Grün, B Blau, C Gold oder D Violett?",
+    "answer": "D – die violette Sanduhr",
+    "evidence_in_story": "In Grün, Blau und Gold fällt der Sternenstaub nach unten; nur in Violett steigt er aus der unteren in die obere Hälfte.",
+    "pause_seconds": 7
+  },
+  "clue_mode": "compare_star_sand_direction",
+  "clues": [
+    "A: Grün – Sternenstaub fällt nach unten",
+    "B: Blau – Sternenstaub fällt nach unten",
+    "C: Gold – Sternenstaub fällt nach unten",
+    "D: Violett – Sternenstaub steigt nach oben"
+  ],
+  "correct": 3,
+  "puzzle_visual": "Ein TikTok-sicheres Rätselschild zeigt vier farbige Sanduhren und alle Optionen vollständig zwischen x=60 und x=540 sowie unterhalb y=180; rechter Bedienbereich und untere Beschriftungszone bleiben frei.",
+  "continuity": "Setzt ohne Zeitsprung in der Mond-Sanduhr-Kammer aus Folge 059 ein.",
+  "voice": {
+    "provider": "Gemini TTS 3.8",
+    "model": "gemini-3.8-flash-lite-tts",
+    "speaker_id": "Sulafat"
+  },
+  "tts_status": "pending_verified_free_tier",
+  "scene_briefs": [
+    "Direkter Anschluss: Jori, Flimm und Sternenvogel stehen vor vier farbigen Sanduhren.",
+    "Jori und der Sternenvogel vergleichen Grün, Blau und Gold; der Sternenstaub fällt jeweils nach unten.",
+    "Nur in der violetten Sanduhr steigt der Sternenstaub sichtbar nach oben.",
+    "Rätselszene mit vier klaren Antworten und sichtbaren Bewegungsrichtungen.",
+    "Lösung: Violett läuft gegen die Schwerkraft; Flimm jubelt und der Sternenvogel kreist.",
+    "Der violette Sternenstaub wird zum Mondspiral-Schlüssel und öffnet ein Kristalltor.",
+    "Cliffhanger: vier Kometenpfeile; nur Grün zeigt vom hellen Mondtor weg."
+  ],
+  "visuals": [
+    {"path": "kids/jori-flimm/relaunch-v2/assets/episode-060-v1/scene-01.png", "scene": 1, "generated": true},
+    {"path": "kids/jori-flimm/relaunch-v2/assets/episode-060-v1/scene-02.png", "scene": 2, "generated": true},
+    {"path": "kids/jori-flimm/relaunch-v2/assets/episode-060-v1/scene-03.png", "scene": 3, "generated": true},
+    {"path": "kids/jori-flimm/relaunch-v2/assets/episode-060-v1/scene-04.png", "scene": 4, "generated": true},
+    {"path": "kids/jori-flimm/relaunch-v2/assets/episode-060-v1/scene-05.png", "scene": 5, "generated": true},
+    {"path": "kids/jori-flimm/relaunch-v2/assets/episode-060-v1/scene-06.png", "scene": 6, "generated": true},
+    {"path": "kids/jori-flimm/relaunch-v2/assets/episode-060-v1/scene-07.png", "scene": 7, "generated": true}
+  ],
+  "created_at": "2026-12-15T08:18:00+01:00",
+  "status": "STORY_READY_SEVEN_NEW_IMAGES_IMPORTED",
+  "previous_cliffhanger": "Oben wartete eine Mond-Sanduhr-Kammer. Vier Sanduhren in Grün, Blau, Gold und Violett standen nebeneinander. In Grün, Blau und Gold rieselte der Sternenstaub nach unten. Nur in der violetten Sanduhr stieg er nach oben. Eine Tafel fragte: Welche Sanduhr läuft gegen die Schwerkraft?",
+  "narration": "Oben in der Mond-Sanduhr-Kammer standen vier Sanduhren in Grün, Blau, Gold und Violett. In Grün, Blau und Gold rieselte der Sternenstaub nach unten. Nur in der violetten Sanduhr stieg er nach oben. Die Tafel fragte: Welche Sanduhr läuft gegen die Schwerkraft? [[SEGMENT]] Jori ging zuerst an der grünen, blauen und goldenen Sanduhr vorbei. Der Sternenvogel zog über jeder einen goldenen Lichtstrich von oben nach unten. Flimm folgte den fallenden Körnern mit den Augen. Vor der violetten Sanduhr hüpfte Flimm plötzlich auf. Dort schwebten die funkelnden Körner aus der unteren Hälfte hinauf. Jori zeigte auf den aufsteigenden Strom, während der Sternenvogel ihn mit einer leuchtenden Spirale umkreiste. [[SEGMENT]] Welche Sanduhr läuft gegen die Schwerkraft: A Grün, B Blau, C Gold oder D Violett? [[PAUSE:7]] D, die violette Sanduhr! Nur ihr Sternenstaub steigt nach oben, während die drei anderen nach unten rieseln. Jori berührte das violette Sternzeichen. Flimm sprang jubelnd in die Luft, und der Sternenvogel zog einen goldenen Kreis um die richtige Lösung. Der violette Sternenstaub strömte aus der Sanduhr und formte einen durchsichtigen Mondspiral-Schlüssel. Jori hielt ihn vor ein halbmondförmiges Kristalltor. Das Tor öffnete sich, Flimm hüpfte hindurch, und der Sternenvogel flog voraus. Dahinter lag ein leuchtender Kometengarten. Vier Kometenpfeile in Rot, Blau, Gold und Grün standen nebeneinander. Rot, Blau und Gold zeigten zum hellen Mondtor. Nur der grüne Pfeil zeigte in die entgegengesetzte Richtung zu einem dunklen Bogen. Eine Tafel fragte: Welcher Kometenpfeil zeigt vom Mondtor weg?",
+  "narration_tts": "Oben in der Mond-Sanduhr-Kammer standen vier Sanduhren in Grün, Blau, Gold und Violett. In Grün, Blau und Gold rieselte der Sternenstaub nach unten. Nur in der violetten Sanduhr stieg er nach oben. Die Tafel fragte: Welche Sanduhr läuft gegen die Schwerkraft? [[SEGMENT]] Jori ging zuerst an der grünen, blauen und goldenen Sanduhr vorbei. Der Sternenvogel zog über jeder einen goldenen Lichtstrich von oben nach unten. Flimm folgte den fallenden Körnern mit den Augen. Vor der violetten Sanduhr hüpfte Flimm plötzlich auf. Dort schwebten die funkelnden Körner aus der unteren Hälfte hinauf. Jori zeigte auf den aufsteigenden Strom, während der Sternenvogel ihn mit einer leuchtenden Spirale umkreiste. [[SEGMENT]] Welche Sanduhr läuft gegen die Schwerkraft: A Grün, B Blau, C Gold oder D Violett? [[PAUSE:7]] D, die violette Sanduhr! Nur ihr Sternenstaub steigt nach oben, während die drei anderen nach unten rieseln. Jori berührte das violette Sternzeichen. Flimm sprang jubelnd in die Luft, und der Sternenvogel zog einen goldenen Kreis um die richtige Lösung. Der violette Sternenstaub strömte aus der Sanduhr und formte einen durchsichtigen Mondspiral-Schlüssel. Jori hielt ihn vor ein halbmondförmiges Kristalltor. Das Tor öffnete sich, Flimm hüpfte hindurch, und der Sternenvogel flog voraus. Dahinter lag ein leuchtender Kometengarten. Vier Kometenpfeile in Rot, Blau, Gold und Grün standen nebeneinander. Rot, Blau und Gold zeigten zum hellen Mondtor. Nur der grüne Pfeil zeigte in die entgegengesetzte Richtung zu einem dunklen Bogen. Eine Tafel fragte: Welcher Kometenpfeil zeigt vom Mondtor weg?"
+}
