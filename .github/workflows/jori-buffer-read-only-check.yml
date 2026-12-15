@@ -137,3 +137,4 @@ jobs:
 # 2026-12-14 E059 post-release exact-once verification: confirm ID 6b1fa3a1409ff95798be04ad, scheduled at 2026-12-19 14:00 Europe/Berlin, and no duplicate.
 
 # 2026-12-15 E060 live precheck: verify current @jori.flimm queue, Folge 060 absence, and next free 14:00 Europe/Berlin slot.
+# 2026-12-15 E060 final live pre-release check after QC: confirm 2026-12-20 14:00 Europe/Berlin remains free and Folge 060 is absent.
