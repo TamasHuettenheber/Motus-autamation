@@ -1,0 +1,42 @@
+{
+  "items": [
+    {
+      "kind": "speech",
+      "text": "Oben in der Mond-Sanduhr-Kammer standen vier Sanduhren in Grün, Blau, Gold und Violett. In Grün, Blau und Gold rieselte der Sternenstaub nach unten. Nur in der violetten Sanduhr stieg er nach oben. Die Tafel fragte: Welche Sanduhr läuft gegen die Schwerkraft?",
+      "start": 0.0,
+      "end": 26.07,
+      "duration": 26.07
+    },
+    {
+      "kind": "speech",
+      "text": "Jori ging zuerst an der grünen, blauen und goldenen Sanduhr vorbei. Der Sternenvogel zog über jeder einen goldenen Lichtstrich von oben nach unten. Flimm folgte den fallenden Körnern mit den Augen. Vor der violetten Sanduhr hüpfte Flimm plötzlich auf. Dort schwebten die funkelnden Körner aus der unteren Hälfte hinauf. Jori zeigte auf den aufsteigenden Strom, während der Sternenvogel den Strom mit einer leuchtenden Spirale umkreiste.",
+      "start": 26.07,
+      "end": 59.01,
+      "duration": 32.94
+    },
+    {
+      "kind": "speech",
+      "text": "Welche Sanduhr läuft gegen die Schwerkraft: A Grün, B Blau, C Gold oder D Violett?",
+      "start": 59.01,
+      "end": 71.1,
+      "duration": 12.09
+    },
+    {
+      "kind": "pause",
+      "text": "",
+      "start": 71.1,
+      "end": 78.1,
+      "duration": 7.0
+    },
+    {
+      "kind": "speech",
+      "text": "D, die violette Sanduhr! Nur ihr Sternenstaub steigt nach oben, während die drei anderen nach unten rieseln. Jori berührte das violette Sternzeichen. Flimm sprang jubelnd in die Luft, und der Sternenvogel zog einen goldenen Kreis um die richtige Lösung. Der violette Sternenstaub strömte aus der Sanduhr und formte einen durchsichtigen Mondspiral-Schlüssel. Jori hielt den Schlüssel vor ein halbmondförmiges Kristalltor. Das Tor öffnete sich, Flimm hüpfte hindurch, und der Sternenvogel flog voraus. Dahinter lag ein leuchtender Kometengarten. Vier Kometenpfeile in Rot, Blau, Gold und Grün standen nebeneinander. Rot, Blau und Gold zeigten zum hellen Mondtor. Nur der grüne Pfeil zeigte in die entgegengesetzte Richtung zu einem dunklen Bogen. Eine Tafel fragte: Welcher Kometenpfeil zeigt vom Mondtor weg?",
+      "start": 78.1,
+      "end": 140.95,
+      "duration": 62.85
+    }
+  ],
+  "duration": 140.95,
+  "provider": "Gemini TTS 3.8",
+  "speaker_id": "Sulafat"
+}
