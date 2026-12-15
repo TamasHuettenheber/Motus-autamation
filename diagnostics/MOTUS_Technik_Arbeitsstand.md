@@ -2326,3 +2326,22 @@ Buffer-Original-Rendererlogs vom 14.12. 23:25–23:27Z: vier BUFFER_POST_SCHEDUL
 | 6b207adc8f61f5c2da3d3e25 | 2026-12-16T21:00:00.000Z | scheduled | nicht ausgewiesen | 49418266200 |
 
 D=15.12. #137 weiterhin abgeschlossen, vier eindeutige MP4-Blobs und vier scheduled-IDs im Originalsnapshot 14.12. 07:41:42Z, alle Sollzeiten noch zukünftig. Derselbe Snapshot liefert keinen nachträglichen Live-Nachweis der drei offenen Slots 14.12.; kein erneuter identischer lokaler API-Fehlversuch ohne neue Voraussetzung. Technisches AgentMail delta ab 14.12. 22:08Z count=0. Aktuelle START_HIER (Stand 14.12.) auf explizit identifizierter CH-WKST04 ID 39dff9c5-15b0-4fe3-81de-9ee4544d9eb4 gelesen, Library vom 15.11. historisch. Keine Workflow-, Post-, Aktivierungs- oder zentrale Änderung, keine Zusatzproduktion oder Kosten.
+
+
+### MOTUS – Veröffentlichungsnachweis 14.12. abgeschlossen – 15.12.2026
+Besitzer MOTUS-Technik; checked_at=2026-12-15T06:08:56+01:00 (Laufkontext); Buffer-Original checked_at_utc=2026-12-15T04:56:52.343639+00:00, Blob 22b72171a2deeb04aae06aaae0b0838ae5022553, regulärer Monitor https://github.com/TamasHuettenheber/Motus-autamation/actions/runs/49467028282 success, Job 152277872411 BUFFER_STATUS_COMMIT_OK. Drei zuvor offene Slots 14.12. 12:00/18:30/22:00 MEZ jetzt sent mit TikTok-Link; Verspätungen 4m22.951s / 3m21.796s / 4m35.098s. Vier Veröffentlichungen 14.12. belegt, kein Ausfall dieser Slots; keine Reparatur hierfür erforderlich. D/D+1: #137/#138 geschlossen, Originalkommentare und acht unterschiedliche MP4-Blobs positiver Größe geprüft; alle acht Sollzeiten im aktuellen Snapshot scheduled. Zwölf eindeutige Post-IDs und zwölf eindeutige Sollzeiten 14.–16.12. geprüft, keine Duplikate im Snapshot oder in der Issue-Suche (je ein Tagesauftrag). 05-Uhr-Nachholkontrolle: zeitgefilterte Actions-Liste ab 03:55 UTC enthält bisher nur Buffer-Monitor, separater Nachhol-Run noch nicht nachgewiesen; kein fehlender Tagesauftrag. Keine zusätzlichen Läufe. Ursache verspäteter Producer-Auslösung MOTUS-T-20261216-SCHED weiterhin offen. Nächste Voraussetzung: regulärer Nachholkontrolllauf und Monitor nach Sollzeit. AgentMail delta ab 02:08 UTC count=0. Aktuelle START_HIER Stand 14.12. auf explizit verifizierter CH-WKST04 gelesen; Library historisch. Keine Produktions-, Post-, Workflow-, Aktivierungs- oder zentrale Änderung, keine Kosten.
+
+| postId | dueAt UTC | status | sentAt UTC | externalLink |
+|---|---|---|---|---|
+| 6b1df61e2efac0defcecb242 | 2026-12-14T06:00:00.000Z | sent | 2026-12-14T06:10:37.811Z | https://tiktok.com/@motus614/video/7719035641232657703 |
+| 6b1df65074fb13340925b885 | 2026-12-14T11:00:00.000Z | sent | 2026-12-14T11:04:22.951Z | https://tiktok.com/@motus614/video/7719113458226171175 |
+| 6b1df63f4e5641fbcc949351 | 2026-12-14T17:30:00.000Z | sent | 2026-12-14T17:33:21.796Z | https://tiktok.com/@motus614/video/7719213961270349095 |
+| 6b1df6864e5641fbcc94a291 | 2026-12-14T21:00:00.000Z | sent | 2026-12-14T21:04:35.098Z | https://tiktok.com/@motus614/video/7719268345501060391 |
+| 6b1f81acbee0e9daae247df1 | 2026-12-15T06:00:00.000Z | scheduled | – | – |
+| 6b1f814e409ff95798b37724 | 2026-12-15T11:00:00.000Z | scheduled | – | – |
+| 6b1f81ae4e5641fbcc0705d6 | 2026-12-15T17:30:00.000Z | scheduled | – | – |
+| 6b1f81655764005428c01a8a | 2026-12-15T21:00:00.000Z | scheduled | – | – |
+| 6b207b3c8f61f5c2da3d4f75 | 2026-12-16T06:00:00.000Z | scheduled | – | – |
+| 6b207b20cc96372284383795 | 2026-12-16T11:00:00.000Z | scheduled | – | – |
+| 6b207b1bcc96372284383780 | 2026-12-16T17:30:00.000Z | scheduled | – | – |
+| 6b207adc8f61f5c2da3d3e25 | 2026-12-16T21:00:00.000Z | scheduled | – | – |
