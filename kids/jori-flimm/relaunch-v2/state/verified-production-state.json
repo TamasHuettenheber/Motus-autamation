@@ -1,27 +1,27 @@
 {
   "series": "Jori & Flimm",
   "branch": "feature/jori-flimm-neustart-folge001",
-  "updated_at": "2026-12-14T09:10:00+01:00",
-  "latest_fully_qc_episode": 59,
-  "latest_scheduled_episode": 59,
-  "next_episode_number": 60,
-  "latest_title": "Die Raute im pinken Spiegel",
-  "next_continuity_anchor": "Oben hinter der Wendeltreppe wartete eine Mond-Sanduhr-Kammer. Vier Sanduhren in Grün, Blau, Gold und Violett standen nebeneinander. In Grün, Blau und Gold rieselte der Sternenstaub nach unten. Nur in der violetten Sanduhr stieg er nach oben. Eine Tafel fragte: Welche Sanduhr läuft gegen die Schwerkraft?",
-  "video_path": "published/jori-flimm-2026-12-19-e059-v1.mp4",
+  "updated_at": "2026-12-15T08:44:00+01:00",
+  "latest_fully_qc_episode": 60,
+  "latest_scheduled_episode": 60,
+  "next_episode_number": 61,
+  "latest_title": "Die Sanduhr gegen die Schwerkraft",
+  "next_continuity_anchor": "Dahinter lag ein leuchtender Kometengarten. Vier Kometenpfeile in Rot, Blau, Gold und Grün standen nebeneinander. Rot, Blau und Gold zeigten zum hellen Mondtor. Nur der grüne Pfeil zeigte in die entgegengesetzte Richtung zu einem dunklen Bogen. Eine Tafel fragte: Welcher Kometenpfeil zeigt vom Mondtor weg?",
+  "video_path": "published/jori-flimm-2026-12-20-e060-v1.mp4",
   "buffer": {
-    "post_id": "6b1fa3a1409ff95798be04ad",
+    "post_id": "6b20ef7374ffe4dab4641caa",
     "status": "scheduled",
     "channel": "@jori.flimm",
     "channel_id": "6ad948ea778b240e2f839607",
-    "due_at": "2026-12-19T13:00:00.000Z",
-    "local_time": "2026-12-19T14:00:00+01:00"
+    "due_at": "2026-12-20T13:00:00.000Z",
+    "local_time": "2026-12-20T14:00:00+01:00"
   },
   "evidence": {
-    "queue_precheck_run_id": 49240478071,
-    "preview_run_id": 49238793012,
-    "final_qc_run_id": 49238793012,
-    "release_run_id": 49240845327,
-    "postcheck_run_id": 49241250994
+    "queue_precheck_run_id": 49489887515,
+    "preview_run_id": 49488312200,
+    "final_qc_run_id": 49488312200,
+    "release_run_id": 49490152369,
+    "postcheck_run_id": 49490474715
   },
   "holiday_reservations": {
     "christmas": {
