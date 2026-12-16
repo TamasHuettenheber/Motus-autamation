@@ -1,12 +1,6 @@
 {
   "uses": [
     {
-      "output_name": "motus-2026-11-22-1830",
-      "clip_id": "park-walk-8296235",
-      "source": "https://www.pexels.com/video/a-man-walking-around-the-park-8296235/",
-      "used_at_utc": "2026-11-20T22:54:29.513172+00:00"
-    },
-    {
       "output_name": "motus-2026-11-22-2200",
       "clip_id": "sunset-ocean-7975481",
       "source": "https://www.pexels.com/video/vertical-video-of-sunset-7975481/",
@@ -599,6 +593,12 @@
       "clip_id": "man-thinking-8448889",
       "source": "https://www.pexels.com/video/man-thinking-and-writing-8448889/",
       "used_at_utc": "2026-12-14T23:26:08.829426+00:00"
+    },
+    {
+      "output_name": "motus-2026-12-17-2200",
+      "clip_id": "work-laptop-8479274",
+      "source": "https://www.pexels.com/video/man-using-laptop-at-work-8479274/",
+      "used_at_utc": "2026-12-16T07:52:43.930374+00:00"
     }
   ]
 }
