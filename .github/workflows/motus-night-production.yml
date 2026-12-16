@@ -130,6 +130,8 @@ jobs:
           # Narrow scenario signatures: synonyms count only when the concrete conflict
           # and action occur together; broad psychological motifs alone do not count.
           semantic_patterns = {
+              "eigener_massstab_statt_erfolgsvergleich": (r"\b(?:vergleich\w*|erfolg\w*)\b", r"\b(?:zurückgeblieben|weniger\s+erfolgreich|fremd\w*\s+ergebn\w*)\b", r"\b(?:eigene\w*\s+maßst[aä]b\w*|früheren\s+stand|eigen\w*\s+fortschritt)\b"),
+              "termin_zusage_frueh_korrigieren": (r"\b(?:termin\w*|zusage\w*)\b", r"\b(?:nicht\s+einhalten|nicht\s+schaff\w*|nicht\s+halten)\b", r"\b(?:frühzeitig|rechtzeitig)\b", r"\b(?:meld\w*|bescheid|vorschlag)\b"),
               "persoenlichen_streit_versachlichen": (r"\b(?:diskussion|gespräch|streit)\b", r"\bpersönlich\w*\b", r"\b(?:sachthema|sachlich\w*|fakten|gemeinsam\w*\s+ziel)\b", r"\b(?:benenn\w*|kehr\w*|lenk\w*|trenn\w*)\b"),
               "abendessen_arbeitsmodus_wiedereinstieg": (r"\babendessen\b", r"\b(?:arbeit|arbeitsmodus|beruf\w*|büro|buero)\b", r"\bwiedereinstiegspunkt\b", r"\b(?:notier\w*|schreib\w*|aufzeichn\w*)\b"),
               "handypause_wartezeit": (r"\b(?:haltestelle\w*|wart\w*|wartezeit)\b", r"\b(?:handy|telefon|display|bildschirm)\b", r"\b(?:lass\s+(?:das|dein)\s+(?:display|handy|telefon|bildschirm)\s+(?:heute\s+|bewusst\s+)?aus|lass\s+(?:es|das gerät|das handy|dein handy|das telefon|dein telefon)\s+[^.!?]{0,80}in\s+(?:der|deiner)\s+(?:mantel|jacken)?tasche|bildschirm\s+bewusst\s+nicht\s+einschalt\w*)\b"),
@@ -151,7 +153,7 @@ jobs:
                       if all(re.search(pattern,value) for pattern in patterns)}
           prior_scenarios=[scenario_keys(text) for text in past_editorial_texts]
           def scenario_cooldown(key):
-              return 14 if key in {"einladung_freiraum","gute_begegnung_abends_wuerdigen","frage_trotz_angst_stellen","handypause_wartezeit","unbequeme_aufrichtigkeit_fair_pruefen","gemeinsamen_fehler_offenlegen","persoenlichen_streit_versachlichen","abendessen_arbeitsmodus_wiedereinstieg"} else 7
+              return 14 if key in {"eigener_massstab_statt_erfolgsvergleich","termin_zusage_frueh_korrigieren","einladung_freiraum","gute_begegnung_abends_wuerdigen","frage_trotz_angst_stellen","handypause_wartezeit","unbequeme_aufrichtigkeit_fair_pruefen","gemeinsamen_fehler_offenlegen","persoenlichen_streit_versachlichen","abendessen_arbeitsmodus_wiedereinstieg"} else 7
           recent_scenarios={key for keys,age in zip(prior_scenarios,past_editorial_ages)
                             for key in keys if age<=scenario_cooldown(key)}
           def recent_hook_matches(card):
