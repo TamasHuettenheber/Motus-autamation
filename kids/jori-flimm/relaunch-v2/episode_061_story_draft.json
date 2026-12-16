@@ -1,0 +1,87 @@
+{
+  "series": "Jori & Flimm",
+  "season": "Neustart",
+  "episode_number": 61,
+  "series_version": "relaunch-v2",
+  "title": "Der grüne Pfeil zum Schattenbogen",
+  "hook": "Im leuchtenden Kometengarten standen vier Kometenpfeile in Rot, Blau, Gold und Grün. Rot, Blau und Gold zeigten zum hellen Mondtor. Nur der grüne Pfeil zeigte in die entgegengesetzte Richtung zum dunklen Schattenbogen. Die Tafel fragte: Welcher Kometenpfeil zeigt vom Mondtor weg?",
+  "story": "Jori stellte sich neben das helle Mondtor und verglich die Pfeilspitzen. Der Sternenvogel flog jede Leuchtspur vom Schweif bis zur Spitze ab. Rot, Blau und Gold endeten an den Stufen des Mondtors. Flimm hüpfte neugierig auf die grüne Spur. Sie führte quer durch den Kometengarten und direkt zum dunklen Schattenbogen. Dort blieb Flimm stehen und winkte Jori mit beiden Pfoten. Jori zeigte auf die grüne Pfeilspitze, während der Sternenvogel darüber einen goldenen Kreis zog.",
+  "question": "Welcher Kometenpfeil zeigt vom Mondtor weg: A Rot, B Blau, C Gold oder D Grün?",
+  "answer": "D, der grüne Kometenpfeil!",
+  "after": "Seine Spitze zeigt zum Schattenbogen, während Rot, Blau und Gold zum Mondtor weisen. Jori berührte das grüne Kometenzeichen. Flimm sprang jubelnd auf die Leuchtspur, und der Sternenvogel ließ goldene Funken darüber regnen. Der grüne Pfeil löste sich vom Sockel und wurde zu einer schmalen Brücke aus smaragdgrünen Sternen. Jori ging hinüber, Flimm hüpfte neben ihr, und der Sternenvogel flog durch den Schattenbogen voraus.",
+  "cliff": "Hinter dem Bogen lag eine stille Echoterrasse. Vier Bodenplatten leuchteten nacheinander: Mond, Stern, Mond, Stern. Dahinter wartete eine fünfte leere Platte. Daneben schwebten vier Zeichen: Mond, Wolke, Spirale und Sonne. Eine Tafel fragte: Welches Zeichen setzt das Muster fort?",
+  "riddle": {
+    "type": "identify_comet_arrow_away_from_moon_gate",
+    "question": "Welcher Kometenpfeil zeigt vom Mondtor weg: A Rot, B Blau, C Gold oder D Grün?",
+    "answer": "D – der grüne Kometenpfeil",
+    "evidence_in_story": "Rot, Blau und Gold enden am hellen Mondtor; nur Grün führt in die Gegenrichtung zum dunklen Schattenbogen.",
+    "pause_seconds": 7
+  },
+  "clue_mode": "compare_arrowhead_direction",
+  "clues": [
+    "A: Rot – zeigt zum Mondtor",
+    "B: Blau – zeigt zum Mondtor",
+    "C: Gold – zeigt zum Mondtor",
+    "D: Grün – zeigt zum Schattenbogen"
+  ],
+  "correct": 3,
+  "puzzle_visual": "Ein TikTok-sicheres Rätselschild zeigt vier farbige Kometenpfeile und alle Optionen vollständig zwischen x=60 und x=540 sowie unterhalb y=180; rechter Bedienbereich und untere Beschriftungszone bleiben frei.",
+  "continuity": "Setzt ohne Zeitsprung im Kometengarten aus Folge 060 ein.",
+  "voice": {
+    "provider": "Gemini TTS 3.8",
+    "model": "gemini-3.8-flash-lite-tts",
+    "speaker_id": "Sulafat"
+  },
+  "tts_status": "pending_verified_free_tier",
+  "scene_briefs": [
+    "Direkter Anschluss: Jori, Flimm und Sternenvogel stehen vor vier farbigen Kometenpfeilen zwischen Mondtor und Schattenbogen.",
+    "Jori und der Sternenvogel verfolgen Rot, Blau und Gold bis zum hellen Mondtor.",
+    "Flimm folgt dem grünen Pfeil in die Gegenrichtung bis zum dunklen Schattenbogen.",
+    "Rätselszene mit vier klaren Antworten und sichtbaren Pfeilrichtungen.",
+    "Lösung: Grün zeigt vom Mondtor weg; Flimm jubelt und der Sternenvogel kreist.",
+    "Der grüne Pfeil wird zur smaragdgrünen Sternenbrücke durch den Schattenbogen.",
+    "Cliffhanger: Mond-Stern-Mond-Stern auf der Echoterrasse; das fünfte Zeichen fehlt."
+  ],
+  "visuals": [
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-061-v1/scene-01.png",
+      "scene": 1,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-061-v1/scene-02.png",
+      "scene": 2,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-061-v1/scene-03.png",
+      "scene": 3,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-061-v1/scene-04.png",
+      "scene": 4,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-061-v1/scene-05.png",
+      "scene": 5,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-061-v1/scene-06.png",
+      "scene": 6,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-061-v1/scene-07.png",
+      "scene": 7,
+      "generated": true
+    }
+  ],
+  "created_at": "2026-12-16T08:13:00+01:00",
+  "status": "STORY_READY_SEVEN_NEW_IMAGES_IMPORTED",
+  "previous_cliffhanger": "Dahinter lag ein leuchtender Kometengarten. Vier Kometenpfeile in Rot, Blau, Gold und Grün standen nebeneinander. Rot, Blau und Gold zeigten zum hellen Mondtor. Nur der grüne Pfeil zeigte in die entgegengesetzte Richtung zu einem dunklen Bogen. Eine Tafel fragte: Welcher Kometenpfeil zeigt vom Mondtor weg?",
+  "narration": "Im leuchtenden Kometengarten standen vier Kometenpfeile in Rot, Blau, Gold und Grün. Rot, Blau und Gold zeigten zum hellen Mondtor. Nur der grüne Pfeil zeigte in die entgegengesetzte Richtung zum dunklen Schattenbogen. Die Tafel fragte: Welcher Kometenpfeil zeigt vom Mondtor weg? [[SEGMENT]] Jori stellte sich neben das helle Mondtor und verglich die Pfeilspitzen. Der Sternenvogel flog jede Leuchtspur vom Schweif bis zur Spitze ab. Rot, Blau und Gold endeten an den Stufen des Mondtors. Flimm hüpfte neugierig auf die grüne Spur. Sie führte quer durch den Kometengarten und direkt zum dunklen Schattenbogen. Dort blieb Flimm stehen und winkte Jori mit beiden Pfoten. Jori zeigte auf die grüne Pfeilspitze, während der Sternenvogel darüber einen goldenen Kreis zog. [[SEGMENT]] Welcher Kometenpfeil zeigt vom Mondtor weg: A Rot, B Blau, C Gold oder D Grün? [[PAUSE:7]] D, der grüne Kometenpfeil! Seine Spitze zeigt zum Schattenbogen, während Rot, Blau und Gold zum Mondtor weisen. Jori berührte das grüne Kometenzeichen. Flimm sprang jubelnd auf die Leuchtspur, und der Sternenvogel ließ goldene Funken darüber regnen. Der grüne Pfeil löste sich vom Sockel und wurde zu einer schmalen Brücke aus smaragdgrünen Sternen. Jori ging hinüber, Flimm hüpfte neben ihr, und der Sternenvogel flog durch den Schattenbogen voraus. Hinter dem Bogen lag eine stille Echoterrasse. Vier Bodenplatten leuchteten nacheinander: Mond, Stern, Mond, Stern. Dahinter wartete eine fünfte leere Platte. Daneben schwebten vier Zeichen: Mond, Wolke, Spirale und Sonne. Eine Tafel fragte: Welches Zeichen setzt das Muster fort?",
+  "narration_tts": "Im leuchtenden Kometengarten standen vier Kometenpfeile in Rot, Blau, Gold und Grün. Rot, Blau und Gold zeigten zum hellen Mondtor. Nur der grüne Pfeil zeigte in die entgegengesetzte Richtung zum dunklen Schattenbogen. Die Tafel fragte: Welcher Kometenpfeil zeigt vom Mondtor weg? [[SEGMENT]] Jori stellte sich neben das helle Mondtor und verglich die Pfeilspitzen. Der Sternenvogel flog jede Leuchtspur vom Schweif bis zur Spitze ab. Rot, Blau und Gold endeten an den Stufen des Mondtors. Flimm hüpfte neugierig auf die grüne Spur. Sie führte quer durch den Kometengarten und direkt zum dunklen Schattenbogen. Dort blieb Flimm stehen und winkte Jori mit beiden Pfoten. Jori zeigte auf die grüne Pfeilspitze, während der Sternenvogel darüber einen goldenen Kreis zog. [[SEGMENT]] Welcher Kometenpfeil zeigt vom Mondtor weg: A Rot, B Blau, C Gold oder D Grün? [[PAUSE:7]] D, der grüne Kometenpfeil! Seine Spitze zeigt zum Schattenbogen, während Rot, Blau und Gold zum Mondtor weisen. Jori berührte das grüne Kometenzeichen. Flimm sprang jubelnd auf die Leuchtspur, und der Sternenvogel ließ goldene Funken darüber regnen. Der grüne Pfeil löste sich vom Sockel und wurde zu einer schmalen Brücke aus smaragdgrünen Sternen. Jori ging hinüber, Flimm hüpfte neben ihr, und der Sternenvogel flog durch den Schattenbogen voraus. Hinter dem Bogen lag eine stille Echoterrasse. Vier Bodenplatten leuchteten nacheinander: Mond, Stern, Mond, Stern. Dahinter wartete eine fünfte leere Platte. Daneben schwebten vier Zeichen: Mond, Wolke, Spirale und Sonne. Eine Tafel fragte: Welches Zeichen setzt das Muster fort?"
+}
