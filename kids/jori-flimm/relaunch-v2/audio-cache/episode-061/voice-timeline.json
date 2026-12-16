@@ -1,0 +1,42 @@
+{
+  "items": [
+    {
+      "kind": "speech",
+      "text": "Im leuchtenden Kometengarten standen vier Kometenpfeile in Rot, Blau, Gold und Grün. Rot, Blau und Gold zeigten zum hellen Mondtor. Nur der grüne Pfeil zeigte in die entgegengesetzte Richtung zum dunklen Schattenbogen. Die Tafel fragte: Welcher Kometenpfeil zeigt vom Mondtor weg?",
+      "start": 0.0,
+      "end": 29.47,
+      "duration": 29.47
+    },
+    {
+      "kind": "speech",
+      "text": "Jori stellte sich neben das helle Mondtor und verglich die Pfeilspitzen. Der Sternenvogel flog jede Leuchtspur vom Schweif bis zur Spitze ab. Rot, Blau und Gold endeten an den Stufen des Mondtors. Flimm hüpfte neugierig auf die grüne Spur. Sie führte quer durch den Kometengarten und direkt zum dunklen Schattenbogen. Dort blieb Flimm stehen und winkte Jori mit beiden Pfoten. Jori zeigte auf die grüne Pfeilspitze, während der Sternenvogel darüber einen goldenen Kreis zog.",
+      "start": 29.47,
+      "end": 66.41,
+      "duration": 36.94
+    },
+    {
+      "kind": "speech",
+      "text": "Welcher Kometenpfeil zeigt vom Mondtor weg: A Rot, B Blau, C Gold oder D Grün?",
+      "start": 66.41,
+      "end": 78.1,
+      "duration": 11.69
+    },
+    {
+      "kind": "pause",
+      "text": "",
+      "start": 78.1,
+      "end": 85.1,
+      "duration": 7.0
+    },
+    {
+      "kind": "speech",
+      "text": "D, der grüne Kometenpfeil! Seine Spitze zeigt zum Schattenbogen, während Rot, Blau und Gold zum Mondtor weisen. Jori berührte das grüne Kometenzeichen. Flimm sprang jubelnd auf die Leuchtspur, und der Sternenvogel ließ goldene Funken darüber regnen. Der grüne Pfeil löste sich vom Sockel und wurde zu einer schmalen Brücke aus smaragdgrünen Sternen. Jori ging hinüber, Flimm hüpfte neben ihr, und der Sternenvogel flog durch den Schattenbogen voraus. Hinter dem Bogen lag eine stille Echoterrasse. Vier Bodenplatten leuchteten nacheinander: Mond, Stern, Mond, Stern. Dahinter wartete eine fünfte leere Platte. Daneben schwebten vier Zeichen: Mond, Wolke, Spirale und Sonne. Eine Tafel fragte: Welches Zeichen setzt das Muster fort?",
+      "start": 85.1,
+      "end": 149.0,
+      "duration": 63.9
+    }
+  ],
+  "duration": 149.0,
+  "provider": "Gemini TTS 3.8",
+  "speaker_id": "Sulafat"
+}
