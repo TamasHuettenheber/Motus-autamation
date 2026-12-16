@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-15T04:56:52.343639+00:00",
+  "checked_at_utc": "2026-12-16T01:01:20.983700+00:00",
   "organization": {
     "id": "6ab500dfc949088b0ba1e58f",
     "name": "My organization"
@@ -73,60 +73,60 @@
     {
       "id": "6b1f81655764005428c01a8a",
       "text": "Ein Gespräch beschäftigt dich und du findest noch keine klare Antwort. Erlaube dir, die Frage vorerst offen zu lassen. Erkenntnis braucht manchmal Abstand. Ungewissheit verlangt nicht immer sofort Antworten. Wie würdest du darauf reagieren? Schreib deine Erfahrung in die Kommentare.\n\n#motus #kommunikation #alltagspsychologie #selbstentwicklung #mentaleklarheit\n\nMusik: Tanner Helland – The Journey (Kroc's Theme) (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-15T21:00:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-15T21:04:06.562Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7719639309657165089",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-15-2200.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b1f81655764005428c01a8a_video.mp4"
         }
       ]
     },
     {
       "id": "6b1f81ae4e5641fbcc0705d6",
       "text": "Beim gemeinsamen Essen streitet ihr über eine Kleinigkeit und niemand will nachgeben. Frag dich, ob Rechtbehalten wichtiger ist als die Verbindung zum anderen. Nicht jeder Streit braucht einen Sieger. Suche nach dem eigentlichen Anliegen, statt den letzten Satz oder den Sieg im Gespräch zu erzwingen. Oft bringt schon eine ruhige Rückfrage mehr als der Versuch, sich im Streit sofort durchzusetzen. Für weitere alltagstaugliche Gedanken über innere Stärke: Folge MOTUS.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Home (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-15T17:30:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-15T17:33:57.312Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7719584901460282657",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-15-1830.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b1f81ae4e5641fbcc0705d6_video.mp4"
         }
       ]
     },
     {
       "id": "6b1f814e409ff95798b37724",
       "text": "Eine neue Kollegin fragt dich zum dritten Mal nach demselben Arbeitsschritt. Zeig ihr den Ablauf und lass sie ihn anschließend selbst erklären. So erkennst du, welche Information noch fehlt. Teile diesen Gedanken mit jemandem, der das gerade braucht.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Crossroads (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-15T11:00:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-15T11:05:02.068Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7719484677714660641",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-15-1200.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b1f814e409ff95798b37724_video.mp4"
         }
       ]
     },
     {
       "id": "6b1f81acbee0e9daae247df1",
       "text": "Deine Idee liegt seit Wochen unberührt im Notizbuch, weil du jedes Detail perfektionieren willst, bevor es jemand sieht. Dieses Warten auf den perfekten Moment ist in Wahrheit nur die Angst vor echter Resonanz. Zeig einer vertrauten Person heute ganz ungeschützt deinen ersten Entwurf, statt weiter im stillen Kämmerlein zu feilen. Echte Rückmeldung bringt dich sofort weiter, weil echte Perspektiven blinde Flecken sprengen. Speicher diesen Gedanken direkt ab, wenn du deinen ersten Schritt heute noch gehst.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Daybreak (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-15T06:00:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-15T06:02:55.161Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7719406825304591649",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-15-0700.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b1f81acbee0e9daae247df1_video.mp4"
         }
       ]
     },
