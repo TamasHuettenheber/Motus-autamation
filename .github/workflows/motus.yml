@@ -240,7 +240,7 @@ jobs:
                                     and re.search(r'\bbenenne\b[^.!?]{0,80}\bverantwortung\s+uebernommen\b',text) is not None)
           # #124: choosing leisure for pleasure is not a productive-work scene.
           evening_leisure_scene=(output.endswith('-2200')
-                                 and re.search(r'(?<![a-z])(?:freizeit|freie zeit|freie minute[n]?|freier abend)(?![a-z])',text) is not None
+                                 and re.search(r'(?<![a-z])(?:freizeit|freie zeit|freie minute[n]?|freier abend|abend gehoert dir)(?![a-z])',text) is not None
                                  and re.search(r'(?<![a-z])(?:freude|geniess\w*|erholung|leistungsdruck)(?![a-z])',text) is not None)
           # #132: depict the recommended screen-free waiting, not the phone use being avoided.
           screen_free_wait=(output.endswith('-0700')
