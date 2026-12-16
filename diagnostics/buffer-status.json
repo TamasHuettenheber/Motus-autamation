@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-16T12:15:30.408434+00:00",
+  "checked_at_utc": "2026-12-16T21:39:07.442901+00:00",
   "organization": {
     "id": "6ab500dfc949088b0ba1e58f",
     "name": "My organization"
@@ -73,30 +73,30 @@
     {
       "id": "6b207adc8f61f5c2da3d3e25",
       "text": "Du vergleichst dich mit jemandem und fühlst dich plötzlich weniger erfolgreich. Erinnere dich daran, was dir selbst wichtig ist. Zufriedenheit braucht eigene Maßstäbe. Ein Vergleich zeigt meist nur sichtbare Ergebnisse, nicht den Weg dorthin. Frage dich lieber, was sich bei dir selbst verändert hat und welchen Fortschritt du wirklich anstrebst. Was bei anderen sichtbar wird, erzählt wenig über deren Startbedingungen, Herausforderungen und persönliche Prioritäten. Wenn du das wiedererkennst, speichere dir diesen Beitrag.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Lost Islands (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-16T21:00:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-16T21:04:25.186Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7720010309712252199",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-16-2200.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b207adc8f61f5c2da3d3e25_video.mp4"
         }
       ]
     },
     {
       "id": "6b207b1bcc96372284383780",
       "text": "Ein Mensch in deiner Nähe redet sich selbst ständig klein und du weißt nicht, was du sagen sollst. Nenne eine konkrete Stärke, die du an ihm beobachtet hast. Ehrliche Ermutigung wirkt stärker als pauschaler Trost. Welche Stärke hast du heute bei jemandem bemerkt?\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Remember (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-16T17:30:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-16T17:34:14.053Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7719956046051052833",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-16-1830.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b207b1bcc96372284383780_video.mp4"
         }
       ]
     },
