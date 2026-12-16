@@ -1,7 +1,7 @@
 {
   "episode_number": 61,
   "title": "Der grüne Pfeil zum Schattenbogen",
-  "status": "READY_FOR_BUFFER",
+  "status": "SCHEDULED",
   "publication_state": "planned_not_published",
   "user_approved_for_publication": true,
   "approval_date": "2026-12-16",
@@ -37,5 +37,14 @@
   "workstation_status_at_visual_qc": "No device action required; visual QC used the downloaded GitHub Actions artifact",
   "buffer_local_time": "2026-12-21T14:00:00+01:00",
   "queue_precheck_commit": "85b8437cecb92b8d9efb63df13f4ba17be71246e",
-  "queue_precheck_result": "@jori.flimm verified; E061 absent; 2026-12-21T13:00:00.000Z free"
+  "queue_precheck_result": "@jori.flimm verified; E061 absent; 2026-12-21T13:00:00.000Z free",
+  "buffer_post_id": "6b223f991fc102fba870f9d7",
+  "buffer_status": "scheduled",
+  "buffer_channel_id": "6ad948ea778b240e2f839607",
+  "buffer_due_at": "2026-12-21T13:00:00.000Z",
+  "buffer_release_run_id": 49745131771,
+  "buffer_external_link": null,
+  "buffer_postcheck_run_id": 49745497517,
+  "buffer_postcheck_verified_exactly_once": true,
+  "scheduler_release_commit": "4cdbb3a06897e0698099f295a67b3498e10e87e5"
 }

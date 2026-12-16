@@ -1,27 +1,27 @@
 {
   "series": "Jori & Flimm",
   "branch": "feature/jori-flimm-neustart-folge001",
-  "updated_at": "2026-12-15T08:44:00+01:00",
-  "latest_fully_qc_episode": 60,
-  "latest_scheduled_episode": 60,
-  "next_episode_number": 61,
-  "latest_title": "Die Sanduhr gegen die Schwerkraft",
-  "next_continuity_anchor": "Dahinter lag ein leuchtender Kometengarten. Vier Kometenpfeile in Rot, Blau, Gold und Grün standen nebeneinander. Rot, Blau und Gold zeigten zum hellen Mondtor. Nur der grüne Pfeil zeigte in die entgegengesetzte Richtung zu einem dunklen Bogen. Eine Tafel fragte: Welcher Kometenpfeil zeigt vom Mondtor weg?",
-  "video_path": "published/jori-flimm-2026-12-20-e060-v1.mp4",
+  "updated_at": "2026-12-16T08:38:00+01:00",
+  "latest_fully_qc_episode": 61,
+  "latest_scheduled_episode": 61,
+  "next_episode_number": 62,
+  "latest_title": "Der grüne Pfeil zum Schattenbogen",
+  "next_continuity_anchor": "Hinter dem Bogen lag eine stille Echoterrasse. Vier Bodenplatten leuchteten nacheinander: Mond, Stern, Mond, Stern. Dahinter wartete eine fünfte leere Platte. Daneben schwebten vier Zeichen: Mond, Wolke, Spirale und Sonne. Eine Tafel fragte: Welches Zeichen setzt das Muster fort?",
+  "video_path": "published/jori-flimm-2026-12-21-e061-v1.mp4",
   "buffer": {
-    "post_id": "6b20ef7374ffe4dab4641caa",
+    "post_id": "6b223f991fc102fba870f9d7",
     "status": "scheduled",
     "channel": "@jori.flimm",
     "channel_id": "6ad948ea778b240e2f839607",
-    "due_at": "2026-12-20T13:00:00.000Z",
-    "local_time": "2026-12-20T14:00:00+01:00"
+    "due_at": "2026-12-21T13:00:00.000Z",
+    "local_time": "2026-12-21T14:00:00+01:00"
   },
   "evidence": {
-    "queue_precheck_run_id": 49489887515,
-    "preview_run_id": 49488312200,
-    "final_qc_run_id": 49488312200,
-    "release_run_id": 49490152369,
-    "postcheck_run_id": 49490474715
+    "queue_precheck_run_id": 49741271166,
+    "preview_run_id": 49743511297,
+    "final_qc_run_id": 49743511297,
+    "release_run_id": 49745131771,
+    "postcheck_run_id": 49745497517
   },
   "holiday_reservations": {
     "christmas": {
