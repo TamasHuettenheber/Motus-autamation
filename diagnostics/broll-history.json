@@ -1,12 +1,6 @@
 {
   "uses": [
     {
-      "output_name": "motus-2026-11-22-0700",
-      "clip_id": "forest-walk-5838469",
-      "source": "https://www.pexels.com/video/vertical-video-of-a-woman-walking-through-the-woods-5838469/",
-      "used_at_utc": "2026-11-20T22:54:48.901000+00:00"
-    },
-    {
       "output_name": "motus-2026-11-22-1200",
       "clip_id": "desk-thinking-5704904",
       "source": "https://www.pexels.com/video/woman-working-on-the-desk-5704904/",
@@ -599,6 +593,12 @@
       "clip_id": "work-laptop-8479274",
       "source": "https://www.pexels.com/video/man-using-laptop-at-work-8479274/",
       "used_at_utc": "2026-12-16T07:52:51.850734+00:00"
+    },
+    {
+      "output_name": "motus-2026-12-17-1830",
+      "clip_id": "night-city-13658220",
+      "source": "https://www.pexels.com/video/people-walking-in-city-at-night-13658220/",
+      "used_at_utc": "2026-12-16T07:53:03.623556+00:00"
     }
   ]
 }
