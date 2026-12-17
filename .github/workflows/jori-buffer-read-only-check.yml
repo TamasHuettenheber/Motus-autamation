@@ -144,3 +144,6 @@ jobs:
 # 2026-12-16 E061 exact-once post-release verification: confirm one scheduled post at 2026-12-21 14:00 Europe/Berlin.
 
 # 2026-12-17 E062 live pre-production check: confirm E061 remains exact-once and 2026-12-22 14:00 Europe/Berlin is free.
+
+# 2026-12-17 E062 exact-once post-release verification: confirm ID 6b238fdd9e2b71323a22b6b2 at 2026-12-22 14:00 Europe/Berlin and no duplicate.
+
