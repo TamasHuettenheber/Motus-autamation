@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-17T02:14:52.427557+00:00",
+  "checked_at_utc": "2026-12-17T09:37:44.303787+00:00",
   "organization": {
     "id": "6ab500dfc949088b0ba1e58f",
     "name": "My organization"
@@ -118,15 +118,15 @@
     {
       "id": "6b2243ea74f9ee3c522a2412",
       "text": "Du siehst den Erfolg eines anderen und fühlst dich plötzlich zurückgeblieben. Vergleiche deinen Fortschritt mit deinem früheren Stand, nicht mit fremden Ergebnissen. Frage dich lieber, was sich bei dir selbst verändert hat und welchen Fortschritt du wirklich anstrebst. Was bei anderen sichtbar wird, erzählt wenig über deren Startbedingungen, Herausforderungen und persönliche Prioritäten. Dein Maßstab darf dein eigener sein. Folge MOTUS, wenn du bewusste Entscheidungen im Alltag stärken willst.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – From Here (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-17T06:00:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-17T06:03:01.833Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7720149126926617895",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-17-0700.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b2243ea74f9ee3c522a2412_video.mp4"
         }
       ]
     },
