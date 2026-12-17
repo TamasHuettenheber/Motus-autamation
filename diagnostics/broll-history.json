@@ -1,12 +1,6 @@
 {
   "uses": [
     {
-      "output_name": "motus-2026-11-24-2200",
-      "clip_id": "journal-7260657",
-      "source": "https://www.pexels.com/video/a-woman-writing-on-a-journal-7260657/",
-      "used_at_utc": "2026-11-22T22:13:45.700695+00:00"
-    },
-    {
       "output_name": "motus-2026-11-24-0700",
       "clip_id": "morning-writing-8085706",
       "source": "https://www.pexels.com/video/a-person-writing-in-a-notebook-8085706/",
@@ -599,6 +593,12 @@
       "clip_id": "rain-window-32661246",
       "source": "https://www.pexels.com/video/rainy-window-view-with-drops-on-glass-32661246/",
       "used_at_utc": "2026-12-17T22:39:40.032594+00:00"
+    },
+    {
+      "output_name": "motus-2026-12-19-1830",
+      "clip_id": "friends-cafe-talk-5359021",
+      "source": "https://www.pexels.com/video/man-at-a-coffee-bar-talking-to-his-friend-5359021/",
+      "used_at_utc": "2026-12-17T22:39:50.223793+00:00"
     }
   ]
 }
