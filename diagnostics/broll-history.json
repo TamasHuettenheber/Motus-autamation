@@ -1,12 +1,6 @@
 {
   "uses": [
     {
-      "output_name": "motus-2026-11-24-1200",
-      "clip_id": "work-laptop-8479274",
-      "source": "https://www.pexels.com/video/man-using-laptop-at-work-8479274/",
-      "used_at_utc": "2026-11-22T22:13:29.306850+00:00"
-    },
-    {
       "output_name": "motus-2026-11-24-1830",
       "clip_id": "night-city-13658220",
       "source": "https://www.pexels.com/video/people-walking-in-city-at-night-13658220/",
@@ -599,6 +593,12 @@
       "clip_id": "sunset-ocean-7975481",
       "source": "https://www.pexels.com/video/vertical-video-of-sunset-7975481/",
       "used_at_utc": "2026-12-17T00:43:55.910641+00:00"
+    },
+    {
+      "output_name": "motus-2026-12-19-1200",
+      "clip_id": "planner-writing-7744197",
+      "source": "https://www.pexels.com/video/woman-writing-on-a-notebook-at-the-office-7744197/",
+      "used_at_utc": "2026-12-17T22:39:32.483624+00:00"
     }
   ]
 }
