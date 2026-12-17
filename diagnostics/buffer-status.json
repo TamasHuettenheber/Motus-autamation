@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-17T16:27:12.938712+00:00",
+  "checked_at_utc": "2026-12-17T21:07:29.103817+00:00",
   "organization": {
     "id": "6ab500dfc949088b0ba1e58f",
     "name": "My organization"
@@ -73,30 +73,30 @@
     {
       "id": "6b22437b2a113b8d9fccd0d2",
       "text": "Der Abend gehört dir und sofort meldet sich der Drang, die verbleibende Zeit noch maximal produktiv für irgendeinen nützlichen Zweck zu nutzen. Lass diesen Leistungsdruck einfach los und greife stattdessen zu einem Buch oder höre entspannte Musik. Das gibt dir Kraft. Teile diesen Gedanken.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Fate (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-17T21:00:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-17T21:04:50.059Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7720381453845941543",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-17-2200.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b22437b2a113b8d9fccd0d2_video.mp4"
         }
       ]
     },
     {
       "id": "6b22438074f9ee3c522a097f",
       "text": "Eine Einladung freut dich, doch du brauchst heute auch Zeit für dich. Antworte freundlich und klar. Nähe muss nicht bedeuten, jederzeit verfügbar zu sein. Eine freundliche Grenze schützt Zeit und Vertrauen zugleich. Wer die eigenen Möglichkeiten ehrlich ausspricht, verspricht weniger, hält dafür aber mehr ein. Du darfst freundlich bleiben und trotzdem deutlich sagen, was du leisten kannst und was nicht. Speichere den Impuls, falls du ihn später brauchst.\n\n#motus #beziehungen #selbstrespekt #alltagspsychologie #selbstentwicklung\n\nMusik: Tanner Helland – Faith (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-17T17:30:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-17T17:34:19.303Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7720327189731790119",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-17-1830.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b22438074f9ee3c522a097f_video.mp4"
         }
       ]
     },
