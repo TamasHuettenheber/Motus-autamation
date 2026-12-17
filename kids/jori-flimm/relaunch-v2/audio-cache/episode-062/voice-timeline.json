@@ -1,0 +1,42 @@
+{
+  "items": [
+    {
+      "kind": "speech",
+      "text": "Hinter dem Schattenbogen lag die stille Echoterrasse. Vier Bodenplatten leuchteten: Mond, Stern, Mond, Stern. Dahinter wartete eine leere fünfte Platte. Daneben schwebten Mond, Wolke, Spirale und Sonne. Eine Tafel fragte: Welches Zeichen setzt das Muster fort?",
+      "start": 0.0,
+      "end": 29.68,
+      "duration": 29.68
+    },
+    {
+      "kind": "speech",
+      "text": "Jori kniete vor der Reihe und betrachtete immer zwei Platten zusammen. Der erste Mond gehörte zum ersten Stern. Danach kam wieder Mond und Stern. Der Sternenvogel flog in zwei gleichen Bögen über die Paare und ließ jede Wiederholung golden aufblitzen. Flimm hüpfte von der ersten zur zweiten und von der dritten zur vierten Platte. Vor der leeren fünften Platte blieb Flimm stehen und legte die Pfoten an die Wangen. Jori zeigte auf den Anfang, denn nach jedem Stern begann das Paar von vorn.",
+      "start": 29.68,
+      "end": 70.23,
+      "duration": 40.55
+    },
+    {
+      "kind": "speech",
+      "text": "Welches Zeichen setzt Mond, Stern, Mond, Stern fort: A Mond, B Wolke, C Spirale oder D Sonne?",
+      "start": 70.23,
+      "end": 87.2,
+      "duration": 16.97
+    },
+    {
+      "kind": "pause",
+      "text": "",
+      "start": 87.2,
+      "end": 94.2,
+      "duration": 7.0
+    },
+    {
+      "kind": "speech",
+      "text": "A, der Mond! Die Zeichen wechseln sich ab: Auf jeden Stern folgt wieder ein Mond. Jori berührte das Mondzeichen. Es sank auf die fünfte Platte und wurde zu einer silbernen Mondsichel. Flimm sprang jubelnd darauf, während der Sternenvogel einen leuchtenden Kreis über der Reihe zog. Die fünf Platten erklangen und stiegen zu einer schmalen Brücke über den spiegelnden Echosee auf. Jori ging voraus, Flimm hüpfte neben ihr, und der Sternenvogel beleuchtete den Weg. Am anderen Ufer hingen drei Kristallglocken: eine kleine, eine mittlere und eine große. Auf einer Tafel stand: Der tiefste Klang gehört der größten Glocke. Darunter fragte sie: Welche Glocke müssen Jori und Flimm anschlagen, um den tiefsten Ton zu hören?",
+      "start": 94.2,
+      "end": 153.22,
+      "duration": 59.02
+    }
+  ],
+  "duration": 153.22,
+  "provider": "Gemini TTS 3.8",
+  "speaker_id": "Sulafat"
+}
