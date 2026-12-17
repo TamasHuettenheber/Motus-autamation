@@ -420,7 +420,9 @@ jobs:
               slot_index=times_editorial.index(t)
               base=card["hook"]+" "+card["action"]
               cta_type=(editorial_index+slot_index)%4
-              cta_variant=(editorial_ordinal//4+slot_index)%4
+              # Rotate wording by CTA type and day, not by the slot that receives it.
+              # The four CTA types still rotate unchanged; adjacent days use different wording.
+              cta_variant=(editorial_ordinal+editorial_ordinal//4+cta_type)%4
               cta=cta_options[cta_type][cta_variant]
               first,second,bridge,extended=editorial_insights[card["motif"]]
               # #136: self-recognition at night is not the social act of thanking others.
