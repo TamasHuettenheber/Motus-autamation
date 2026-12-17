@@ -1,0 +1,87 @@
+{
+  "series": "Jori & Flimm",
+  "season": "Neustart",
+  "episode_number": 62,
+  "series_version": "relaunch-v2",
+  "title": "Die fünfte Platte der Echoterrasse",
+  "hook": "Hinter dem Schattenbogen lag die stille Echoterrasse. Vier Bodenplatten leuchteten: Mond, Stern, Mond, Stern. Dahinter wartete eine leere fünfte Platte. Daneben schwebten Mond, Wolke, Spirale und Sonne. Eine Tafel fragte: Welches Zeichen setzt das Muster fort?",
+  "story": "Jori kniete vor der Reihe und betrachtete immer zwei Platten zusammen. Der erste Mond gehörte zum ersten Stern. Danach kam wieder Mond und Stern. Der Sternenvogel flog in zwei gleichen Bögen über die Paare und ließ jede Wiederholung golden aufblitzen. Flimm hüpfte von der ersten zur zweiten und von der dritten zur vierten Platte. Vor der leeren fünften Platte blieb Flimm stehen und legte die Pfoten an die Wangen. Jori zeigte auf den Anfang, denn nach jedem Stern begann das Paar von vorn.",
+  "question": "Welches Zeichen setzt Mond, Stern, Mond, Stern fort: A Mond, B Wolke, C Spirale oder D Sonne?",
+  "answer": "A, der Mond!",
+  "after": "Die Zeichen wechseln sich ab: Auf jeden Stern folgt wieder ein Mond. Jori berührte das Mondzeichen. Es sank auf die fünfte Platte und wurde zu einer silbernen Mondsichel. Flimm sprang jubelnd darauf, während der Sternenvogel einen leuchtenden Kreis über der Reihe zog. Die fünf Platten erklangen und stiegen zu einer schmalen Brücke über den spiegelnden Echosee auf. Jori ging voraus, Flimm hüpfte neben ihr, und der Sternenvogel beleuchtete den Weg.",
+  "cliff": "Am anderen Ufer hingen drei Kristallglocken: eine kleine, eine mittlere und eine große. Auf einer Tafel stand: Der tiefste Klang gehört der größten Glocke. Darunter fragte sie: Welche Glocke müssen Jori und Flimm anschlagen, um den tiefsten Ton zu hören?",
+  "riddle": {
+    "type": "alternating_symbol_pattern",
+    "question": "Welches Zeichen setzt Mond, Stern, Mond, Stern fort: A Mond, B Wolke, C Spirale oder D Sonne?",
+    "answer": "A – der Mond",
+    "evidence_in_story": "Die Reihe besteht aus zwei gleichen Paaren: Mond, Stern und noch einmal Mond, Stern. Nach jedem Stern beginnt das Paar wieder mit dem Mond.",
+    "pause_seconds": 7
+  },
+  "clue_mode": "alternating_pair",
+  "clues": [
+    "1. Paar: Mond – Stern",
+    "2. Paar: Mond – Stern",
+    "Danach beginnt das Paar erneut",
+    "A Mond · B Wolke · C Spirale · D Sonne"
+  ],
+  "correct": 0,
+  "puzzle_visual": "Ein TikTok-sicheres Rätselschild zeigt Mond–Stern–Mond–Stern–? und alle vier Optionen vollständig zwischen x=60 und x=540 sowie unterhalb y=180; rechter Bedienbereich und untere Beschriftungszone bleiben frei.",
+  "continuity": "Setzt ohne Zeitsprung auf der Echoterrasse aus Folge 061 ein.",
+  "voice": {
+    "provider": "Gemini TTS 3.8",
+    "model": "gemini-3.8-flash-lite-tts",
+    "speaker_id": "Sulafat"
+  },
+  "tts_status": "pending_verified_free_tier",
+  "scene_briefs": [
+    "Direkter Anschluss: Jori, Flimm und Sternenvogel stehen auf der Echoterrasse vor Mond–Stern–Mond–Stern und einer leeren fünften Platte.",
+    "Jori betrachtet die beiden gleichen Paare; der Sternenvogel markiert sie mit zwei goldenen Bögen.",
+    "Flimm hüpft die vier Platten ab und bleibt nachdenklich vor der leeren fünften Platte stehen.",
+    "Rätselszene mit Mond–Stern–Mond–Stern–? und den vier Optionen Mond, Wolke, Spirale, Sonne.",
+    "Lösung: Das Mondzeichen sinkt als silberne Mondsichel auf die fünfte Platte; Flimm jubelt.",
+    "Die vollständige Reihe wird zu einer Brücke über den spiegelnden Echosee; Jori, Flimm und Sternenvogel überqueren sie.",
+    "Cliffhanger: drei Kristallglocken in klein, mittel und groß; gesucht ist die Glocke mit dem tiefsten Ton."
+  ],
+  "visuals": [
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-062-v1/scene-01.png",
+      "scene": 1,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-062-v1/scene-02.png",
+      "scene": 2,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-062-v1/scene-03.png",
+      "scene": 3,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-062-v1/scene-04.png",
+      "scene": 4,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-062-v1/scene-05.png",
+      "scene": 5,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-062-v1/scene-06.png",
+      "scene": 6,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-062-v1/scene-07.png",
+      "scene": 7,
+      "generated": true
+    }
+  ],
+  "created_at": "2026-12-17T08:08:00+01:00",
+  "status": "STORY_READY_SEVEN_NEW_IMAGES_IMPORTED",
+  "previous_cliffhanger": "Hinter dem Bogen lag eine stille Echoterrasse. Vier Bodenplatten leuchteten nacheinander: Mond, Stern, Mond, Stern. Dahinter wartete eine fünfte leere Platte. Daneben schwebten vier Zeichen: Mond, Wolke, Spirale und Sonne. Eine Tafel fragte: Welches Zeichen setzt das Muster fort?",
+  "narration": "Hinter dem Schattenbogen lag die stille Echoterrasse. Vier Bodenplatten leuchteten: Mond, Stern, Mond, Stern. Dahinter wartete eine leere fünfte Platte. Daneben schwebten Mond, Wolke, Spirale und Sonne. Eine Tafel fragte: Welches Zeichen setzt das Muster fort? [[SEGMENT]] Jori kniete vor der Reihe und betrachtete immer zwei Platten zusammen. Der erste Mond gehörte zum ersten Stern. Danach kam wieder Mond und Stern. Der Sternenvogel flog in zwei gleichen Bögen über die Paare und ließ jede Wiederholung golden aufblitzen. Flimm hüpfte von der ersten zur zweiten und von der dritten zur vierten Platte. Vor der leeren fünften Platte blieb Flimm stehen und legte die Pfoten an die Wangen. Jori zeigte auf den Anfang, denn nach jedem Stern begann das Paar von vorn. [[SEGMENT]] Welches Zeichen setzt Mond, Stern, Mond, Stern fort: A Mond, B Wolke, C Spirale oder D Sonne? [[PAUSE:7]] A, der Mond! Die Zeichen wechseln sich ab: Auf jeden Stern folgt wieder ein Mond. Jori berührte das Mondzeichen. Es sank auf die fünfte Platte und wurde zu einer silbernen Mondsichel. Flimm sprang jubelnd darauf, während der Sternenvogel einen leuchtenden Kreis über der Reihe zog. Die fünf Platten erklangen und stiegen zu einer schmalen Brücke über den spiegelnden Echosee auf. Jori ging voraus, Flimm hüpfte neben ihr, und der Sternenvogel beleuchtete den Weg. Am anderen Ufer hingen drei Kristallglocken: eine kleine, eine mittlere und eine große. Auf einer Tafel stand: Der tiefste Klang gehört der größten Glocke. Darunter fragte sie: Welche Glocke müssen Jori und Flimm anschlagen, um den tiefsten Ton zu hören?",
+  "narration_tts": "Hinter dem Schattenbogen lag die stille Echoterrasse. Vier Bodenplatten leuchteten: Mond, Stern, Mond, Stern. Dahinter wartete eine leere fünfte Platte. Daneben schwebten Mond, Wolke, Spirale und Sonne. Eine Tafel fragte: Welches Zeichen setzt das Muster fort? [[SEGMENT]] Jori kniete vor der Reihe und betrachtete immer zwei Platten zusammen. Der erste Mond gehörte zum ersten Stern. Danach kam wieder Mond und Stern. Der Sternenvogel flog in zwei gleichen Bögen über die Paare und ließ jede Wiederholung golden aufblitzen. Flimm hüpfte von der ersten zur zweiten und von der dritten zur vierten Platte. Vor der leeren fünften Platte blieb Flimm stehen und legte die Pfoten an die Wangen. Jori zeigte auf den Anfang, denn nach jedem Stern begann das Paar von vorn. [[SEGMENT]] Welches Zeichen setzt Mond, Stern, Mond, Stern fort: A Mond, B Wolke, C Spirale oder D Sonne? [[PAUSE:7]] A, der Mond! Die Zeichen wechseln sich ab: Auf jeden Stern folgt wieder ein Mond. Jori berührte das Mondzeichen. Es sank auf die fünfte Platte und wurde zu einer silbernen Mondsichel. Flimm sprang jubelnd darauf, während der Sternenvogel einen leuchtenden Kreis über der Reihe zog. Die fünf Platten erklangen und stiegen zu einer schmalen Brücke über den spiegelnden Echosee auf. Jori ging voraus, Flimm hüpfte neben ihr, und der Sternenvogel beleuchtete den Weg. Am anderen Ufer hingen drei Kristallglocken: eine kleine, eine mittlere und eine große. Auf einer Tafel stand: Der tiefste Klang gehört der größten Glocke. Darunter fragte sie: Welche Glocke müssen Jori und Flimm anschlagen, um den tiefsten Ton zu hören?"
+}
