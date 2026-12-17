@@ -1,27 +1,27 @@
 {
   "series": "Jori & Flimm",
   "branch": "feature/jori-flimm-neustart-folge001",
-  "updated_at": "2026-12-16T08:38:00+01:00",
-  "latest_fully_qc_episode": 61,
-  "latest_scheduled_episode": 61,
-  "next_episode_number": 62,
-  "latest_title": "Der grüne Pfeil zum Schattenbogen",
-  "next_continuity_anchor": "Hinter dem Bogen lag eine stille Echoterrasse. Vier Bodenplatten leuchteten nacheinander: Mond, Stern, Mond, Stern. Dahinter wartete eine fünfte leere Platte. Daneben schwebten vier Zeichen: Mond, Wolke, Spirale und Sonne. Eine Tafel fragte: Welches Zeichen setzt das Muster fort?",
-  "video_path": "published/jori-flimm-2026-12-21-e061-v1.mp4",
+  "updated_at": "2026-12-17T08:35:00+01:00",
+  "latest_fully_qc_episode": 62,
+  "latest_scheduled_episode": 62,
+  "next_episode_number": 63,
+  "latest_title": "Die fünfte Platte der Echoterrasse",
+  "next_continuity_anchor": "Am anderen Ufer hingen drei Kristallglocken: eine kleine, eine mittlere und eine große. Auf einer Tafel stand: Der tiefste Klang gehört der größten Glocke. Darunter fragte sie: Welche Glocke müssen Jori und Flimm anschlagen, um den tiefsten Ton zu hören?",
+  "video_path": "published/jori-flimm-2026-12-22-e062-v1.mp4",
   "buffer": {
-    "post_id": "6b223f991fc102fba870f9d7",
+    "post_id": "6b238fdd9e2b71323a22b6b2",
     "status": "scheduled",
     "channel": "@jori.flimm",
     "channel_id": "6ad948ea778b240e2f839607",
-    "due_at": "2026-12-21T13:00:00.000Z",
-    "local_time": "2026-12-21T14:00:00+01:00"
+    "due_at": "2026-12-22T13:00:00.000Z",
+    "local_time": "2026-12-22T14:00:00+01:00"
   },
   "evidence": {
-    "queue_precheck_run_id": 49741271166,
-    "preview_run_id": 49743511297,
-    "final_qc_run_id": 49743511297,
-    "release_run_id": 49745131771,
-    "postcheck_run_id": 49745497517
+    "queue_precheck_run_id": 49997612320,
+    "preview_run_id": 49999511994,
+    "final_qc_run_id": 49999511994,
+    "release_run_id": 50001290520,
+    "postcheck_run_id": 50001658191
   },
   "holiday_reservations": {
     "christmas": {

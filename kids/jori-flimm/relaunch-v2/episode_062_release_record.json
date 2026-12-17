@@ -44,5 +44,8 @@
   "buffer_due_at": "2026-12-22T13:00:00.000Z",
   "buffer_release_run_id": 50001290520,
   "buffer_external_link": null,
-  "scheduler_release_commit": "ab955dc922e06f496904f807e8f09d2903e44604"
+  "scheduler_release_commit": "ab955dc922e06f496904f807e8f09d2903e44604",
+  "buffer_postcheck_run_id": 50001658191,
+  "buffer_postcheck_verified_exactly_once": true,
+  "idempotence_release_run_id": 50001658255
 }
