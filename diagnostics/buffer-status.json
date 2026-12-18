@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-18T14:54:53.858605+00:00",
+  "checked_at_utc": "2026-12-18T19:40:46.350260+00:00",
   "organization": {
     "id": "6ab500dfc949088b0ba1e58f",
     "name": "My organization"
@@ -88,15 +88,15 @@
     {
       "id": "6b232f4e9d055cc19db0b1fc",
       "text": "Bei einem Treffen merkst du, dass du mehr von dir erzählst als zuhörst. Stell eine offene Frage und lass deinem Gegenüber Zeit. Aufmerksamkeit ist ein echtes Geschenk. Zuhören ist eine bewusste Entscheidung. Teile diesen Impuls mit jemandem, der diese Situation gut kennt.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Deserve to be Loved (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-18T17:30:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-18T17:34:33.809Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7720698341293559079",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-18-1830.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b232f4e9d055cc19db0b1fc_video.mp4"
         }
       ]
     },
