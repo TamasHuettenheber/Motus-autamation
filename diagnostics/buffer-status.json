@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-18T19:40:46.350260+00:00",
+  "checked_at_utc": "2026-12-18T23:35:01.053489+00:00",
   "organization": {
     "id": "6ab500dfc949088b0ba1e58f",
     "name": "My organization"
@@ -10,6 +10,66 @@
     "service": "tiktok"
   },
   "posts": [
+    {
+      "id": "6b25b50f14ea21179789a4e6",
+      "text": "Du hast heute etwas Neues ausprobiert und es lief absolut nicht so, wie du es dir erhofft hattest. Statt dich nun zu ärgern oder an deinen Fähigkeiten zu zweifeln, nimm dir kurz Zeit, diesen mutigen Versuch ganz bewusst wertzuschätzen. Echter Fortschritt entsteht durch Ausprobieren, und ehrliches Lernen sieht am Anfang nun einmal selten elegant oder perfekt aus. Vertraue deinem eigenen Wachstumsprozess und folge diesem Kanal für mehr mentale Stärke im Alltag.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – The Journey (Kroc's Theme) (CC BY 4.0)",
+      "status": "scheduled",
+      "dueAt": "2026-12-20T21:00:00.000Z",
+      "sentAt": null,
+      "externalLink": null,
+      "channelId": "6ab5124fea19ca0bded4aa0b",
+      "assets": [
+        {
+          "mimeType": "video/mp4",
+          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-20-2200.mp4"
+        }
+      ]
+    },
+    {
+      "id": "6b25b50d14ea21179789a4e4",
+      "text": "Ihr erinnert euch unterschiedlich an eine gemeinsame Reise und jeder hält seine Version für richtig. Erzähle, was dir in Erinnerung geblieben ist, und lass die Sicht des anderen daneben stehen. Erlebnisse sind persönlich. Teile diesen Gedanken mit jemandem, der das gerade braucht.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Home (CC BY 4.0)",
+      "status": "scheduled",
+      "dueAt": "2026-12-20T17:30:00.000Z",
+      "sentAt": null,
+      "externalLink": null,
+      "channelId": "6ab5124fea19ca0bded4aa0b",
+      "assets": [
+        {
+          "mimeType": "video/mp4",
+          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-20-1830.mp4"
+        }
+      ]
+    },
+    {
+      "id": "6b25b5d5042aeecba466ce5f",
+      "text": "In einer Besprechung nicken alle schnell zustimmend, obwohl du tief im Inneren spürst, dass wesentliche Risiken übersehen werden. Lass dich von dieser trügerischen Einstimmigkeit nicht mitreißen. Bitte stattdessen gezielt und ganz sachlich um ein konkretes Gegenargument zum aktuellen Vorschlag. So prüfst du die Belastbarkeit der Idee, ohne dass sich jemand persönlich angegriffen fühlt, und förderst eine transparente Kultur. Speichere diesen Beitrag, um beim nächsten Meeting mutig nachzufragen.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Crossroads (CC BY 4.0)",
+      "status": "scheduled",
+      "dueAt": "2026-12-20T11:00:00.000Z",
+      "sentAt": null,
+      "externalLink": null,
+      "channelId": "6ab5124fea19ca0bded4aa0b",
+      "assets": [
+        {
+          "mimeType": "video/mp4",
+          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-20-1200.mp4"
+        }
+      ]
+    },
+    {
+      "id": "6b25b509ce33402916eb6c75",
+      "text": "Ein großes Vorhaben lähmt dich, weil du nur das Endergebnis siehst. Definiere, woran du einen guten Anfang erkennst. Klarheit schlägt hektische Beschäftigung. Ein klarer Maßstab erleichtert die Auswahl. Wie würdest du darauf reagieren? Schreib deine Erfahrung in die Kommentare.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Daybreak (CC BY 4.0)",
+      "status": "scheduled",
+      "dueAt": "2026-12-20T06:00:00.000Z",
+      "sentAt": null,
+      "externalLink": null,
+      "channelId": "6ab5124fea19ca0bded4aa0b",
+      "assets": [
+        {
+          "mimeType": "video/mp4",
+          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-20-0700.mp4"
+        }
+      ]
+    },
     {
       "id": "6b2464d69ad967ec1ed522e8",
       "text": "Dein Kopf kreist um einen unbedachten Satz von heute und du ärgerst dich maßlos über deine eigene Ungeschicklichkeit. Prüfe kurz, ob eine Klärung nötig ist, und hake die Sache dann ab. Endlose Selbstvorwürfe verändern nichts mehr. Was hättest du heute stattdessen gebraucht?\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Nevermore (CC BY 4.0)",
@@ -73,15 +133,15 @@
     {
       "id": "6b233072b6be098f5944c0a8",
       "text": "Du hattest dich auf etwas gefreut, doch der Abend ist anders gelaufen als erhofft. Benenne ehrlich, was dich enttäuscht, ohne sofort nach einem positiven Aspekt zu suchen. Es ist möglich, eine Enttäuschung ernst zu nehmen, ohne den ganzen Tag deshalb schlecht zu bewerten. Wenn du ein Gefühl nicht sofort wegargumentierst, kannst du besser verstehen, was dir wirklich wichtig war. Folge MOTUS, wenn du bewusste Entscheidungen im Alltag stärken willst.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Hidden Tears (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-18T21:00:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-18T21:03:33.348Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7720752432220736807",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-18-2200.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b233072b6be098f5944c0a8_video.mp4"
         }
       ]
     },
@@ -697,66 +757,6 @@
         {
           "mimeType": "video/mp4",
           "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b160a37e73672f5f7dbb423_video.mp4"
-        }
-      ]
-    },
-    {
-      "id": "6b160a3ae73672f5f7dbb820",
-      "text": "Eine Nachricht von dir wurde anders verstanden als beabsichtigt. Das nagt an dir, weil du niemanden verletzen wolltest. Klär den konkreten Punkt im klärenden Gespräch. Annahmen wachsen sonst schnell zu unnötigen Konflikten heran, die sich mit wenigen klaren Worten sofort aus der Welt schaffen lassen. Nimm dir kurz die Zeit für diesen echten Austausch, statt im Unklaren zu bleiben. Folge jetzt für mehr psychologische Klarheit im Alltag. #motus #kommunikation #alltagspsychologie #selbstentwicklung #mentaleklarheit Musik: Tanner Helland – Destiny (CC BY 4.0)",
-      "status": "sent",
-      "dueAt": "2026-12-08T11:00:00.000Z",
-      "sentAt": "2026-12-08T11:03:47.714Z",
-      "externalLink": "https://www.tiktok.com/@motus614/video/7716886955694361889?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-      "channelId": "6ab5124fea19ca0bded4aa0b",
-      "assets": [
-        {
-          "mimeType": "video/mp4",
-          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b160a3ae73672f5f7dbb820_video.mp4"
-        }
-      ]
-    },
-    {
-      "id": "6b160a3716d4a81b5a0b271d",
-      "text": "Du merkst, dass dein großes Ziel eigentlich die Erwartung anderer ist. Frag dich, welchen Weg du selbst wählen würdest. Klarheit ist wichtiger als Beifall. Teile diesen Gedanken jetzt mit jemandem, der deine persönliche Entwicklung unterstützt. #motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset Musik: Tanner Helland – The Forest Awakes (CC BY 4.0)",
-      "status": "sent",
-      "dueAt": "2026-12-08T06:00:00.000Z",
-      "sentAt": "2026-12-08T06:01:51.984Z",
-      "externalLink": "https://www.tiktok.com/@motus614/video/7716809208280157479?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-      "channelId": "6ab5124fea19ca0bded4aa0b",
-      "assets": [
-        {
-          "mimeType": "video/mp4",
-          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b160a3716d4a81b5a0b271d_video.mp4"
-        }
-      ]
-    },
-    {
-      "id": "6b14c0a46f7991d6c5017c51",
-      "text": "Der Plan für morgen kreist in deinem Kopf, obwohl du laengst alles Notwendige vorbereitet hast. Unterscheide jetzt bewusst zwischen sinnvoller Vorbereitung und endloser Kontrolle. Du darfst den Tag beruhigt abschliessen. Welcher Gedanke hilft dir am besten beim Abschalten? #motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset Musik: Tanner Helland – Fate (CC BY 4.0)",
-      "status": "sent",
-      "dueAt": "2026-12-07T21:00:00.000Z",
-      "sentAt": "2026-12-07T21:04:34.698Z",
-      "externalLink": "https://www.tiktok.com/@motus614/video/7716670650533907751?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-      "channelId": "6ab5124fea19ca0bded4aa0b",
-      "assets": [
-        {
-          "mimeType": "video/mp4",
-          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b14c0a46f7991d6c5017c51_video.mp4"
-        }
-      ]
-    },
-    {
-      "id": "6b14c0cb1835e1e9e90710db",
-      "text": "Ein Familienmitglied erzaehlt dir am Abend von einem aktuellen Problem und in dir steigen sofort drei fertige Loesungen auf, die du am liebsten direkt aussprechen wuerdest. Halte kurz inne und frag stattdessen bewusst, ob jetzt gerade ein konkreter Rat oder einfach nur ein offenes Ohr gebraucht wird. Wahrenaehe entsteht nicht durch voreilige Antworten, sondern durch echtes Mitgefuehl und Geduld im Augenblick. Folge uns für taegliche Impulse. #motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset Musik: Tanner Helland – Faith (CC BY 4.0)",
-      "status": "sent",
-      "dueAt": "2026-12-07T17:30:00.000Z",
-      "sentAt": "2026-12-07T17:33:34.172Z",
-      "externalLink": "https://www.tiktok.com/@motus614/video/7716616254450060583?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-      "channelId": "6ab5124fea19ca0bded4aa0b",
-      "assets": [
-        {
-          "mimeType": "video/mp4",
-          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b14c0cb1835e1e9e90710db_video.mp4"
         }
       ]
     }
