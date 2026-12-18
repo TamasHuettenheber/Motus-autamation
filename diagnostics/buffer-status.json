@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-17T21:07:29.103817+00:00",
+  "checked_at_utc": "2026-12-18T01:24:41.825287+00:00",
   "organization": {
     "id": "6ab500dfc949088b0ba1e58f",
     "name": "My organization"
@@ -10,6 +10,66 @@
     "service": "tiktok"
   },
   "posts": [
+    {
+      "id": "6b2464d69ad967ec1ed522e8",
+      "text": "Dein Kopf kreist um einen unbedachten Satz von heute und du ärgerst dich maßlos über deine eigene Ungeschicklichkeit. Prüfe kurz, ob eine Klärung nötig ist, und hake die Sache dann ab. Endlose Selbstvorwürfe verändern nichts mehr. Was hättest du heute stattdessen gebraucht?\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Nevermore (CC BY 4.0)",
+      "status": "scheduled",
+      "dueAt": "2026-12-19T21:00:00.000Z",
+      "sentAt": null,
+      "externalLink": null,
+      "channelId": "6ab5124fea19ca0bded4aa0b",
+      "assets": [
+        {
+          "mimeType": "video/mp4",
+          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-19-2200.mp4"
+        }
+      ]
+    },
+    {
+      "id": "6b2464b9c0c7ba1de15d4ab5",
+      "text": "Ein guter Freund bietet dir spontan seine Unterstützung an, und dein erster Impuls ist es, sofort darüber nachzudenken, wie du dich dafür revanchieren kannst. Doch echte Zuneigung funktioniert völlig ohne gegenseitige Schuldenlisten. Nimm das angebotene Hilfsangebot heute einfach einmal dankbar an, ohne direkt einen Ausgleich zu planen. Freundschaft ist kein kaufmännisches Tauschgeschäft, sondern lebt von gegenseitigem Vertrauen und der Bereitschaft, sich fallen zu lassen. Folge unserem Kanal für tägliche Impulse zu einem starken Miteinander.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – A Memory Away (CC BY 4.0)",
+      "status": "scheduled",
+      "dueAt": "2026-12-19T17:30:00.000Z",
+      "sentAt": null,
+      "externalLink": null,
+      "channelId": "6ab5124fea19ca0bded4aa0b",
+      "assets": [
+        {
+          "mimeType": "video/mp4",
+          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-19-1830.mp4"
+        }
+      ]
+    },
+    {
+      "id": "6b2464cffe56bf747ccf353a",
+      "text": "Viele Ideen liegen auf dem Tisch, aber niemand übernimmt die Umsetzung. Entscheidet nach Wirkung und Aufwand und benennt eine verantwortliche Person. Ideen brauchen Handlung. Klare Kriterien machen Ideen überprüfbar. Schick den Gedanken jemandem, mit dem du darüber sprechen möchtest.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Syntheticity (CC BY 4.0)",
+      "status": "scheduled",
+      "dueAt": "2026-12-19T11:00:00.000Z",
+      "sentAt": null,
+      "externalLink": null,
+      "channelId": "6ab5124fea19ca0bded4aa0b",
+      "assets": [
+        {
+          "mimeType": "video/mp4",
+          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-19-1200.mp4"
+        }
+      ]
+    },
+    {
+      "id": "6b2465511944729d88906b1f",
+      "text": "Du stellst fest, dass dein bisheriger Weg nicht mehr zu deinem Leben passt und der alte Plan dich nur noch ausbremst. Es ist völlig normal, dass sich Bedürfnisse ändern. Erkläre dir heute ganz bewusst, was du in den letzten Monaten dazugelernt hast und warum deine Prioritäten heute woanders liegen. Eine kluge Kurskorrektur ist niemals ein Scheitern, sondern ein Zeichen echter Weiterentwicklung. Speichere diesen Beitrag, um dich bei deinem nächsten Richtungswechsel daran zu erinnern.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Wild Waters (CC BY 4.0)",
+      "status": "scheduled",
+      "dueAt": "2026-12-19T06:00:00.000Z",
+      "sentAt": null,
+      "externalLink": null,
+      "channelId": "6ab5124fea19ca0bded4aa0b",
+      "assets": [
+        {
+          "mimeType": "video/mp4",
+          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-19-0700.mp4"
+        }
+      ]
+    },
     {
       "id": "6b233072b6be098f5944c0a8",
       "text": "Du hattest dich auf etwas gefreut, doch der Abend ist anders gelaufen als erhofft. Benenne ehrlich, was dich enttäuscht, ohne sofort nach einem positiven Aspekt zu suchen. Es ist möglich, eine Enttäuschung ernst zu nehmen, ohne den ganzen Tag deshalb schlecht zu bewerten. Wenn du ein Gefühl nicht sofort wegargumentierst, kannst du besser verstehen, was dir wirklich wichtig war. Folge MOTUS, wenn du bewusste Entscheidungen im Alltag stärken willst.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Hidden Tears (CC BY 4.0)",
@@ -697,66 +757,6 @@
         {
           "mimeType": "video/mp4",
           "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b14c0cb1835e1e9e90710db_video.mp4"
-        }
-      ]
-    },
-    {
-      "id": "6b14c0a48f3fff7d72abe3a2",
-      "text": "Alle reden durcheinander und niemand weiß, was nun beschlossen wurde. Fasse die offenen Punkte zusammen und frage nach dem nächsten Verantwortlichen. Klarheit ist wirksamer als Lautstärke. Verantwortung braucht eine klare Absprache. Teile diesen Impuls mit jemandem, der diese Situation gut kennt. #motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset Musik: Tanner Helland – Find You (CC BY 4.0)",
-      "status": "sent",
-      "dueAt": "2026-12-07T11:00:00.000Z",
-      "sentAt": "2026-12-07T11:03:48.318Z",
-      "externalLink": "https://www.tiktok.com/@motus614/video/7716515938270448935?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-      "channelId": "6ab5124fea19ca0bded4aa0b",
-      "assets": [
-        {
-          "mimeType": "video/mp4",
-          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b14c0a48f3fff7d72abe3a2_video.mp4"
-        }
-      ]
-    },
-    {
-      "id": "6b14c0bb6f7991d6c50185bd",
-      "text": "Dir faellt im Gespräch eine wichtige Frage ein, doch du zoegerst, weil du die Befürchtung hast, eine unpassende Rueckmeldung zu bekommen. Stell die Frage heute trotzdem ganz direkt. Mut beginnt genau dort, wo du die kurze Unsicherheit aushaeltst und den ersten Schritt machst. So gewinnst du Schritt für Schritt mehr innere Klarheit und Souveraenitaet für deine naechsten Vorhaben. Tippe auf Speichern, um diesen Impuls für spaeter zu sichern. Speichere den Impuls für später. #motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset Musik: Tanner Helland – From Here (CC BY 4.0)",
-      "status": "sent",
-      "dueAt": "2026-12-07T06:00:00.000Z",
-      "sentAt": "2026-12-07T06:02:04.238Z",
-      "externalLink": "https://www.tiktok.com/@motus614/video/7716438112338971937?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-      "channelId": "6ab5124fea19ca0bded4aa0b",
-      "assets": [
-        {
-          "mimeType": "video/mp4",
-          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b14c0bb6f7991d6c50185bd_video.mp4"
-        }
-      ]
-    },
-    {
-      "id": "6b134936553e4aa09cc9ca65",
-      "text": "Eine wichtige Nachricht bleibt unbeantwortet und du vermutest sofort eine persönliche Ablehnung oder Desinteresse. Mach dir bewusst, dass du die wahren Gründe für das Ausbleiben der Antwort noch gar nicht kennst. Eine neutrale Beobachtung ist niemals automatisch mit einer negativen Bedeutung gleichzusetzen. Trenne die reinen Fakten von deinen eigenen Vermutungen, um ruhiger in den Feierabend zu gehen. Folge unserem Kanal für tägliche Impulse zu mehr innerer Klarheit. #motus #kommunikation #alltagspsychologie #selbstentwicklung #mentaleklarheit Musik: Tanner Helland – Lost Islands (CC BY 4.0)",
-      "status": "sent",
-      "dueAt": "2026-12-06T21:00:00.000Z",
-      "sentAt": "2026-12-06T21:03:31.015Z",
-      "externalLink": "https://www.tiktok.com/@motus614/video/7716299174039407911?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-      "channelId": "6ab5124fea19ca0bded4aa0b",
-      "assets": [
-        {
-          "mimeType": "video/mp4",
-          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b134936553e4aa09cc9ca65_video.mp4"
-        }
-      ]
-    },
-    {
-      "id": "6b1349157dfe7571aa0a5e60",
-      "text": "Jemand hat im Hintergrund viel geleistet und kaum Anerkennung bekommen. Sag konkret, was dir geholfen hat. Ein ehrlicher Dank macht unsichtbare Arbeit sichtbar. Ehrliche Würdigung stärkt das Miteinander. Schick den Gedanken jemandem, mit dem du darüber sprechen möchtest. #motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset Musik: Tanner Helland – Remember (CC BY 4.0)",
-      "status": "sent",
-      "dueAt": "2026-12-06T17:30:00.000Z",
-      "sentAt": "2026-12-06T17:32:46.134Z",
-      "externalLink": "https://www.tiktok.com/@motus614/video/7716244967638846759?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-      "channelId": "6ab5124fea19ca0bded4aa0b",
-      "assets": [
-        {
-          "mimeType": "video/mp4",
-          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b1349157dfe7571aa0a5e60_video.mp4"
         }
       ]
     }
