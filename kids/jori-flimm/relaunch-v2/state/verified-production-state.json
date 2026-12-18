@@ -1,27 +1,27 @@
 {
   "series": "Jori & Flimm",
   "branch": "feature/jori-flimm-neustart-folge001",
-  "updated_at": "2026-12-17T08:35:00+01:00",
-  "latest_fully_qc_episode": 62,
-  "latest_scheduled_episode": 62,
-  "next_episode_number": 63,
-  "latest_title": "Die fünfte Platte der Echoterrasse",
-  "next_continuity_anchor": "Am anderen Ufer hingen drei Kristallglocken: eine kleine, eine mittlere und eine große. Auf einer Tafel stand: Der tiefste Klang gehört der größten Glocke. Darunter fragte sie: Welche Glocke müssen Jori und Flimm anschlagen, um den tiefsten Ton zu hören?",
-  "video_path": "published/jori-flimm-2026-12-22-e062-v1.mp4",
+  "updated_at": "2026-12-18T08:38:00+01:00",
+  "latest_fully_qc_episode": 63,
+  "latest_scheduled_episode": 63,
+  "next_episode_number": 64,
+  "latest_title": "Der tiefste Klang der Kristallglocke",
+  "next_continuity_anchor": "Am Ende der Spur lagen vier Klangsteine. Auf dem ersten leuchtete ein Sternpunkt, auf dem zweiten zwei und auf dem dritten drei. Der vierte war leer. Daneben schwebten die Zahlen zwei, drei, vier und fünf. Eine Tafel fragte: Welche Zahl gehört zum vierten Klangstein?",
+  "video_path": "published/jori-flimm-2026-12-23-e063-v1.mp4",
   "buffer": {
-    "post_id": "6b238fdd9e2b71323a22b6b2",
+    "post_id": "6b24e27453ff05cb290d58a0",
     "status": "scheduled",
     "channel": "@jori.flimm",
     "channel_id": "6ad948ea778b240e2f839607",
-    "due_at": "2026-12-22T13:00:00.000Z",
-    "local_time": "2026-12-22T14:00:00+01:00"
+    "due_at": "2026-12-23T13:00:00.000Z",
+    "local_time": "2026-12-23T14:00:00+01:00"
   },
   "evidence": {
-    "queue_precheck_run_id": 49997612320,
-    "preview_run_id": 49999511994,
-    "final_qc_run_id": 49999511994,
-    "release_run_id": 50001290520,
-    "postcheck_run_id": 50001658191
+    "queue_precheck_run_id": 50245939386,
+    "preview_run_id": 50247862038,
+    "final_qc_run_id": 50247862038,
+    "release_run_id": 50249319336,
+    "postcheck_run_id": 50249602733
   },
   "holiday_reservations": {
     "christmas": {

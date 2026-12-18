@@ -1,7 +1,7 @@
 {
   "episode_number": 63,
   "title": "Der tiefste Klang der Kristallglocke",
-  "status": "READY_FOR_BUFFER",
+  "status": "SCHEDULED",
   "publication_state": "planned_not_published",
   "user_approved_for_publication": true,
   "approval_date": "2026-12-18",
@@ -37,5 +37,15 @@
   "workstation_status_at_visual_qc": "No device action required; visual QC used the downloaded GitHub Actions artifact",
   "buffer_local_time": "2026-12-23T14:00:00+01:00",
   "queue_precheck_commit": "87540ad546b65ab8b2c4eeb57fd8ef32c41cdd7a",
-  "queue_precheck_result": "@jori.flimm verified; E063 absent; 2026-12-23T13:00:00.000Z free"
+  "queue_precheck_result": "@jori.flimm verified; E063 absent; 2026-12-23T13:00:00.000Z free",
+  "buffer_post_id": "6b24e27453ff05cb290d58a0",
+  "buffer_status": "scheduled",
+  "buffer_channel_id": "6ad948ea778b240e2f839607",
+  "buffer_due_at": "2026-12-23T13:00:00.000Z",
+  "buffer_release_run_id": 50249319336,
+  "buffer_external_link": null,
+  "scheduler_release_commit": "40915d606d8cbf762d2c8539ad13473b5cd0380e",
+  "buffer_postcheck_run_id": 50249602733,
+  "buffer_postcheck_verified_exactly_once": true,
+  "idempotence_release_run_id": null
 }
