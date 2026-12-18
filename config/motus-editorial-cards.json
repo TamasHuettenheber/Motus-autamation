@@ -183,6 +183,12 @@
         "hook": "Dein Gegenüber wird still und du möchtest die Pause sofort mit Argumenten füllen.",
         "action": "Frag, ob etwas unklar geblieben ist. Verstehen braucht manchmal einen Moment Ruhe.",
         "motif": "zuhoeren"
+      },
+      {
+        "topic": "Widerspruch ermöglichen",
+        "hook": "In einer Besprechung stimmen alle schnell zu, obwohl du noch Bedenken hast.",
+        "action": "Bitte vor der Entscheidung um ein Gegenargument. So prüfst du den Vorschlag, ohne jemanden persönlich anzugreifen.",
+        "motif": "widerspruch_ermoeglichen"
       }
     ],
     "18:30": [
@@ -634,6 +640,12 @@
       "Sag möglichst genau, an welchem Punkt du festhängst und welche Unterstützung du dafür brauchst.",
       "Eine konkrete Bitte lässt Raum für ein ehrliches Nein.",
       "Wenn du die Verantwortung für dein Vorhaben behältst, kann die Erfahrung anderer deinen eigenen Handlungsspielraum erweitern."
+    ],
+    "widerspruch_ermoeglichen": [
+      "Wenn du selbst den ersten Einwand formulierst, müssen andere nicht gegen die gesamte Runde Stellung beziehen.",
+      "Bitte um ein konkretes Beispiel dafür, unter welchen Bedingungen der Vorschlag scheitern könnte.",
+      "Einwände können Entscheidungen verbessern.",
+      "Entscheidet erst danach, welche Bedenken wirklich schwer wiegen und welche ihr durch einen kleinen Test klären könnt."
     ]
   }
 }
