@@ -1,0 +1,42 @@
+{
+  "items": [
+    {
+      "kind": "speech",
+      "text": "Am anderen Ufer hingen drei Kristallglocken: eine kleine, eine mittlere und eine große. Auf einer Tafel stand: Der tiefste Klang gehört der größten Glocke. Darunter fragte sie: Welche Glocke müssen Jori und Flimm anschlagen, um den tiefsten Ton zu hören?",
+      "start": 0.0,
+      "end": 23.08,
+      "duration": 23.08
+    },
+    {
+      "kind": "speech",
+      "text": "Jori stellte sich zwischen die drei Glocken und verglich ihre Größen. Die kleine Glocke war leicht und schmal, die mittlere breiter, und die große spannte sich wie ein funkelndes Dach über ihnen. Der Sternenvogel flog erst um die kleine, dann um die mittlere und zuletzt in einem weiten Bogen um die große Glocke. Flimm klopfte vorsichtig an jede Glocke, ohne sie anzuschlagen, und hielt lauschend die Pfoten an die Ohren. Jori erinnerte sich an die Tafel: Große Glocken schwingen langsamer und klingen tiefer als kleine.",
+      "start": 23.08,
+      "end": 60.4,
+      "duration": 37.32
+    },
+    {
+      "kind": "speech",
+      "text": "Welche Glocke erzeugt den tiefsten Ton: A die kleine, B die mittlere, C die große oder D alle gleich?",
+      "start": 60.4,
+      "end": 73.73,
+      "duration": 13.33
+    },
+    {
+      "kind": "pause",
+      "text": "",
+      "start": 73.73,
+      "end": 80.73,
+      "duration": 7.0
+    },
+    {
+      "kind": "speech",
+      "text": "C, die große Glocke! Jori zog behutsam am Seil der großen Kristallglocke. Ein tiefer, warmer Ton rollte über den Echosee. Flimm hüpfte vor Freude, und der Sternenvogel malte goldene Wellen in die Luft. Die Wellen liefen durch den Boden, bis sich ein Tor aus Winterlicht öffnete. Dahinter lag ein verschneiter Hof mit leuchtenden Tannen und einer breiten Spur aus Klangsteinen. Jori ging voraus, Flimm sprang neben ihr, und der Sternenvogel ließ den Weg funkeln. Am Ende der Spur lagen vier Klangsteine. Auf dem ersten leuchtete ein Sternpunkt, auf dem zweiten zwei und auf dem dritten drei. Der vierte war leer. Daneben schwebten die Zahlen zwei, drei, vier und fünf. Eine Tafel fragte: Welche Zahl gehört zum vierten Klangstein?",
+      "start": 80.73,
+      "end": 139.18,
+      "duration": 58.45
+    }
+  ],
+  "duration": 139.18,
+  "provider": "Gemini TTS 3.8",
+  "speaker_id": "Sulafat"
+}
