@@ -1,0 +1,87 @@
+{
+  "series": "Jori & Flimm",
+  "season": "Neustart",
+  "episode_number": 63,
+  "series_version": "relaunch-v2",
+  "title": "Der tiefste Klang der Kristallglocke",
+  "hook": "Am anderen Ufer hingen drei Kristallglocken: eine kleine, eine mittlere und eine große. Auf einer Tafel stand: Der tiefste Klang gehört der größten Glocke. Darunter fragte sie: Welche Glocke müssen Jori und Flimm anschlagen, um den tiefsten Ton zu hören?",
+  "story": "Jori stellte sich zwischen die drei Glocken und verglich ihre Größen. Die kleine Glocke war leicht und schmal, die mittlere breiter, und die große spannte sich wie ein funkelndes Dach über ihnen. Der Sternenvogel flog erst um die kleine, dann um die mittlere und zuletzt in einem weiten Bogen um die große Glocke. Flimm klopfte vorsichtig an jede Glocke, ohne sie anzuschlagen, und hielt lauschend die Pfoten an die Ohren. Jori erinnerte sich an die Tafel: Große Glocken schwingen langsamer und klingen tiefer als kleine.",
+  "question": "Welche Glocke erzeugt den tiefsten Ton: A die kleine, B die mittlere, C die große oder D alle gleich?",
+  "answer": "C, die große Glocke!",
+  "after": "Jori zog behutsam am Seil der großen Kristallglocke. Ein tiefer, warmer Ton rollte über den Echosee. Flimm hüpfte vor Freude, und der Sternenvogel malte goldene Wellen in die Luft. Die Wellen liefen durch den Boden, bis sich ein Tor aus Winterlicht öffnete. Dahinter lag ein verschneiter Hof mit leuchtenden Tannen und einer breiten Spur aus Klangsteinen. Jori ging voraus, Flimm sprang neben ihr, und der Sternenvogel ließ den Weg funkeln.",
+  "cliff": "Am Ende der Spur lagen vier Klangsteine. Auf dem ersten leuchtete ein Sternpunkt, auf dem zweiten zwei und auf dem dritten drei. Der vierte war leer. Daneben schwebten die Zahlen zwei, drei, vier und fünf. Eine Tafel fragte: Welche Zahl gehört zum vierten Klangstein?",
+  "riddle": {
+    "type": "identify_largest_bell_for_deepest_tone",
+    "question": "Welche Glocke erzeugt den tiefsten Ton: A die kleine, B die mittlere, C die große oder D alle gleich?",
+    "answer": "C – die große Glocke",
+    "evidence_in_story": "Die Glocken unterscheiden sich klar in ihrer Größe; die Tafel erklärt, dass große Glocken langsamer schwingen und tiefer klingen.",
+    "pause_seconds": 7
+  },
+  "clue_mode": "size_and_pitch",
+  "clues": [
+    "Kleine Glocke: leicht und schmal",
+    "Mittlere Glocke: breiter",
+    "Große Glocke: größte Schwingfläche",
+    "Große Glocken klingen tiefer"
+  ],
+  "correct": 2,
+  "puzzle_visual": "Ein TikTok-sicheres Rätselschild zeigt die kleine, mittlere und große Glocke sowie A kleine, B mittlere, C große, D alle gleich vollständig zwischen x=60 und x=540.",
+  "continuity": "Setzt ohne Zeitsprung am Glocken-Cliffhanger aus Folge 062 ein.",
+  "voice": {
+    "provider": "Gemini TTS 3.8",
+    "model": "gemini-3.8-flash-lite-tts",
+    "speaker_id": "Sulafat"
+  },
+  "tts_status": "pending_verified_free_tier",
+  "scene_briefs": [
+    "Direkter Anschluss: Jori, Flimm und Sternenvogel vor drei Kristallglocken in klein, mittel und groß.",
+    "Jori vergleicht sichtbar die Größen der drei Glocken.",
+    "Sternenvogel umkreist die große Glocke; Flimm lauscht mit den Pfoten an den Ohren.",
+    "Rätselszene mit drei Glockengrößen und den Optionen A klein, B mittel, C groß, D alle gleich.",
+    "Lösung: Jori zieht am Seil der großen Glocke; tiefe goldene Klangwellen, Flimm jubelt.",
+    "Ein Tor aus Winterlicht öffnet sich zu einem verschneiten Hof; die drei überqueren eine Klangsteinspur.",
+    "Cliffhanger: vier Klangsteine mit einem, zwei, drei und leerem vierten Sternpunkt; Zahlen zwei, drei, vier, fünf."
+  ],
+  "visuals": [
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-063-v1/scene-01.png",
+      "scene": 1,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-063-v1/scene-02.png",
+      "scene": 2,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-063-v1/scene-03.png",
+      "scene": 3,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-063-v1/scene-04.png",
+      "scene": 4,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-063-v1/scene-05.png",
+      "scene": 5,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-063-v1/scene-06.png",
+      "scene": 6,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-063-v1/scene-07.png",
+      "scene": 7,
+      "generated": true
+    }
+  ],
+  "created_at": "2026-12-18T08:13:00+01:00",
+  "status": "STORY_READY_SEVEN_NEW_IMAGES_IMPORTED",
+  "previous_cliffhanger": "Am anderen Ufer hingen drei Kristallglocken: eine kleine, eine mittlere und eine große. Auf einer Tafel stand: Der tiefste Klang gehört der größten Glocke. Darunter fragte sie: Welche Glocke müssen Jori und Flimm anschlagen, um den tiefsten Ton zu hören?",
+  "narration": "Am anderen Ufer hingen drei Kristallglocken: eine kleine, eine mittlere und eine große. Auf einer Tafel stand: Der tiefste Klang gehört der größten Glocke. Darunter fragte sie: Welche Glocke müssen Jori und Flimm anschlagen, um den tiefsten Ton zu hören? [[SEGMENT]] Jori stellte sich zwischen die drei Glocken und verglich ihre Größen. Die kleine Glocke war leicht und schmal, die mittlere breiter, und die große spannte sich wie ein funkelndes Dach über ihnen. Der Sternenvogel flog erst um die kleine, dann um die mittlere und zuletzt in einem weiten Bogen um die große Glocke. Flimm klopfte vorsichtig an jede Glocke, ohne sie anzuschlagen, und hielt lauschend die Pfoten an die Ohren. Jori erinnerte sich an die Tafel: Große Glocken schwingen langsamer und klingen tiefer als kleine. [[SEGMENT]] Welche Glocke erzeugt den tiefsten Ton: A die kleine, B die mittlere, C die große oder D alle gleich? [[PAUSE:7]] C, die große Glocke! Jori zog behutsam am Seil der großen Kristallglocke. Ein tiefer, warmer Ton rollte über den Echosee. Flimm hüpfte vor Freude, und der Sternenvogel malte goldene Wellen in die Luft. Die Wellen liefen durch den Boden, bis sich ein Tor aus Winterlicht öffnete. Dahinter lag ein verschneiter Hof mit leuchtenden Tannen und einer breiten Spur aus Klangsteinen. Jori ging voraus, Flimm sprang neben ihr, und der Sternenvogel ließ den Weg funkeln. Am Ende der Spur lagen vier Klangsteine. Auf dem ersten leuchtete ein Sternpunkt, auf dem zweiten zwei und auf dem dritten drei. Der vierte war leer. Daneben schwebten die Zahlen zwei, drei, vier und fünf. Eine Tafel fragte: Welche Zahl gehört zum vierten Klangstein?",
+  "narration_tts": "Am anderen Ufer hingen drei Kristallglocken: eine kleine, eine mittlere und eine große. Auf einer Tafel stand: Der tiefste Klang gehört der größten Glocke. Darunter fragte sie: Welche Glocke müssen Jori und Flimm anschlagen, um den tiefsten Ton zu hören? [[SEGMENT]] Jori stellte sich zwischen die drei Glocken und verglich ihre Größen. Die kleine Glocke war leicht und schmal, die mittlere breiter, und die große spannte sich wie ein funkelndes Dach über ihnen. Der Sternenvogel flog erst um die kleine, dann um die mittlere und zuletzt in einem weiten Bogen um die große Glocke. Flimm klopfte vorsichtig an jede Glocke, ohne sie anzuschlagen, und hielt lauschend die Pfoten an die Ohren. Jori erinnerte sich an die Tafel: Große Glocken schwingen langsamer und klingen tiefer als kleine. [[SEGMENT]] Welche Glocke erzeugt den tiefsten Ton: A die kleine, B die mittlere, C die große oder D alle gleich? [[PAUSE:7]] C, die große Glocke! Jori zog behutsam am Seil der großen Kristallglocke. Ein tiefer, warmer Ton rollte über den Echosee. Flimm hüpfte vor Freude, und der Sternenvogel malte goldene Wellen in die Luft. Die Wellen liefen durch den Boden, bis sich ein Tor aus Winterlicht öffnete. Dahinter lag ein verschneiter Hof mit leuchtenden Tannen und einer breiten Spur aus Klangsteinen. Jori ging voraus, Flimm sprang neben ihr, und der Sternenvogel ließ den Weg funkeln. Am Ende der Spur lagen vier Klangsteine. Auf dem ersten leuchtete ein Sternpunkt, auf dem zweiten zwei und auf dem dritten drei. Der vierte war leer. Daneben schwebten die Zahlen zwei, drei, vier und fünf. Eine Tafel fragte: Welche Zahl gehört zum vierten Klangstein?"
+}
