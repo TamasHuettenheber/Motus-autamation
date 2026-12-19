@@ -1,0 +1,88 @@
+name: Jori & Flimm — Folge 064 Buffer release
+
+on:
+  push:
+    branches:
+      - feature/jori-flimm-neustart-folge001
+    paths:
+      - kids/jori-flimm/relaunch-v2/episode_064_release_record.json
+
+permissions:
+  contents: read
+
+concurrency:
+  group: jori-episode-064-buffer-release
+  cancel-in-progress: false
+
+jobs:
+  validate-and-schedule:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: feature/jori-flimm-neustart-folge001
+          fetch-depth: 1
+          sparse-checkout: |
+            kids/jori-flimm/relaunch-v2/episode_064_release_record.json
+            kids/jori-flimm/relaunch-v2/episode_064_story_draft.json
+            kids/jori-flimm/relaunch-v2/audio-cache/episode-064
+            kids/jori-flimm/relaunch-v2/scripts/github_followup_buffer.py
+            published/jori-flimm-2026-12-24-e064-v1.mp4
+      - name: Install isolated static FFmpeg probe tools
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/ffmpeg-tools" "$RUNNER_TEMP/bin"
+          npm --silent install --prefix "$RUNNER_TEMP/ffmpeg-tools" ffmpeg-static@5.2.0 ffprobe-static@3.1.0
+          ln -sf "$(node -p "require('$RUNNER_TEMP/ffmpeg-tools/node_modules/ffmpeg-static')")" "$RUNNER_TEMP/bin/ffmpeg"
+          ln -sf "$(node -p "require('$RUNNER_TEMP/ffmpeg-tools/node_modules/ffprobe-static').path")" "$RUNNER_TEMP/bin/ffprobe"
+          chmod +x "$RUNNER_TEMP/bin/ffmpeg" "$RUNNER_TEMP/bin/ffprobe"
+          echo "$RUNNER_TEMP/bin" >> "$GITHUB_PATH"
+      - name: Verify approval, final QC, holiday exception and actual animated MP4
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json,re,subprocess
+          from pathlib import Path
+          from datetime import datetime
+          base=Path('kids/jori-flimm/relaunch-v2')
+          r=json.loads((base/'episode_064_release_record.json').read_text(encoding='utf-8'))
+          assert r['episode_number']==64 and r['title']=='Ein Weihnachtslicht für euch'
+          assert r['user_approved_for_publication'] is True and r['status'] in {'READY_FOR_BUFFER','SCHEDULED'}
+          if r['status']=='SCHEDULED':
+              assert r.get('buffer_status')=='scheduled'
+              assert re.fullmatch(r'[0-9a-f]{24}',r.get('buffer_post_id',''))
+              assert r.get('buffer_channel_id')=='6ad948ea778b240e2f839607'
+              assert r.get('buffer_due_at')=='2026-12-24T13:00:00.000Z'
+          assert r['render_qc_passed'] is True and isinstance(r['final_qc_run_id'],int) and r['final_qc_run_id']>0
+          assert isinstance(r['preview_run_id'],int) and r['preview_run_id']>0 and isinstance(r['queue_check_run_id'],int) and r['queue_check_run_id']>0
+          assert r['target_channel']=='@jori.flimm'
+          assert datetime.fromisoformat(r['target_due_at']).isoformat(timespec='minutes')=='2026-12-24T14:00+01:00'
+          assert r['episode_type']=='holiday_special_christmas' and r['riddle_exception_verified'] is True
+          assert r['three_new_backgrounds'] is True and r['separate_character_layers'] is True
+          assert r['jori_body_gesture_mouth_motion'] is True and r['flimm_hop_gesture_motion'] is True
+          assert r['starbird_flight_sparkle_motion'] is True and r['original_song_verified'] is True
+          assert r['actual_mp4_visual_spotcheck'] is True and r['full_bleed_right_edge_checked'] is True
+          assert r['tiktok_safezone_checked'] is True and r['tiktok_safezone_content_right_edge_px']<=540
+          p=Path(r['video_path']);assert p.is_file() and p.stat().st_size>1_000_000
+          probe=json.loads(subprocess.check_output(['ffprobe','-v','error','-show_entries','stream=codec_type,codec_name,width,height','-show_entries','format=duration,size','-of','json',str(p)],text=True))
+          streams=probe['streams'];assert len(streams)==2,streams
+          v=next(x for x in streams if x['codec_type']=='video');a=next(x for x in streams if x['codec_type']=='audio')
+          assert (v['codec_name'],v['width'],v['height'])==('h264',720,1280),v
+          assert a['codec_name']=='aac',a
+          duration=float(probe['format']['duration']);assert 35<=duration<=45,duration
+          timeline=json.loads((base/'audio-cache/episode-064/voice-timeline.json').read_text(encoding='utf-8'))
+          assert [x['kind'] for x in timeline['items']]==['speech','speech','song','speech']
+          assert 35<=float(timeline['duration'])<=44.5 and not any(x['kind']=='pause' for x in timeline['items'])
+          e=json.loads((base/'episode_064_story_draft.json').read_text(encoding='utf-8'))
+          assert e['holiday_exception']['source_commit']=='469aeac5c3e8ad6c501269ae600ed290f998eefa'
+          assert e['riddle'] is None and e['pause_seconds']==0 and e['solution'] is None and e['cliffhanger'] is None
+          print('JORI_E064_RELEASE_ANIMATED_MP4_OK',json.dumps({'duration':duration,'safe_right':540,'original_song':True},ensure_ascii=False))
+          PY
+      - name: Schedule approved episode on the verified Jori TikTok channel
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: python3 kids/jori-flimm/relaunch-v2/scripts/github_followup_buffer.py --episode 64
+
+# E064 isolated Christmas release for 2026-12-24 14:00 Europe/Berlin; exact-once scheduling still performs a live Buffer check.
