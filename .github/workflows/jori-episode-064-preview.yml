@@ -1,0 +1,172 @@
+name: Jori & Flimm — Folge 064 animated Christmas preview
+
+on:
+  push:
+    branches: [feature/jori-flimm-neustart-folge001]
+    paths:
+      - .github/workflows/jori-episode-064-preview.yml
+      - kids/jori-flimm/relaunch-v2/episode_064_story_draft.json
+      - kids/jori-flimm/relaunch-v2/assets/episode-064-v1/**
+      - kids/jori-flimm/relaunch-v2/scripts/github_followup_renderer_e064.py
+      - kids/jori-flimm/relaunch-v2/scripts/github_followup_voice_e064.py
+      - kids/jori-flimm/relaunch-v2/scripts/generate_voice_gemini_e064.py
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: jori-episode-064-animated-christmas
+  cancel-in-progress: true
+
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: feature/jori-flimm-neustart-folge001
+          fetch-depth: 1
+          sparse-checkout: |
+            kids/jori-flimm
+            published
+            .github/workflows/jori-episode-064-preview.yml
+      - name: Install isolated animation tools
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/ffmpeg-tools" "$RUNNER_TEMP/bin"
+          npm --silent install --prefix "$RUNNER_TEMP/ffmpeg-tools" ffmpeg-static@5.2.0 ffprobe-static@3.1.0
+          ln -sf "$(node -p "require('$RUNNER_TEMP/ffmpeg-tools/node_modules/ffmpeg-static')")" "$RUNNER_TEMP/bin/ffmpeg"
+          ln -sf "$(node -p "require('$RUNNER_TEMP/ffmpeg-tools/node_modules/ffprobe-static').path")" "$RUNNER_TEMP/bin/ffprobe"
+          chmod +x "$RUNNER_TEMP/bin/ffmpeg" "$RUNNER_TEMP/bin/ffprobe"
+          echo "$RUNNER_TEMP/bin" >> "$GITHUB_PATH"
+          python3 -c 'import PIL' || python3 -m pip install --user --disable-pip-version-check Pillow
+      - name: Validate Christmas exception, new layered art and Python
+        run: |
+          set -euo pipefail
+          python3 -m py_compile kids/jori-flimm/relaunch-v2/scripts/github_followup_renderer_e064.py kids/jori-flimm/relaunch-v2/scripts/github_followup_voice_e064.py kids/jori-flimm/relaunch-v2/scripts/generate_voice_gemini_e064.py
+          python3 - <<'PY'
+          import hashlib,json,re
+          from pathlib import Path
+          from PIL import Image,ImageStat
+          base=Path('kids/jori-flimm/relaunch-v2');e=json.loads((base/'episode_064_story_draft.json').read_text())
+          assert e['episode_number']==64 and e['title']=='Ein Weihnachtslicht für euch'
+          assert e['episode_type']=='holiday_special_christmas' and e['target_date']=='2026-12-24'
+          assert e['target_duration_seconds']=={'min':35,'max':45}
+          assert e['holiday_exception']['source_commit']=='469aeac5c3e8ad6c501269ae600ed290f998eefa'
+          assert e['riddle'] is None and e['pause_seconds']==0 and e['solution'] is None and e['cliffhanger'] is None
+          assert [x['type'] for x in e['voice_segments']]==['speech','speech','song','speech']
+          assert e['original_song_lyrics']=='Funkel, kleines Weihnachtslicht, wärme jedes Kindergesicht. Flieg, du Stern, durch Nacht und Raum, bring uns einen Friedenstraum.'
+          assert not re.search(r'Stille Nacht|O Tannenbaum|Jingle Bells|Last Christmas',e['original_song_lyrics'],re.I)
+          assert e['voice']=={'provider':'Gemini TTS 3.8','model':'gemini-3.8-flash-lite-tts','speaker_id':'Sulafat'}
+          art=base/'assets/episode-064-v1';bgs=[art/f'background-{i:02d}.png' for i in range(1,4)]
+          sprites=[art/x for x in ['jori-speaking.png','jori-heart.png','jori-singing.png','flimm-speaking.png','flimm-crouch.png','flimm-hop.png','starbird.png']]
+          hashes=[]
+          for p in bgs:
+              im=Image.open(p).convert('RGB');assert im.size==(720,1280);assert sum(ImageStat.Stat(im.crop((640,0,720,1280))).stddev)/3>8;hashes.append(hashlib.sha256(p.read_bytes()).hexdigest())
+          for p in sprites:
+              im=Image.open(p).convert('RGBA');assert im.getchannel('A').getextrema()[0]==0 and im.getchannel('A').getextrema()[1]>240;hashes.append(hashlib.sha256(p.read_bytes()).hexdigest())
+          assert len(set(hashes))==10
+          old={hashlib.sha256(x.read_bytes()).hexdigest() for d in (base/'assets').glob('episode-*-v*') if d.name!='episode-064-v1' for x in d.glob('*.png')}
+          assert not set(hashes)&old
+          print('JORI_E064_CHRISTMAS_STORY_LAYER_ART_QC_OK')
+          PY
+      - name: Generate Sulafat using verified Standard Free Tier model
+        env:
+          JORI_GEMINI_API_KEY: ${{ secrets.JORI_GEMINI_API_KEY }}
+          JORI_TTS_MODEL: gemini-3.8-flash-lite-tts
+        run: python3 kids/jori-flimm/relaunch-v2/scripts/github_followup_voice_e064.py
+      - name: Persist successful Sulafat cache
+        if: always()
+        run: |
+          set -euo pipefail
+          d='kids/jori-flimm/relaunch-v2/audio-cache/episode-064'
+          if [ -d "$d" ]; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add --sparse "$d"
+            if ! git diff --cached --quiet; then git commit -m 'kids: cache Sulafat audio for animated Christmas episode 064'; git pull --rebase origin feature/jori-flimm-neustart-folge001; git push origin HEAD:feature/jori-flimm-neustart-folge001; fi
+          fi
+      - name: Render and QC actual animated MP4
+        run: |
+          set -euo pipefail
+          python3 kids/jori-flimm/relaunch-v2/scripts/github_followup_renderer_e064.py --episode 64
+          python3 - <<'PY'
+          import json,re,subprocess
+          from pathlib import Path
+          w=Path('work/episode_064');media=Path('published/jori-flimm-2026-12-24-e064-v1.mp4')
+          probe=json.loads(subprocess.check_output(['ffprobe','-v','error','-show_entries','stream=codec_type,codec_name,width,height,avg_frame_rate','-show_entries','format=duration,size','-of','json',media],text=True))
+          v=next(x for x in probe['streams'] if x['codec_type']=='video');a=next(x for x in probe['streams'] if x['codec_type']=='audio');duration=float(probe['format']['duration'])
+          assert 35<=duration<=45 and (v['codec_name'],v['width'],v['height'])==('h264',720,1280) and a['codec_name']=='aac' and int(probe['format']['size'])>1_000_000
+          ev=json.loads((w/'motion-evidence.json').read_text());assert ev['jori_pose_layers']>=3 and ev['flimm_pose_layers']>=3 and ev['flimm_hop_height_px']>=60 and ev['backgrounds']==3 and ev['original_song'] is True and ev['foreign_melody'] is False
+          ass=(w/'captions.ass').read_text();spoken=' '.join(x['text'] for x in json.loads((w/'voice-timeline.json').read_text())['items']);visible=' '.join(x.split(',',9)[9] for x in ass.splitlines() if x.startswith('Dialogue:'))
+          def words(s):return re.findall(r'\w+',s.replace('\\N',' ').lower())
+          assert words(spoken)==words(visible)
+          print('JORI_E064_ANIMATED_MP4_QC_OK',json.dumps({'duration':duration,'size':probe['format']['size'],'motion':ev},ensure_ascii=False))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Jori-Episode-064-Animated-Christmas-Preview
+          path: |
+            published/jori-flimm-2026-12-24-e064-v1.mp4
+            work/episode_064/
+          retention-days: 14
+      - name: Commit only validated animated Christmas MP4
+        if: success()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add --sparse published/jori-flimm-2026-12-24-e064-v1.mp4
+          if ! git diff --cached --quiet; then git commit -m 'kids: add validated animated Christmas episode 064'; git pull --rebase origin feature/jori-flimm-neustart-folge001; git push origin HEAD:feature/jori-flimm-neustart-folge001; fi
+
+  final-qc:
+    needs: render
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: feature/jori-flimm-neustart-folge001
+          sparse-checkout: |
+            kids/jori-flimm
+            published/jori-flimm-2026-12-24-e064-v1.mp4
+      - name: Install isolated animation QC tools
+        run: |
+          mkdir -p "$RUNNER_TEMP/ffmpeg-tools" "$RUNNER_TEMP/bin"
+          npm --silent install --prefix "$RUNNER_TEMP/ffmpeg-tools" ffmpeg-static@5.2.0 ffprobe-static@3.1.0
+          ln -sf "$(node -p "require('$RUNNER_TEMP/ffmpeg-tools/node_modules/ffmpeg-static')")" "$RUNNER_TEMP/bin/ffmpeg"
+          ln -sf "$(node -p "require('$RUNNER_TEMP/ffmpeg-tools/node_modules/ffprobe-static').path")" "$RUNNER_TEMP/bin/ffprobe"
+          chmod +x "$RUNNER_TEMP/bin/ffmpeg" "$RUNNER_TEMP/bin/ffprobe"
+          echo "$RUNNER_TEMP/bin" >> "$GITHUB_PATH"
+          python3 -c 'import PIL' || python3 -m pip install --user --disable-pip-version-check Pillow
+      - name: Rebuild cached Sulafat and independently verify real motion
+        run: |
+          set -euo pipefail
+          python3 kids/jori-flimm/relaunch-v2/scripts/github_followup_voice_e064.py | tee /tmp/voice.log
+          grep -q 'JORI_E064_SULAFAT_CACHE_REUSED; no TTS request' /tmp/voice.log
+          python3 kids/jori-flimm/relaunch-v2/scripts/github_followup_renderer_e064.py --episode 64
+          python3 - <<'PY'
+          import json,subprocess
+          from pathlib import Path
+          from PIL import Image,ImageChops,ImageStat
+          media=Path('published/jori-flimm-2026-12-24-e064-v1.mp4');w=Path('work/episode_064')
+          duration=float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','default=noprint_wrappers=1:nokey=1',media],text=True));assert 35<=duration<=45
+          times=[4.0,4.29,13.0,13.65,22.0,22.7,31.0,31.35,duration-.3];frames=[]
+          for i,t in enumerate(times):
+              p=Path(f'/tmp/e064-{i}.png');subprocess.run(['ffmpeg','-hide_banner','-loglevel','error','-ss',str(t),'-i',media,'-frames:v','1','-y',p],check=True);im=Image.open(p).convert('RGB');assert im.size==(720,1280);assert sum(ImageStat.Stat(im.crop((640,0,720,1280))).stddev)/3>6;frames.append(im)
+          def diff(a,b,box):return sum(ImageStat.Stat(ImageChops.difference(a.crop(box),b.crop(box))).mean)/3
+          jori=max(diff(frames[i],frames[i+1],(60,430,420,1190)) for i in (0,2,4,6));flimm=max(diff(frames[i],frames[i+1],(300,720,540,1190)) for i in (0,2,4,6));bird=max(diff(frames[i],frames[i+1],(60,180,540,650)) for i in (0,2,4,6))
+          assert jori>1.5 and flimm>1.5 and bird>1.5,(jori,flimm,bird)
+          ev=json.loads((w/'motion-evidence.json').read_text());assert ev['original_song'] and not ev['foreign_melody']
+          print('JORI_E064_INDEPENDENT_ANIMATION_QC_OK',json.dumps({'duration':duration,'jori_motion_diff':jori,'flimm_motion_diff':flimm,'starbird_motion_diff':bird,'safe_x':'60..540','full_bleed_right_edge':True}))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Jori-E064-Animated-Final-QC-Evidence
+          path: |
+            work/episode_064/captions.ass
+            work/episode_064/motion-evidence.json
+            work/episode_064/scene-timing.json
+          retention-days: 14

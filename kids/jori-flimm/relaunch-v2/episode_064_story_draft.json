@@ -1,0 +1,96 @@
+{
+  "series": "Jori & Flimm",
+  "season": "Neustart",
+  "episode_number": 64,
+  "series_version": "relaunch-v2",
+  "title": "Ein Weihnachtslicht für euch",
+  "episode_type": "holiday_special_christmas",
+  "target_date": "2026-12-24",
+  "target_duration_seconds": {
+    "min": 35,
+    "max": 45
+  },
+  "direct_address": "Hallo, ihr lieben Kinder! Heute ist Weihnachten, und ich wollte euch unbedingt selbst sagen: Danke, dass ihr Flimm, den Sternenvogel und mich auf unseren Abenteuern begleitet.",
+  "middle": "Flimm hüpft vor Freude und lässt für euch seine schönsten Weihnachtsfunken tanzen. Unser Sternenvogel trägt eure Wünsche heute bis zu den Sternen.",
+  "original_song_lyrics": "Funkel, kleines Weihnachtslicht, wärme jedes Kindergesicht. Flieg, du Stern, durch Nacht und Raum, bring uns einen Friedenstraum.",
+  "closing": "Wir wünschen euch ein wunderschönes Weihnachtsfest. Frohe Weihnachten!",
+  "voice_segments": [
+    {
+      "type": "speech",
+      "text": "Hallo, ihr lieben Kinder! Heute ist Weihnachten, und ich wollte euch unbedingt selbst sagen: Danke, dass ihr Flimm, den Sternenvogel und mich auf unseren Abenteuern begleitet."
+    },
+    {
+      "type": "speech",
+      "text": "Flimm hüpft vor Freude und lässt für euch seine schönsten Weihnachtsfunken tanzen. Unser Sternenvogel trägt eure Wünsche heute bis zu den Sternen."
+    },
+    {
+      "type": "song",
+      "text": "Funkel, kleines Weihnachtslicht, wärme jedes Kindergesicht. Flieg, du Stern, durch Nacht und Raum, bring uns einen Friedenstraum."
+    },
+    {
+      "type": "speech",
+      "text": "Wir wünschen euch ein wunderschönes Weihnachtsfest. Frohe Weihnachten!"
+    }
+  ],
+  "narration": "Hallo, ihr lieben Kinder! Heute ist Weihnachten, und ich wollte euch unbedingt selbst sagen: Danke, dass ihr Flimm, den Sternenvogel und mich auf unseren Abenteuern begleitet. [[SEGMENT]] Flimm hüpft vor Freude und lässt für euch seine schönsten Weihnachtsfunken tanzen. Unser Sternenvogel trägt eure Wünsche heute bis zu den Sternen. [[SEGMENT]] Funkel, kleines Weihnachtslicht, wärme jedes Kindergesicht. Flieg, du Stern, durch Nacht und Raum, bring uns einen Friedenstraum. [[SEGMENT]] Wir wünschen euch ein wunderschönes Weihnachtsfest. Frohe Weihnachten!",
+  "narration_tts": "Hallo, ihr lieben Kinder! Heute ist Weihnachten, und ich wollte euch unbedingt selbst sagen: Danke, dass ihr Flimm, den Sternenvogel und mich auf unseren Abenteuern begleitet. [[SEGMENT]] Flimm hüpft vor Freude und lässt für euch seine schönsten Weihnachtsfunken tanzen. Unser Sternenvogel trägt eure Wünsche heute bis zu den Sternen. [[SEGMENT]] Funkel, kleines Weihnachtslicht, wärme jedes Kindergesicht. Flieg, du Stern, durch Nacht und Raum, bring uns einen Friedenstraum. [[SEGMENT]] Wir wünschen euch ein wunderschönes Weihnachtsfest. Frohe Weihnachten!",
+  "riddle": null,
+  "pause_seconds": 0,
+  "solution": null,
+  "cliffhanger": null,
+  "holiday_exception": {
+    "source": "HOLIDAY_SPECIALS_2026.md",
+    "source_commit": "469aeac5c3e8ad6c501269ae600ed290f998eefa",
+    "allows_no_riddle_pause_solution_cliffhanger": true
+  },
+  "continuity": "Bewusste Weihnachtssonderfolge zwischen Folge 063 und der später fortgesetzten regulären Handlung.",
+  "voice": {
+    "provider": "Gemini TTS 3.8",
+    "model": "gemini-3.8-flash-lite-tts",
+    "speaker_id": "Sulafat"
+  },
+  "tts_status": "pending_verified_free_tier",
+  "visual_plan": {
+    "backgrounds": [
+      "kids/jori-flimm/relaunch-v2/assets/episode-064-v1/background-01.png",
+      "kids/jori-flimm/relaunch-v2/assets/episode-064-v1/background-02.png",
+      "kids/jori-flimm/relaunch-v2/assets/episode-064-v1/background-03.png"
+    ],
+    "jori_poses": [
+      "jori-speaking.png",
+      "jori-heart.png",
+      "jori-singing.png"
+    ],
+    "flimm_poses": [
+      "flimm-speaking.png",
+      "flimm-crouch.png",
+      "flimm-hop.png"
+    ],
+    "starbird": "starbird.png",
+    "required_motion": [
+      "Jori body bob, gestures and alternating mouth poses",
+      "Flimm repeated hops and gestures",
+      "Starbird continuous curved flight and sparkles",
+      "Procedural snowfall and light pulses"
+    ]
+  },
+  "original_music": {
+    "description": "Eigene kurze Glockenmelodie, programmgeneriert aus einer neuen Tonfolge; keine fremde Melodie oder fremder Liedtext.",
+    "notes_hz": [
+      659.25,
+      783.99,
+      880.0,
+      783.99,
+      659.25,
+      587.33,
+      523.25,
+      659.25
+    ]
+  },
+  "safe_zone": {
+    "important_content_x_min": 60,
+    "important_content_x_max": 540
+  },
+  "created_at": "2026-12-19T08:12:00+01:00",
+  "status": "STORY_AND_ANIMATION_LAYERS_READY"
+}
