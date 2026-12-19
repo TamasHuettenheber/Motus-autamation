@@ -1,32 +1,44 @@
 {
   "series": "Jori & Flimm",
   "branch": "feature/jori-flimm-neustart-folge001",
-  "updated_at": "2026-12-18T08:38:00+01:00",
-  "latest_fully_qc_episode": 63,
-  "latest_scheduled_episode": 63,
-  "next_episode_number": 64,
-  "latest_title": "Der tiefste Klang der Kristallglocke",
-  "next_continuity_anchor": "Am Ende der Spur lagen vier Klangsteine. Auf dem ersten leuchtete ein Sternpunkt, auf dem zweiten zwei und auf dem dritten drei. Der vierte war leer. Daneben schwebten die Zahlen zwei, drei, vier und fünf. Eine Tafel fragte: Welche Zahl gehört zum vierten Klangstein?",
-  "video_path": "published/jori-flimm-2026-12-23-e063-v1.mp4",
+  "updated_at": "2026-12-19T08:42:00+01:00",
+  "latest_fully_qc_episode": 64,
+  "latest_scheduled_episode": 64,
+  "next_episode_number": 65,
+  "latest_title": "Ein Weihnachtslicht für euch",
+  "next_continuity_anchor": "Am Ende der Folge 063 lagen vier Klangsteine. Auf dem ersten leuchtete ein Sternpunkt, auf dem zweiten zwei und auf dem dritten drei. Der vierte war leer. Daneben schwebten die Zahlen zwei, drei, vier und fünf. Eine Tafel fragte: Welche Zahl gehört zum vierten Klangstein? Folge 064 war die datumsgebundene Weihnachtsansprache; Folge 065 setzt diesen offenen Standard-Cliffhanger fort.",
+  "video_path": "published/jori-flimm-2026-12-24-e064-v1.mp4",
   "buffer": {
-    "post_id": "6b24e27453ff05cb290d58a0",
+    "post_id": "6b2634fe4d1fecd24a944042",
     "status": "scheduled",
     "channel": "@jori.flimm",
     "channel_id": "6ad948ea778b240e2f839607",
-    "due_at": "2026-12-23T13:00:00.000Z",
-    "local_time": "2026-12-23T14:00:00+01:00"
+    "due_at": "2026-12-24T13:00:00.000Z",
+    "local_time": "2026-12-24T14:00:00+01:00"
   },
   "evidence": {
-    "queue_precheck_run_id": 50245939386,
-    "preview_run_id": 50247862038,
-    "final_qc_run_id": 50247862038,
-    "release_run_id": 50249319336,
-    "postcheck_run_id": 50249602733
+    "queue_precheck_run_id": 50458003383,
+    "preview_run_id": 50460197506,
+    "final_qc_run_id": 50460197506,
+    "release_run_id": 50460928127,
+    "postcheck_run_id": 50461111680,
+    "preview_artifact_id": 17298468991,
+    "final_qc_artifact_id": 17297669838
+  },
+  "episode_064_holiday_exception": {
+    "status": "scheduled_exactly_once",
+    "source_commit": "469aeac5c3e8ad6c501269ae600ed290f998eefa",
+    "duration_seconds": 41.0,
+    "actual_animation_qc": true,
+    "original_song": true,
+    "riddle_pause_solution_cliffhanger_omitted_as_authorized": true
   },
   "holiday_reservations": {
     "christmas": {
       "date": "2026-12-24",
-      "expected_episode_if_daily_contiguous": 64
+      "expected_episode_if_daily_contiguous": 64,
+      "fulfilled_by_episode": 64,
+      "buffer_post_id": "6b2634fe4d1fecd24a944042"
     },
     "new_years_eve": {
       "date": "2026-12-31",
