@@ -1,0 +1,36 @@
+{
+  "items": [
+    {
+      "kind": "speech",
+      "text": "Hallo, ihr lieben Kinder! Heute ist Weihnachten, und ich wollte euch unbedingt selbst sagen: Danke, dass ihr Flimm, den Sternenvogel und mich auf unseren Abenteuern begleitet.",
+      "start": 0.0,
+      "end": 11.796,
+      "duration": 11.796
+    },
+    {
+      "kind": "speech",
+      "text": "Flimm hüpft vor Freude und lässt für euch seine schönsten Weihnachtsfunken tanzen. Unser Sternenvogel trägt eure Wünsche heute bis zu den Sternen.",
+      "start": 12.209,
+      "end": 23.181,
+      "duration": 10.972
+    },
+    {
+      "kind": "song",
+      "text": "Funkel, kleines Weihnachtslicht, wärme jedes Kindergesicht. Flieg, du Stern, durch Nacht und Raum, bring uns einen Friedenstraum.",
+      "start": 23.593,
+      "end": 34.684,
+      "duration": 11.091
+    },
+    {
+      "kind": "speech",
+      "text": "Wir wünschen euch ein wunderschönes Weihnachtsfest. Frohe Weihnachten!",
+      "start": 35.096,
+      "end": 40.5,
+      "duration": 5.404
+    }
+  ],
+  "duration": 40.514,
+  "provider": "Gemini TTS 3.8",
+  "speaker_id": "Sulafat",
+  "tempo": 1.091852
+}
