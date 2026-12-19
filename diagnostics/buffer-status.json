@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-18T23:35:01.053489+00:00",
+  "checked_at_utc": "2026-12-19T10:38:41.388556+00:00",
   "organization": {
     "id": "6ab500dfc949088b0ba1e58f",
     "name": "My organization"
@@ -118,15 +118,15 @@
     {
       "id": "6b2465511944729d88906b1f",
       "text": "Du stellst fest, dass dein bisheriger Weg nicht mehr zu deinem Leben passt und der alte Plan dich nur noch ausbremst. Es ist völlig normal, dass sich Bedürfnisse ändern. Erkläre dir heute ganz bewusst, was du in den letzten Monaten dazugelernt hast und warum deine Prioritäten heute woanders liegen. Eine kluge Kurskorrektur ist niemals ein Scheitern, sondern ein Zeichen echter Weiterentwicklung. Speichere diesen Beitrag, um dich bei deinem nächsten Richtungswechsel daran zu erinnern.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Wild Waters (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-19T06:00:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-19T06:02:56.710Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7720890995679808801",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-19-0700.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b2465511944729d88906b1f_video.mp4"
         }
       ]
     },
