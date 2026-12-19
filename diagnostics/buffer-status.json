@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-19T15:49:21.822285+00:00",
+  "checked_at_utc": "2026-12-19T19:44:12.643058+00:00",
   "organization": {
     "id": "6ab500dfc949088b0ba1e58f",
     "name": "My organization"
@@ -88,15 +88,15 @@
     {
       "id": "6b2464b9c0c7ba1de15d4ab5",
       "text": "Ein guter Freund bietet dir spontan seine Unterstützung an, und dein erster Impuls ist es, sofort darüber nachzudenken, wie du dich dafür revanchieren kannst. Doch echte Zuneigung funktioniert völlig ohne gegenseitige Schuldenlisten. Nimm das angebotene Hilfsangebot heute einfach einmal dankbar an, ohne direkt einen Ausgleich zu planen. Freundschaft ist kein kaufmännisches Tauschgeschäft, sondern lebt von gegenseitigem Vertrauen und der Bereitschaft, sich fallen zu lassen. Folge unserem Kanal für tägliche Impulse zu einem starken Miteinander.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – A Memory Away (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-19T17:30:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-19T17:33:09.928Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7721069096472726817",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-19-1830.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b2464b9c0c7ba1de15d4ab5_video.mp4"
         }
       ]
     },
