@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-19T19:44:12.643058+00:00",
+  "checked_at_utc": "2026-12-19T22:56:20.908670+00:00",
   "organization": {
     "id": "6ab500dfc949088b0ba1e58f",
     "name": "My organization"
@@ -73,15 +73,15 @@
     {
       "id": "6b2464d69ad967ec1ed522e8",
       "text": "Dein Kopf kreist um einen unbedachten Satz von heute und du ärgerst dich maßlos über deine eigene Ungeschicklichkeit. Prüfe kurz, ob eine Klärung nötig ist, und hake die Sache dann ab. Endlose Selbstvorwürfe verändern nichts mehr. Was hättest du heute stattdessen gebraucht?\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Nevermore (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-19T21:00:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-19T21:03:48.972Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7721123582843145505",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-19-2200.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b2464d69ad967ec1ed522e8_video.mp4"
         }
       ]
     },
