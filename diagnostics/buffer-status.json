@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-20T14:21:50.566639+00:00",
+  "checked_at_utc": "2026-12-20T19:14:57.829604+00:00",
   "organization": {
     "id": "6ab500dfc949088b0ba1e58f",
     "name": "My organization"
@@ -88,15 +88,15 @@
     {
       "id": "6b25b50d14ea21179789a4e4",
       "text": "Ihr erinnert euch unterschiedlich an eine gemeinsame Reise und jeder hält seine Version für richtig. Erzähle, was dir in Erinnerung geblieben ist, und lass die Sicht des anderen daneben stehen. Erlebnisse sind persönlich. Teile diesen Gedanken mit jemandem, der das gerade braucht.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Home (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-20T17:30:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-20T17:32:14.234Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7721440138928196897",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-20-1830.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b25b50d14ea21179789a4e4_video.mp4"
         }
       ]
     },
