@@ -154,3 +154,5 @@ jobs:
 # E064 exact-once Buffer postcheck 2026-12-19 08:42 Europe/Berlin
 
 # 2026-12-20 E065 live pre-production check: confirm E064 exact-once and 2026-12-25 14:00 Europe/Berlin is free.
+
+# E065 post-schedule exact-once verification 2026-12-20T08:41:00+01:00
