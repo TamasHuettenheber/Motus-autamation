@@ -1,12 +1,6 @@
 {
   "uses": [
     {
-      "output_name": "motus-2026-11-27-1200",
-      "clip_id": "work-laptop-8479274",
-      "source": "https://www.pexels.com/video/man-using-laptop-at-work-8479274/",
-      "used_at_utc": "2026-11-25T23:45:39.211427+00:00"
-    },
-    {
       "output_name": "motus-2026-11-27-2200",
       "clip_id": "work-phone-7174377",
       "source": "https://www.pexels.com/video/a-man-talking-on-the-phone-while-at-work-7174377/",
@@ -599,6 +593,12 @@
       "clip_id": "work-phone-7174377",
       "source": "https://www.pexels.com/video/a-man-talking-on-the-phone-while-at-work-7174377/",
       "used_at_utc": "2026-12-19T23:30:36.138941+00:00"
+    },
+    {
+      "output_name": "motus-2026-12-22-1830",
+      "clip_id": "friends-cafe-talk-5359021",
+      "source": "https://www.pexels.com/video/man-at-a-coffee-bar-talking-to-his-friend-5359021/",
+      "used_at_utc": "2026-12-20T22:21:05.469722+00:00"
     }
   ]
 }
