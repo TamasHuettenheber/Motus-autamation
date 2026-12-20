@@ -146,6 +146,7 @@ jobs:
               "unsichtbare_arbeit_wuerdigen": (r"\b(?:hintergrund|unsichtbar\w*|unscheinbar\w*|unauffällig\w*)\b", r"\b(?:arbeit|tätigkeit\w*|aufgabe\w*|geleistet|beitrag)\b", r"\b(?:dank\w*|anerkennung|würdig\w*|rückmeldung)\b"),
               "gute_begegnung_abends_wuerdigen": (r"\b(?:begegnung\w*|freundlich\w*\s+geste\w*|schön\w*\s+moment\w*)\b", r"\b(?:erinner\w*|wieder\s+ein|untergegangen|zurückdenk\w*|zurückblick\w*)\b", r"\b(?:gutgetan|gut\s+getan|bedeutung|bewusst|würdig\w*)\b"),
               "anfaenger_lernen_statt_perfektion": (r"\b(?:anfänger\w*|neues\s+(?:zu\s+lernen|versuch\w*|ausprobier\w*))\b", r"\b(?:lern\w*|entwicklung\w*|weiterentwicklung\w*|fehler\w*)\b", r"\b(?:erfolg\w*|standard\w*|versuch\w*|perfekt\w*|unperfekt\w*|ergebnis\w*)\b"),
+              "konflikt_verhalten_statt_charakter": (r"\b(?:streit\w*|konflikt\w*|diskussion\w*|vorwürf\w*)\b", r"\b(?:persönlich\w*|charakter)\b", r"\b(?:konkret\w*\s+(?:verhalten|handlung\w*)|belegbar\w*\s+taten)\b", r"\bcharakter\b"),
           }
           def scenario_keys(value):
               value=value.lower()
@@ -153,7 +154,7 @@ jobs:
                       if all(re.search(pattern,value) for pattern in patterns)}
           prior_scenarios=[scenario_keys(text) for text in past_editorial_texts]
           def scenario_cooldown(key):
-              return 14 if key in {"eigener_massstab_statt_erfolgsvergleich","termin_zusage_frueh_korrigieren","einladung_freiraum","gute_begegnung_abends_wuerdigen","frage_trotz_angst_stellen","handypause_wartezeit","unbequeme_aufrichtigkeit_fair_pruefen","gemeinsamen_fehler_offenlegen","persoenlichen_streit_versachlichen","abendessen_arbeitsmodus_wiedereinstieg"} else 7
+              return 14 if key in {"eigener_massstab_statt_erfolgsvergleich","termin_zusage_frueh_korrigieren","einladung_freiraum","gute_begegnung_abends_wuerdigen","frage_trotz_angst_stellen","handypause_wartezeit","unbequeme_aufrichtigkeit_fair_pruefen","gemeinsamen_fehler_offenlegen","persoenlichen_streit_versachlichen","abendessen_arbeitsmodus_wiedereinstieg", "konflikt_verhalten_statt_charakter"} else 7
           recent_scenarios={key for keys,age in zip(prior_scenarios,past_editorial_ages)
                             for key in keys if age<=scenario_cooldown(key)}
           def recent_hook_matches(card):
@@ -597,7 +598,7 @@ jobs:
                             "aushaeltst":"aushältst","souveraenitaet":"souveränität","naechsten":"nächsten",
                             "spaeter":"später","erzaehlt":"erzählt","loesungen":"lösungen","wuerdest":"würdest",
                             "wahrenaehe":"wahre Nähe","mitgefuehl":"mitgefühl","taegliche":"tägliche",
-                            "laengst":"längst","abschliessen":"abschließen","strassenbahn":"straßenbahn"}
+                            "laengst":"längst","abschliessen":"abschließen","strassenbahn":"straßenbahn","gezelt":"gezielt"}
               def correct(match):
                   source=match.group(0)
                   fixed=replacements[source.lower()]
