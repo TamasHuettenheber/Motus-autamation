@@ -1,0 +1,59 @@
+{
+  "series": "Jori & Flimm",
+  "season": "Neustart",
+  "episode_number": 65,
+  "series_version": "relaunch-v2",
+  "title": "Der vierte Klangstein",
+  "hook": "Jori kniete vor den vier Klangsteinen. Auf dem ersten leuchtete ein Sternpunkt, auf dem zweiten zwei und auf dem dritten drei. Der vierte Stein blieb dunkel. Daneben schwebten die Zahlen zwei, drei, vier und fünf.",
+  "story": "Jori strich mit dem Finger von Stein zu Stein. Flimm hob erst eine Pfote, dann zwei und schließlich drei Krallen. Der Sternenvogel flog einen kleinen, dann zwei und danach drei leuchtende Bögen. Jori erkannte: Von Stein zu Stein kommt immer genau ein Sternpunkt dazu.",
+  "question": "Welche Zahl gehört zum vierten Klangstein: A zwei, B drei, C vier oder D fünf?",
+  "answer": "C, die Vier!",
+  "after": "Jori berührte den vierten Stein. Vier goldene Sternpunkte flammten auf, und Flimm sprang so hoch, dass seine Mütze wackelte. Alle vier Klangsteine sandten runde Lichtwellen aus. Daraus wuchs eine Brücke aus klingenden Kristallstufen. Jori ging voraus, Flimm hüpfte hinterher, und der Sternenvogel flog funkelnd über ihnen. Am anderen Ende öffnete sich der Sternenchor-Saal mit silbernen Pfeifen und schwebenden Glöckchen.",
+  "cliff": "In der Mitte schwebte eine lautlose Mondsichelglocke. Drei Schnüre hingen darunter: blau, golden und violett. Auf dem Sockel stand: Nur die Farbe des Nachthimmels weckt den Mondklang. Welche Schnur sollen Jori und Flimm ziehen?",
+  "riddle": {
+    "type": "complete_increasing_star_point_sequence",
+    "question": "Welche Zahl gehört zum vierten Klangstein: A zwei, B drei, C vier oder D fünf?",
+    "answer": "C – vier",
+    "evidence_in_story": "Die ersten drei Steine zeigen einen, zwei und drei Sternpunkte; von Stein zu Stein kommt genau ein Punkt hinzu.",
+    "pause_seconds": 7
+  },
+  "clue_mode": "visible_counting_sequence",
+  "clues": [
+    "Erster Klangstein: ein Sternpunkt",
+    "Zweiter Klangstein: zwei Sternpunkte",
+    "Dritter Klangstein: drei Sternpunkte",
+    "Von Stein zu Stein kommt ein Punkt dazu"
+  ],
+  "correct": 2,
+  "puzzle_visual": "Ein TikTok-sicheres Rätselschild zeigt die Folge 1, 2, 3, ? sowie A 2, B 3, C 4 und D 5 vollständig zwischen x=60 und x=540.",
+  "continuity": "Setzt ohne Zeitsprung am Klangstein-Cliffhanger aus Folge 063 ein; Folge 064 war die datumsgebundene Weihnachtsansprache.",
+  "voice": {
+    "provider": "Gemini TTS 3.8",
+    "model": "gemini-3.8-flash-lite-tts",
+    "speaker_id": "Sulafat"
+  },
+  "tts_status": "pending_verified_free_tier",
+  "scene_briefs": [
+    "Direkter Anschluss: Jori, Flimm und Sternenvogel vor vier Klangsteinen mit einem, zwei, drei und keinem Sternpunkt.",
+    "Jori und Flimm zählen die sichtbare Folge der Sternpunkte.",
+    "Denkbild mit der klaren Folge eins, zwei, drei und leerem vierten Stein.",
+    "Lösung: Der vierte Klangstein leuchtet mit vier Sternpunkten; Flimm jubelt.",
+    "Goldene Klangwellen bauen eine Brücke aus Kristallstufen.",
+    "Jori, Flimm und Sternenvogel erreichen den neuen Sternenchor-Saal.",
+    "Cliffhanger: lautlose Mondsichelglocke mit blauer, goldener und violetter Schnur."
+  ],
+  "visuals": [
+    {"path": "kids/jori-flimm/relaunch-v2/assets/episode-065-v1/scene-01.jpg", "scene": 1, "generated": true},
+    {"path": "kids/jori-flimm/relaunch-v2/assets/episode-065-v1/scene-02.jpg", "scene": 2, "generated": true},
+    {"path": "kids/jori-flimm/relaunch-v2/assets/episode-065-v1/scene-03.jpg", "scene": 3, "generated": true},
+    {"path": "kids/jori-flimm/relaunch-v2/assets/episode-065-v1/scene-04.jpg", "scene": 4, "generated": true},
+    {"path": "kids/jori-flimm/relaunch-v2/assets/episode-065-v1/scene-05.jpg", "scene": 5, "generated": true},
+    {"path": "kids/jori-flimm/relaunch-v2/assets/episode-065-v1/scene-06.jpg", "scene": 6, "generated": true},
+    {"path": "kids/jori-flimm/relaunch-v2/assets/episode-065-v1/scene-07.jpg", "scene": 7, "generated": true}
+  ],
+  "created_at": "2026-12-20T08:25:00+01:00",
+  "status": "STORY_READY_SEVEN_NEW_IMAGES_IMPORTED",
+  "previous_cliffhanger": "Am Ende der Spur lagen vier Klangsteine. Auf dem ersten leuchtete ein Sternpunkt, auf dem zweiten zwei und auf dem dritten drei. Der vierte war leer. Daneben schwebten die Zahlen zwei, drei, vier und fünf. Eine Tafel fragte: Welche Zahl gehört zum vierten Klangstein?",
+  "narration": "Jori kniete vor den vier Klangsteinen. Auf dem ersten leuchtete ein Sternpunkt, auf dem zweiten zwei und auf dem dritten drei. Der vierte Stein blieb dunkel. Daneben schwebten die Zahlen zwei, drei, vier und fünf. [[SEGMENT]] Jori strich mit dem Finger von Stein zu Stein. Flimm hob erst eine Pfote, dann zwei und schließlich drei Krallen. Der Sternenvogel flog einen kleinen, dann zwei und danach drei leuchtende Bögen. Jori erkannte: Von Stein zu Stein kommt immer genau ein Sternpunkt dazu. [[SEGMENT]] Welche Zahl gehört zum vierten Klangstein: A zwei, B drei, C vier oder D fünf? [[PAUSE:7]] C, die Vier! Jori berührte den vierten Stein. Vier goldene Sternpunkte flammten auf, und Flimm sprang so hoch, dass seine Mütze wackelte. Alle vier Klangsteine sandten runde Lichtwellen aus. Daraus wuchs eine Brücke aus klingenden Kristallstufen. Jori ging voraus, Flimm hüpfte hinterher, und der Sternenvogel flog funkelnd über ihnen. Am anderen Ende öffnete sich der Sternenchor-Saal mit silbernen Pfeifen und schwebenden Glöckchen. In der Mitte schwebte eine lautlose Mondsichelglocke. Drei Schnüre hingen darunter: blau, golden und violett. Auf dem Sockel stand: Nur die Farbe des Nachthimmels weckt den Mondklang. Welche Schnur sollen Jori und Flimm ziehen?",
+  "narration_tts": "Jori kniete vor den vier Klangsteinen. Auf dem ersten leuchtete ein Sternpunkt, auf dem zweiten zwei und auf dem dritten drei. Der vierte Stein blieb dunkel. Daneben schwebten die Zahlen zwei, drei, vier und fünf. [[SEGMENT]] Jori strich mit dem Finger von Stein zu Stein. Flimm hob erst eine Pfote, dann zwei und schließlich drei Krallen. Der Sternenvogel flog einen kleinen, dann zwei und danach drei leuchtende Bögen. Jori erkannte: Von Stein zu Stein kommt immer genau ein Sternpunkt dazu. [[SEGMENT]] Welche Zahl gehört zum vierten Klangstein: A zwei, B drei, C vier oder D fünf? [[PAUSE:7]] C, die Vier! Jori berührte den vierten Stein. Vier goldene Sternpunkte flammten auf, und Flimm sprang so hoch, dass seine Mütze wackelte. Alle vier Klangsteine sandten runde Lichtwellen aus. Daraus wuchs eine Brücke aus klingenden Kristallstufen. Jori ging voraus, Flimm hüpfte hinterher, und der Sternenvogel flog funkelnd über ihnen. Am anderen Ende öffnete sich der Sternenchor-Saal mit silbernen Pfeifen und schwebenden Glöckchen. In der Mitte schwebte eine lautlose Mondsichelglocke. Drei Schnüre hingen darunter: blau, golden und violett. Auf dem Sockel stand: Nur die Farbe des Nachthimmels weckt den Mondklang. Welche Schnur sollen Jori und Flimm ziehen?"
+}
