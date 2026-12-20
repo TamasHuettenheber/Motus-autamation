@@ -1,0 +1,42 @@
+{
+  "items": [
+    {
+      "kind": "speech",
+      "text": "Jori kniete vor den vier Klangsteinen. Auf dem ersten leuchtete ein Sternpunkt, auf dem zweiten zwei und auf dem dritten drei. Der vierte Stein blieb dunkel. Daneben schwebten die Zahlen zwei, drei, vier und fünf.",
+      "start": 0.0,
+      "end": 19.35,
+      "duration": 19.35
+    },
+    {
+      "kind": "speech",
+      "text": "Jori strich mit dem Finger von Stein zu Stein. Flimm hob erst eine Pfote, dann zwei und schließlich drei Krallen. Der Sternenvogel flog einen kleinen, dann zwei und danach drei leuchtende Bögen. Jori erkannte: Von Stein zu Stein kommt immer genau ein Sternpunkt dazu.",
+      "start": 19.35,
+      "end": 42.01,
+      "duration": 22.66
+    },
+    {
+      "kind": "speech",
+      "text": "Welche Zahl gehört zum vierten Klangstein: A zwei, B drei, C vier oder D fünf?",
+      "start": 42.01,
+      "end": 53.13,
+      "duration": 11.12
+    },
+    {
+      "kind": "pause",
+      "text": "",
+      "start": 53.13,
+      "end": 60.13,
+      "duration": 7.0
+    },
+    {
+      "kind": "speech",
+      "text": "C, die Vier! Jori berührte den vierten Stein. Vier goldene Sternpunkte flammten auf, und Flimm sprang so hoch, dass seine Mütze wackelte. Alle vier Klangsteine sandten runde Lichtwellen aus. Daraus wuchs eine Brücke aus klingenden Kristallstufen. Jori ging voraus, Flimm hüpfte hinterher, und der Sternenvogel flog funkelnd über ihnen. Am anderen Ende öffnete sich der Sternenchor-Saal mit silbernen Pfeifen und schwebenden Glöckchen. In der Mitte schwebte eine lautlose Mondsichelglocke. Drei Schnüre hingen darunter: blau, golden und violett. Auf dem Sockel stand: Nur die Farbe des Nachthimmels weckt den Mondklang. Welche Schnur sollen Jori und Flimm ziehen?",
+      "start": 60.13,
+      "end": 113.2,
+      "duration": 53.07
+    }
+  ],
+  "duration": 113.2,
+  "provider": "Gemini TTS 3.8",
+  "speaker_id": "Sulafat"
+}
