@@ -1,29 +1,29 @@
 {
   "series": "Jori & Flimm",
   "branch": "feature/jori-flimm-neustart-folge001",
-  "updated_at": "2026-12-20T08:42:00+01:00",
-  "latest_fully_qc_episode": 65,
-  "latest_scheduled_episode": 65,
-  "next_episode_number": 66,
-  "latest_title": "Der vierte Klangstein",
-  "next_continuity_anchor": "Am Ende der Folge 065 schwebte im Sternenchor-Saal eine lautlose Mondsichelglocke. Drei Schnüre hingen darunter: blau, golden und violett. Auf dem Sockel stand: Nur die Farbe des Nachthimmels weckt den Mondklang. Folge 066 setzt direkt mit der Frage fort, welche Schnur Jori und Flimm ziehen sollen.",
-  "video_path": "published/jori-flimm-2026-12-25-e065-v1.mp4",
+  "updated_at": "2026-12-21T09:03:00+01:00",
+  "latest_fully_qc_episode": 66,
+  "latest_scheduled_episode": 66,
+  "next_episode_number": 67,
+  "latest_title": "Die blaue Schnur der Mondglocke",
+  "next_continuity_anchor": "Am Ende der Folge 066 erreichten Jori und Flimm eine Galerie mit drei Mondtoren: links eine schmale Sichel, in der Mitte ein Halbmond und rechts ein vollständig leuchtender Vollmond. Ein Schild flüsterte: Nur das Tor mit dem vollständig erleuchteten Mond führt weiter. Folge 067 setzt direkt mit der Frage fort, welches Tor sie wählen sollen.",
+  "video_path": "published/jori-flimm-2026-12-26-e066-v1.mp4",
   "buffer": {
-    "post_id": "6b278651425e7504c48c0ff6",
+    "post_id": "6b28dc78e5e3a1422b5bcb7f",
     "status": "scheduled",
     "channel": "@jori.flimm",
     "channel_id": "6ad948ea778b240e2f839607",
-    "due_at": "2026-12-25T13:00:00.000Z",
-    "local_time": "2026-12-25T14:00:00+01:00"
+    "due_at": "2026-12-26T13:00:00.000Z",
+    "local_time": "2026-12-26T14:00:00+01:00"
   },
   "evidence": {
-    "queue_precheck_run_id": 50595291024,
-    "preview_run_id": 50596578205,
-    "final_qc_run_id": 50596578205,
-    "release_run_id": 50597462566,
-    "postcheck_run_id": 50597604050,
-    "preview_artifact_id": 17354575145,
-    "final_qc_artifact_id": 17354291326
+    "queue_precheck_run_id": 50752037239,
+    "preview_run_id": 50754205872,
+    "final_qc_run_id": 50754205872,
+    "release_run_id": 50755743039,
+    "postcheck_run_id": 50756268229,
+    "preview_artifact_id": 17417722711,
+    "final_qc_artifact_id": 17418211847
   },
   "episode_064_holiday_exception": {
     "status": "scheduled_exactly_once",
@@ -47,11 +47,11 @@
     "source_commit": "469aeac5c3e8ad6c501269ae600ed290f998eefa"
   },
   "warning": "Do not infer the next episode from reset series-state.json or episode-ledger.json; use this verified state plus GitHub MP4s, Action logs and live Buffer evidence.",
-  "episode_065_standard": {
+  "episode_066_standard": {
     "status": "scheduled_exactly_once",
-    "duration_seconds": 113.166667,
+    "duration_seconds": 115.833333,
     "seven_unique_new_scenes": true,
-    "measured_pause_seconds": 7.00038,
+    "measured_pause_seconds": 6.99725,
     "safe_zone": "x=60..540",
     "sulafat_free_tier": true
   }
