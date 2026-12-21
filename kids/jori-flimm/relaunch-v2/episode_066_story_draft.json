@@ -1,0 +1,59 @@
+{
+  "series": "Jori & Flimm",
+  "season": "Neustart",
+  "episode_number": 66,
+  "series_version": "relaunch-v2",
+  "title": "Die blaue Schnur der Mondglocke",
+  "hook": "Jori stand vor der lautlosen Mondsichelglocke. Darunter hingen eine blaue, eine goldene und eine violette Schnur. Auf dem Sockel stand: Nur die Farbe des Nachthimmels weckt den Mondklang.",
+  "story": "Jori blickte durch den Kristallbogen nach draußen. Der Nachthimmel leuchtete tiefblau. Die goldene Schnur funkelte wie der Sternenvogel, und die violette Schnur schimmerte wie die Kristallblüten. Flimm zeigte auf den Himmel und dann auf die blaue Schnur. Jori nickte: Gesucht war nicht die Farbe der Sterne oder der Blüten, sondern die Farbe des Nachthimmels.",
+  "question": "Welche Schnur sollen Jori und Flimm ziehen: A die blaue, B die goldene oder C die violette?",
+  "answer": "A, die blaue Schnur!",
+  "after": "Jori zog vorsichtig an der blauen Schnur. Die Mondsichelglocke erwachte mit einem hellen, silberblauen Ton. Flimm hüpfte vor Freude, und der Sternenvogel flog durch die runden Klangwellen. Aus dem Licht entstand eine Brücke aus schwebenden Mondstufen. Gemeinsam überquerten sie die Schlucht. Am anderen Ende öffnete sich eine Galerie mit drei hohen Mondtoren.",
+  "cliff": "Das linke Tor trug eine schmale Sichel, das mittlere einen Halbmond und das rechte einen vollständig leuchtenden Vollmond. Ein Schild flüsterte: Nur das Tor mit dem vollständig erleuchteten Mond führt weiter. Welches Tor sollen Jori und Flimm wählen?",
+  "riddle": {
+    "type": "match_night_sky_color_to_cord",
+    "question": "Welche Schnur sollen Jori und Flimm ziehen: A die blaue, B die goldene oder C die violette?",
+    "answer": "A – die blaue Schnur",
+    "evidence_in_story": "Der Nachthimmel ist sichtbar tiefblau; Gold gehört zum Sternenvogel und Violett zu den Kristallblüten.",
+    "pause_seconds": 7
+  },
+  "clue_mode": "visible_color_matching",
+  "clues": [
+    "Nachthimmel: tiefblau",
+    "Sternenvogel: golden",
+    "Kristallblüten: violett",
+    "Gesucht ist die Farbe des Nachthimmels"
+  ],
+  "correct": 0,
+  "puzzle_visual": "Ein TikTok-sicheres Rätselschild zeigt Nachthimmel gleich blau sowie A blau, B golden und C violett vollständig zwischen x=60 und x=540.",
+  "continuity": "Setzt ohne Zeitsprung am Mondsichelglocken-Cliffhanger aus Folge 065 ein.",
+  "voice": {
+    "provider": "Gemini TTS 3.8",
+    "model": "gemini-3.8-flash-lite-tts",
+    "speaker_id": "Sulafat"
+  },
+  "tts_status": "pending_verified_free_tier",
+  "scene_briefs": [
+    "Direkter Anschluss: Jori, Flimm und Sternenvogel vor der Mondsichelglocke mit blauer, goldener und violetter Schnur.",
+    "Jori vergleicht die Schnüre mit dem tiefblauen Nachthimmel.",
+    "Denkbild mit allen drei Schnüren und klar sichtbarem Nachthimmel-Hinweis.",
+    "Lösung: Jori zieht die blaue Schnur; silberblaue Klangwellen entstehen.",
+    "Die Mondglocke baut eine Brücke aus schwebenden Mondstufen.",
+    "Jori, Flimm und Sternenvogel erreichen eine neue Galerie mit drei Mondtoren.",
+    "Cliffhanger: Sichel-, Halbmond- und Vollmondtor; nur der vollständig erleuchtete Mond führt weiter."
+  ],
+  "visuals": [
+    {"path": "kids/jori-flimm/relaunch-v2/assets/episode-066-v1/scene-01.jpg", "scene": 1, "generated": true},
+    {"path": "kids/jori-flimm/relaunch-v2/assets/episode-066-v1/scene-02.jpg", "scene": 2, "generated": true},
+    {"path": "kids/jori-flimm/relaunch-v2/assets/episode-066-v1/scene-03.jpg", "scene": 3, "generated": true},
+    {"path": "kids/jori-flimm/relaunch-v2/assets/episode-066-v1/scene-04.jpg", "scene": 4, "generated": true},
+    {"path": "kids/jori-flimm/relaunch-v2/assets/episode-066-v1/scene-05.jpg", "scene": 5, "generated": true},
+    {"path": "kids/jori-flimm/relaunch-v2/assets/episode-066-v1/scene-06.jpg", "scene": 6, "generated": true},
+    {"path": "kids/jori-flimm/relaunch-v2/assets/episode-066-v1/scene-07.jpg", "scene": 7, "generated": true}
+  ],
+  "created_at": "2026-12-21T08:40:00+01:00",
+  "status": "STORY_READY_SEVEN_NEW_IMAGES_IMPORTED",
+  "previous_cliffhanger": "In der Mitte schwebte eine lautlose Mondsichelglocke. Drei Schnüre hingen darunter: blau, golden und violett. Auf dem Sockel stand: Nur die Farbe des Nachthimmels weckt den Mondklang. Welche Schnur sollen Jori und Flimm ziehen?",
+  "narration": "Jori stand vor der lautlosen Mondsichelglocke. Darunter hingen eine blaue, eine goldene und eine violette Schnur. Auf dem Sockel stand: Nur die Farbe des Nachthimmels weckt den Mondklang. [[SEGMENT]] Jori blickte durch den Kristallbogen nach draußen. Der Nachthimmel leuchtete tiefblau. Die goldene Schnur funkelte wie der Sternenvogel, und die violette Schnur schimmerte wie die Kristallblüten. Flimm zeigte auf den Himmel und dann auf die blaue Schnur. Jori nickte: Gesucht war nicht die Farbe der Sterne oder der Blüten, sondern die Farbe des Nachthimmels. [[SEGMENT]] Welche Schnur sollen Jori und Flimm ziehen: A die blaue, B die goldene oder C die violette? [[PAUSE:7]] A, die blaue Schnur! Jori zog vorsichtig an der blauen Schnur. Die Mondsichelglocke erwachte mit einem hellen, silberblauen Ton. Flimm hüpfte vor Freude, und der Sternenvogel flog durch die runden Klangwellen. Aus dem Licht entstand eine Brücke aus schwebenden Mondstufen. Gemeinsam überquerten sie die Schlucht. Am anderen Ende öffnete sich eine Galerie mit drei hohen Mondtoren. Das linke Tor trug eine schmale Sichel, das mittlere einen Halbmond und das rechte einen vollständig leuchtenden Vollmond. Ein Schild flüsterte: Nur das Tor mit dem vollständig erleuchteten Mond führt weiter. Welches Tor sollen Jori und Flimm wählen?",
+  "narration_tts": "Jori stand vor der lautlosen Mondsichelglocke. Darunter hingen eine blaue, eine goldene und eine violette Schnur. Auf dem Sockel stand: Nur die Farbe des Nachthimmels weckt den Mondklang. [[SEGMENT]] Jori blickte durch den Kristallbogen nach draußen. Der Nachthimmel leuchtete tiefblau. Die goldene Schnur funkelte wie der Sternenvogel, und die violette Schnur schimmerte wie die Kristallblüten. Flimm zeigte auf den Himmel und dann auf die blaue Schnur. Jori nickte: Gesucht war nicht die Farbe der Sterne oder der Blüten, sondern die Farbe des Nachthimmels. [[SEGMENT]] Welche Schnur sollen Jori und Flimm ziehen: A die blaue, B die goldene oder C die violette? [[PAUSE:7]] A, die blaue Schnur! Jori zog vorsichtig an der blauen Schnur. Die Mondsichelglocke erwachte mit einem hellen, silberblauen Ton. Flimm hüpfte vor Freude, und der Sternenvogel flog durch die runden Klangwellen. Aus dem Licht entstand eine Brücke aus schwebenden Mondstufen. Gemeinsam überquerten sie die Schlucht. Am anderen Ende öffnete sich eine Galerie mit drei hohen Mondtoren. Das linke Tor trug eine schmale Sichel, das mittlere einen Halbmond und das rechte einen vollständig leuchtenden Vollmond. Ein Schild flüsterte: Nur das Tor mit dem vollständig erleuchteten Mond führt weiter. Welches Tor sollen Jori und Flimm wählen?"
+}
