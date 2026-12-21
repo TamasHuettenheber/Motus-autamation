@@ -1,0 +1,8 @@
+{
+  "narration_sha256": "90003124e1087baae769ab672f0510265cc39dc043efd2bf83db983700c31d52",
+  "voice": {
+    "provider": "Gemini TTS 3.8",
+    "model": "gemini-3.8-flash-lite-tts",
+    "speaker_id": "Sulafat"
+  }
+}

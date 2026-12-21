@@ -1,0 +1,42 @@
+{
+  "items": [
+    {
+      "kind": "speech",
+      "text": "Jori stand vor der lautlosen Mondsichelglocke. Darunter hingen eine blaue, eine goldene und eine violette Schnur. Auf dem Sockel stand: Nur die Farbe des Nachthimmels weckt den Mondklang.",
+      "start": 0.0,
+      "end": 18.7,
+      "duration": 18.7
+    },
+    {
+      "kind": "speech",
+      "text": "Jori blickte durch den Kristallbogen nach draußen. Der Nachthimmel leuchtete tiefblau. Die goldene Schnur funkelte wie der Sternenvogel, und die violette Schnur schimmerte wie die Kristallblüten. Flimm zeigte auf den Himmel und dann auf die blaue Schnur. Jori nickte: Gesucht war nicht die Farbe der Sterne oder der Blüten, sondern die Farbe des Nachthimmels.",
+      "start": 18.7,
+      "end": 48.47,
+      "duration": 29.77
+    },
+    {
+      "kind": "speech",
+      "text": "Welche Schnur sollen Jori und Flimm ziehen: A die blaue, B die goldene oder C die violette?",
+      "start": 48.47,
+      "end": 58.9,
+      "duration": 10.43
+    },
+    {
+      "kind": "pause",
+      "text": "",
+      "start": 58.9,
+      "end": 65.9,
+      "duration": 7.0
+    },
+    {
+      "kind": "speech",
+      "text": "A, die blaue Schnur! Jori zog vorsichtig an der blauen Schnur. Die Mondsichelglocke erwachte mit einem hellen, silberblauen Ton. Flimm hüpfte vor Freude, und der Sternenvogel flog durch die runden Klangwellen. Aus dem Licht entstand eine Brücke aus schwebenden Mondstufen. Gemeinsam überquerten sie die Schlucht. Am anderen Ende öffnete sich eine Galerie mit drei hohen Mondtoren. Das linke Tor trug eine schmale Sichel, das mittlere einen Halbmond und das rechte einen vollständig leuchtenden Vollmond. Ein Schild flüsterte: Nur das Tor mit dem vollständig erleuchteten Mond führt weiter. Welches Tor sollen Jori und Flimm wählen?",
+      "start": 65.9,
+      "end": 115.89,
+      "duration": 49.99
+    }
+  ],
+  "duration": 115.89,
+  "provider": "Gemini TTS 3.8",
+  "speaker_id": "Sulafat"
+}
