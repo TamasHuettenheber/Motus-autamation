@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-21T14:55:31.891925+00:00",
+  "checked_at_utc": "2026-12-21T22:30:11.580730+00:00",
   "organization": {
     "id": "6ab500dfc949088b0ba1e58f",
     "name": "My organization"
@@ -73,30 +73,30 @@
     {
       "id": "6b271388cdca2b4c2a46ffa8",
       "text": "Eine heutige Entscheidung lässt sich nicht mehr rückgängig machen und du spielst sie im Bett immer neu durch. Frage dich stattdessen nach der konkreten Lehre für morgen statt dich selbst anzuklagen. Verantwortung bedeutet schließlich keine lebenslange Strafe. Schreib es in die Kommentare.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Lost Islands (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-21T21:00:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-21T21:04:09.335Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7721865882108054823",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-21-2200.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b271388cdca2b4c2a46ffa8_video.mp4"
         }
       ]
     },
     {
       "id": "6b271379cdca2b4c2a46eeb1",
       "text": "Ein alter Konflikt taucht beim Abendessen wieder auf und die Diskussion droht sofort persönlich zu werden. Bevor alte Verletzungen hochkochen, lenke den Blick ganz gezelt auf eine konkrete Handlung aus der Vergangenheit statt auf den Charakter deines Gegenübers. Wenn ihr über belegbare Taten sprecht, statt pauschale Urteile zu fällen, wird eine echte Veränderung plötzlich möglich. Nimm dir diesen Raum für wertschätzende Klarheit und folge uns für tägliche Impulse zu starker Haltung.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Remember (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-21T17:30:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-21T17:33:19.648Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7721811546724240679",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-21-1830.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b271379cdca2b4c2a46eeb1_video.mp4"
         }
       ]
     },
