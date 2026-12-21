@@ -1,12 +1,6 @@
 {
   "uses": [
     {
-      "output_name": "motus-2026-11-28-0700",
-      "clip_id": "forest-walk-5838469",
-      "source": "https://www.pexels.com/video/vertical-video-of-a-woman-walking-through-the-woods-5838469/",
-      "used_at_utc": "2026-11-26T22:03:20.285491+00:00"
-    },
-    {
       "output_name": "motus-2026-11-28-2200",
       "clip_id": "rain-window-32661246",
       "source": "https://www.pexels.com/video/rainy-window-view-with-drops-on-glass-32661246/",
@@ -599,6 +593,12 @@
       "clip_id": "office-thinking-8873099",
       "source": "https://www.pexels.com/video/a-businesswoman-working-at-an-office-8873099/",
       "used_at_utc": "2026-12-21T23:45:29.056390+00:00"
+    },
+    {
+      "output_name": "motus-2026-12-23-1830",
+      "clip_id": "friends-cafe-talk-5359021",
+      "source": "https://www.pexels.com/video/man-at-a-coffee-bar-talking-to-his-friend-5359021/",
+      "used_at_utc": "2026-12-21T23:45:39.664919+00:00"
     }
   ]
 }
