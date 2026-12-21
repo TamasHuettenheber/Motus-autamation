@@ -426,6 +426,13 @@ jobs:
               cta_variant=(editorial_ordinal+editorial_ordinal//4+cta_type)%4
               cta=cta_options[cta_type][cta_variant]
               first,second,bridge,extended=editorial_insights[card["motif"]]
+              # #140/#143/#144: avoid identical bridge sentences across distinct listening cards.
+              bridge={
+                  "Stille im Gespräch zulassen":"Nicht jede Stille verlangt Worte.",
+                  "Zuhören vor Ratschlägen":"Du musst nicht alles lösen.",
+                  "Wirklich zuhören":"Hör zu, ohne zu unterbrechen.",
+                  "Morgen besser zuhören":"Plane dafür bewusst Zeit ein.",
+              }.get(card["topic"],bridge)
               # #136: self-recognition at night is not the social act of thanking others.
               if t=="22:00" and card["topic"]=="Leistung anerkennen":
                   first="Vielleicht hast du heute eine Zusage eingehalten, ein Problem geklärt oder jemanden in einer schwierigen Situation unterstützt."
