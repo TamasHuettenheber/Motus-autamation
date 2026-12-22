@@ -1,0 +1,42 @@
+{
+  "items": [
+    {
+      "kind": "speech",
+      "text": "Jori, Flimm und der Sternenvogel standen vor drei hohen Mondtoren. Links glänzte eine schmale Sichel, in der Mitte ein Halbmond und rechts ein runder Vollmond.",
+      "start": 0.0,
+      "end": 16.24,
+      "duration": 16.24
+    },
+    {
+      "kind": "speech",
+      "text": "Über den Toren schwebte das Schild: Nur der vollständig erleuchtete Mond führt weiter. Jori betrachtete die Zeichen genau. Bei der Sichel blieb fast alles dunkel. Beim Halbmond war nur eine Hälfte hell. Der rechte Mond zeigte dagegen eine ganze leuchtende Scheibe. Flimm hüpfte zum rechten Tor, und der Sternenvogel zeichnete einen goldenen Kreis darum.",
+      "start": 16.24,
+      "end": 46.6,
+      "duration": 30.36
+    },
+    {
+      "kind": "speech",
+      "text": "Welches Tor sollen Jori und Flimm wählen: A das linke Sichel-Tor, B das mittlere Halbmond-Tor oder C das rechte Vollmond-Tor?",
+      "start": 46.6,
+      "end": 59.17,
+      "duration": 12.57
+    },
+    {
+      "kind": "pause",
+      "text": "",
+      "start": 59.17,
+      "end": 66.17,
+      "duration": 7.0
+    },
+    {
+      "kind": "speech",
+      "text": "C, das rechte Vollmond-Tor! Jori legte die Hand auf den runden Vollmond. Das rechte Tor öffnete sich mit einem silbernen Schimmer. Dahinter lag ein Garten aus leuchtenden Wasserbahnen. Flimm sprang über kleine Mondsteine, während der Sternenvogel über dem Wasser funkelte. In der Mitte ruhte eine schimmernde Mondperle in einer gläsernen Schale. Vor der Mondperle teilte sich das Wasser in drei Rinnen: links floss es bergauf, in der Mitte blieb es ganz eben und rechts führte es sichtbar bergab. Ein Schild sagte: Nur die Rinne, in der Wasser von selbst fließt, bringt die Mondperle zu euch. Welche Rinne sollen Jori und Flimm öffnen?",
+      "start": 66.17,
+      "end": 117.62,
+      "duration": 51.45
+    }
+  ],
+  "duration": 117.62,
+  "provider": "Gemini TTS 3.8",
+  "speaker_id": "Sulafat"
+}
