@@ -1,0 +1,87 @@
+{
+  "series": "Jori & Flimm",
+  "season": "Neustart",
+  "episode_number": 67,
+  "series_version": "relaunch-v2",
+  "title": "Das Tor des Vollmonds",
+  "hook": "Jori, Flimm und der Sternenvogel standen vor drei hohen Mondtoren. Links glänzte eine schmale Sichel, in der Mitte ein Halbmond und rechts ein runder Vollmond.",
+  "story": "Über den Toren schwebte das Schild: Nur der vollständig erleuchtete Mond führt weiter. Jori betrachtete die Zeichen genau. Bei der Sichel blieb fast alles dunkel. Beim Halbmond war nur eine Hälfte hell. Der rechte Mond zeigte dagegen eine ganze leuchtende Scheibe. Flimm hüpfte zum rechten Tor, und der Sternenvogel zeichnete einen goldenen Kreis darum.",
+  "question": "Welches Tor sollen Jori und Flimm wählen: A das linke Sichel-Tor, B das mittlere Halbmond-Tor oder C das rechte Vollmond-Tor?",
+  "answer": "C, das rechte Vollmond-Tor!",
+  "after": "Jori legte die Hand auf den runden Vollmond. Das rechte Tor öffnete sich mit einem silbernen Schimmer. Dahinter lag ein Garten aus leuchtenden Wasserbahnen. Flimm sprang über kleine Mondsteine, während der Sternenvogel über dem Wasser funkelte. In der Mitte ruhte eine schimmernde Mondperle in einer gläsernen Schale.",
+  "cliff": "Vor der Mondperle teilte sich das Wasser in drei Rinnen: links floss es bergauf, in der Mitte blieb es ganz eben und rechts führte es sichtbar bergab. Ein Schild sagte: Nur die Rinne, in der Wasser von selbst fließt, bringt die Mondperle zu euch. Welche Rinne sollen Jori und Flimm öffnen?",
+  "riddle": {
+    "type": "identify_fully_illuminated_moon_gate",
+    "question": "Welches Tor sollen Jori und Flimm wählen: A Sichel, B Halbmond oder C Vollmond?",
+    "answer": "C – das rechte Vollmond-Tor",
+    "evidence_in_story": "Die Sichel ist größtenteils dunkel, der Halbmond nur zur Hälfte hell und nur der Vollmond vollständig erleuchtet.",
+    "pause_seconds": 7
+  },
+  "clue_mode": "visible_moon_phase_comparison",
+  "clues": [
+    "Sichel: nur ein schmaler Teil leuchtet",
+    "Halbmond: nur eine Hälfte leuchtet",
+    "Vollmond: die ganze Scheibe leuchtet",
+    "Gesucht ist der vollständig erleuchtete Mond"
+  ],
+  "correct": 2,
+  "puzzle_visual": "Ein TikTok-sicheres Rätselschild zeigt die drei Mondphasen sowie A Sichel, B Halbmond und C Vollmond vollständig zwischen x=60 und x=540.",
+  "continuity": "Setzt ohne Zeitsprung am Drei-Mondtore-Cliffhanger aus Folge 066 ein.",
+  "voice": {
+    "provider": "Gemini TTS 3.8",
+    "model": "gemini-3.8-flash-lite-tts",
+    "speaker_id": "Sulafat"
+  },
+  "tts_status": "pending_verified_free_tier",
+  "scene_briefs": [
+    "Direkter Anschluss: Jori, Flimm und Sternenvogel vor drei hohen Toren mit Sichel, Halbmond und Vollmond.",
+    "Jori vergleicht die unterschiedlich hellen Mondphasen.",
+    "Denkbild mit allen drei Mondtoren und klar sichtbaren Lichtanteilen.",
+    "Lösung: Jori berührt das rechte Vollmond-Tor; es öffnet sich silbern.",
+    "Hinter dem Tor liegt ein neuer Garten aus leuchtenden Wasserbahnen und Mondsteinen.",
+    "Jori, Flimm und Sternenvogel entdecken eine Mondperle in einer gläsernen Schale.",
+    "Cliffhanger: drei Wasserrinnen führen bergauf, eben und bergab; nur selbst fließendes Wasser bringt die Perle."
+  ],
+  "visuals": [
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-067-v1/scene-01.jpg",
+      "scene": 1,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-067-v1/scene-02.jpg",
+      "scene": 2,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-067-v1/scene-03.jpg",
+      "scene": 3,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-067-v1/scene-04.jpg",
+      "scene": 4,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-067-v1/scene-05.jpg",
+      "scene": 5,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-067-v1/scene-06.jpg",
+      "scene": 6,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-067-v1/scene-07.jpg",
+      "scene": 7,
+      "generated": true
+    }
+  ],
+  "created_at": "2026-12-22T08:18:00+01:00",
+  "status": "STORY_READY_SEVEN_NEW_IMAGES_IMPORTED",
+  "previous_cliffhanger": "Das linke Tor trug eine schmale Sichel, das mittlere einen Halbmond und das rechte einen vollständig leuchtenden Vollmond. Ein Schild flüsterte: Nur das Tor mit dem vollständig erleuchteten Mond führt weiter. Welches Tor sollen Jori und Flimm wählen?",
+  "narration": "Jori, Flimm und der Sternenvogel standen vor drei hohen Mondtoren. Links glänzte eine schmale Sichel, in der Mitte ein Halbmond und rechts ein runder Vollmond. [[SEGMENT]] Über den Toren schwebte das Schild: Nur der vollständig erleuchtete Mond führt weiter. Jori betrachtete die Zeichen genau. Bei der Sichel blieb fast alles dunkel. Beim Halbmond war nur eine Hälfte hell. Der rechte Mond zeigte dagegen eine ganze leuchtende Scheibe. Flimm hüpfte zum rechten Tor, und der Sternenvogel zeichnete einen goldenen Kreis darum. [[SEGMENT]] Welches Tor sollen Jori und Flimm wählen: A das linke Sichel-Tor, B das mittlere Halbmond-Tor oder C das rechte Vollmond-Tor? [[PAUSE:7]] C, das rechte Vollmond-Tor! Jori legte die Hand auf den runden Vollmond. Das rechte Tor öffnete sich mit einem silbernen Schimmer. Dahinter lag ein Garten aus leuchtenden Wasserbahnen. Flimm sprang über kleine Mondsteine, während der Sternenvogel über dem Wasser funkelte. In der Mitte ruhte eine schimmernde Mondperle in einer gläsernen Schale. Vor der Mondperle teilte sich das Wasser in drei Rinnen: links floss es bergauf, in der Mitte blieb es ganz eben und rechts führte es sichtbar bergab. Ein Schild sagte: Nur die Rinne, in der Wasser von selbst fließt, bringt die Mondperle zu euch. Welche Rinne sollen Jori und Flimm öffnen?",
+  "narration_tts": "Jori, Flimm und der Sternenvogel standen vor drei hohen Mondtoren. Links glänzte eine schmale Sichel, in der Mitte ein Halbmond und rechts ein runder Vollmond. [[SEGMENT]] Über den Toren schwebte das Schild: Nur der vollständig erleuchtete Mond führt weiter. Jori betrachtete die Zeichen genau. Bei der Sichel blieb fast alles dunkel. Beim Halbmond war nur eine Hälfte hell. Der rechte Mond zeigte dagegen eine ganze leuchtende Scheibe. Flimm hüpfte zum rechten Tor, und der Sternenvogel zeichnete einen goldenen Kreis darum. [[SEGMENT]] Welches Tor sollen Jori und Flimm wählen: A das linke Sichel-Tor, B das mittlere Halbmond-Tor oder C das rechte Vollmond-Tor? [[PAUSE:7]] C, das rechte Vollmond-Tor! Jori legte die Hand auf den runden Vollmond. Das rechte Tor öffnete sich mit einem silbernen Schimmer. Dahinter lag ein Garten aus leuchtenden Wasserbahnen. Flimm sprang über kleine Mondsteine, während der Sternenvogel über dem Wasser funkelte. In der Mitte ruhte eine schimmernde Mondperle in einer gläsernen Schale. Vor der Mondperle teilte sich das Wasser in drei Rinnen: links floss es bergauf, in der Mitte blieb es ganz eben und rechts führte es sichtbar bergab. Ein Schild sagte: Nur die Rinne, in der Wasser von selbst fließt, bringt die Mondperle zu euch. Welche Rinne sollen Jori und Flimm öffnen?"
+}
