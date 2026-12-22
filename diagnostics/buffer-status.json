@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-22T03:50:03.585165+00:00",
+  "checked_at_utc": "2026-12-22T11:22:18.123429+00:00",
   "organization": {
     "id": "6ab500dfc949088b0ba1e58f",
     "name": "My organization"
@@ -103,30 +103,30 @@
     {
       "id": "6b2854e80a2e7b2b429f89d4",
       "text": "Alle reden im Meeting durcheinander, und am Ende weiß mal wieder niemand, was tatsächlich beschlossen wurde. Das zehrt an den Nerven und raubt wertvolle Energie. Fasse die offenen Punkte präzise zusammen und frage direkt nach dem nächsten Verantwortlichen. Das beendet die unproduktive Diskussion sofort und bringt alle Beteiligten spürbar voran. Klare Worte sind in solchen Situationen deutlich wirksamer als bloße Lautstärke im Raum. Folge diesem Kanal für mehr Souveränität im Berufsleben.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Find You (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-22T11:00:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-22T11:03:48.991Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7722082238040411425",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-22-1200.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b2854e80a2e7b2b429f89d4_video.mp4"
         }
       ]
     },
     {
       "id": "6b28552e1ade8fa540ca0e4f",
       "text": "Du wartest darauf, dass dir endlich jemand eine neue Verantwortung ausdrücklich zutraut und dich nach vorne blicken lässt. Überlege stattdessen, welche Aufgabe du ab heute selbstbewusst anpacken kannst. Echte Stärke wächst durch das Handeln. Teile diesen Gedanken mit jemandem, der dir wichtig ist.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – From Here (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-22T06:00:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-22T06:02:50.561Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7722004339627199783",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-22-0700.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b28552e1ade8fa540ca0e4f_video.mp4"
         }
       ]
     },
