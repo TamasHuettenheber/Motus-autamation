@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-22T11:22:18.123429+00:00",
+  "checked_at_utc": "2026-12-22T19:10:33.142171+00:00",
   "organization": {
     "id": "6ab500dfc949088b0ba1e58f",
     "name": "My organization"
@@ -88,15 +88,15 @@
     {
       "id": "6b2854fb69ca630ae255550a",
       "text": "Ein Familienmitglied erzählt von einem Problem und du hast sofort drei Lösungen parat. Frag erst, ob Rat oder Zuhören gebraucht wird. Nähe entsteht nicht nur durch Antworten. Zuhören ist eine bewusste Entscheidung. Kennst du so eine Situation? Erzähl davon in den Kommentaren.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Faith (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-22T17:30:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-22T17:33:14.950Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7722182543767817505",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-22-1830.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b2854fb69ca630ae255550a_video.mp4"
         }
       ]
     },
