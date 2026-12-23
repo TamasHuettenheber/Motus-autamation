@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-22T19:10:33.142171+00:00",
+  "checked_at_utc": "2026-12-23T00:21:45.589466+00:00",
   "organization": {
     "id": "6ab500dfc949088b0ba1e58f",
     "name": "My organization"
@@ -10,6 +10,66 @@
     "service": "tiktok"
   },
   "posts": [
+    {
+      "id": "6b2b0996a30292cd832fe1a8",
+      "text": "Eine alte Sorge taucht wieder auf, obwohl du heute nichts daran ändern kannst. Benenne deinen tatsächlichen Einfluss. Gelassenheit heißt, Kraft dort einzusetzen, wo Handeln möglich ist. Unterscheide zwischen einem Problem, das du beeinflussen kannst, und einer Vorstellung, die noch gar nicht bestätigt ist. Mit dieser Unterscheidung kannst du über einen sinnvollen Schritt nachdenken, statt jede Möglichkeit auszumalen. Nicht jeder Gedanke ist eine Tatsache. Wenn dich diese Perspektive anspricht, folge MOTUS für mehr.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Nevermore (CC BY 4.0)",
+      "status": "scheduled",
+      "dueAt": "2026-12-24T21:00:00.000Z",
+      "sentAt": null,
+      "externalLink": null,
+      "channelId": "6ab5124fea19ca0bded4aa0b",
+      "assets": [
+        {
+          "mimeType": "video/mp4",
+          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-24-2200.mp4"
+        }
+      ]
+    },
+    {
+      "id": "6b2b096b26d3a0dbe54b55f8",
+      "text": "Jemand vertritt eine Meinung, die du sofort ablehnen möchtest. Bitte zuerst um den wichtigsten Grund für diese Ansicht. Verstehen ist nicht dasselbe wie Zustimmen, schafft aber echten Raum für guten Dialog. Teile diesen Impuls mit jemandem, der heute auch neue Perspektiven braucht.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – A Memory Away (CC BY 4.0)",
+      "status": "scheduled",
+      "dueAt": "2026-12-24T17:30:00.000Z",
+      "sentAt": null,
+      "externalLink": null,
+      "channelId": "6ab5124fea19ca0bded4aa0b",
+      "assets": [
+        {
+          "mimeType": "video/mp4",
+          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-24-1830.mp4"
+        }
+      ]
+    },
+    {
+      "id": "6b2b09fda7f3c175859f6336",
+      "text": "Du sollst eine Aufgabe übernehmen, aber das gewünschte Ergebnis bleibt unklar. Frag nach dem Ziel, bevor du loslegst. Gute Arbeit beginnt mit gemeinsamem Verständnis. Viele Missverständnisse beginnen nicht mit böser Absicht, sondern mit unklaren Erwartungen. Eine präzise Rückfrage kann unnötige Arbeit verhindern und allen Beteiligten ein gemeinsames Ziel geben. Gerade eine unauffällige Rückfrage zur richtigen Zeit spart später vermeidbare Diskussionen und enttäuschte Erwartungen. Speichere dir diesen Gedanken für einen schwierigen Tag.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Syntheticity (CC BY 4.0)",
+      "status": "scheduled",
+      "dueAt": "2026-12-24T11:00:00.000Z",
+      "sentAt": null,
+      "externalLink": null,
+      "channelId": "6ab5124fea19ca0bded4aa0b",
+      "assets": [
+        {
+          "mimeType": "video/mp4",
+          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-24-1200.mp4"
+        }
+      ]
+    },
+    {
+      "id": "6b2b0a0926d3a0dbe54b8db3",
+      "text": "Dir fällt eine wichtige Frage ein, doch du befürchtest eine dumme Reaktion. Stell die Frage trotzdem. Mut beginnt oft dort, wo du Unsicherheit aushältst. Du darfst trotz Zweifel handeln. Was hat dir in so einem Moment geholfen? Kommentiere deine Erfahrung.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Wild Waters (CC BY 4.0)",
+      "status": "scheduled",
+      "dueAt": "2026-12-24T06:00:00.000Z",
+      "sentAt": null,
+      "externalLink": null,
+      "channelId": "6ab5124fea19ca0bded4aa0b",
+      "assets": [
+        {
+          "mimeType": "video/mp4",
+          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-24-0700.mp4"
+        }
+      ]
+    },
     {
       "id": "6b29bb37b3fbd43a639ab93f",
       "text": "Zwischen all den offenen Aufgaben und dem To-do-Listen-Druck ist ein kleiner schöner Moment heute fast völlig untergegangen. Erinnere dich jetzt bewusst an eine Begegnung, die dir gutgetan hat. Ein Tag hat immer mehr als nur eine anstrengende Geschichte. Teile diesen Gedanken mit jemandem.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Hidden Tears (CC BY 4.0)",
@@ -73,15 +133,15 @@
     {
       "id": "6b28550569ca630ae25558d5",
       "text": "Eine wichtige Nachricht bleibt seit Stunden unbeantwortet und in deinem Kopf entstehen sofort die dunkelsten Vermutungen über Ablehnung. Lass dich von diesen automatischen Gedanken nicht gefangen nehmen. Erinnere dich daran, dass du die wahren Gründe für das Schweigen schlichtweg noch nicht kennst. Beobachtungen und eigene Interpretationen sind zwei völlig verschiedene Dinge, die wir oft fälschlicherweise vermischen. Speichere diesen Beitrag ab, um ihn dir in einem ruhigen Moment noch einmal anzusehen.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Fate (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-22T21:00:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-22T21:03:24.667Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7722236793172544807",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-22-2200.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b28550569ca630ae25558d5_video.mp4"
         }
       ]
     },
@@ -697,66 +757,6 @@
         {
           "mimeType": "video/mp4",
           "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b1b596aa46e408d20975c36_video.mp4"
-        }
-      ]
-    },
-    {
-      "id": "6b1b5973a46e408d20976fe6",
-      "text": "Eine sachliche Diskussion kippt plötzlich, weil die andere Person den Ton verschärft und es persönlich nimmt. Anstatt dich zu verteidigen, halte kurz inne und trenne die Emotionen von den Fakten. Benenne das eigentliche Sachthema klar und ruhig neu, um das Gespräch wieder auf eine konstruktive Ebene zu lenken. Sachlichkeit schafft Handlungsspielraum und verhindert unnötige Eskalationen im Alltag. Folge diesem Kanal für mehr mentale Klarheit im Beruf. #motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset Musik: Tanner Helland – Find You (CC BY 4.0)",
-      "status": "sent",
-      "dueAt": "2026-12-12T11:00:00.000Z",
-      "sentAt": "2026-12-12T11:04:32.838Z",
-      "externalLink": "https://www.tiktok.com/@motus614/video/7718371243585473831?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-      "channelId": "6ab5124fea19ca0bded4aa0b",
-      "assets": [
-        {
-          "mimeType": "video/mp4",
-          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b1b5973a46e408d20976fe6_video.mp4"
-        }
-      ]
-    },
-    {
-      "id": "6b1b59ac9b8eb9c2dd0a8d3f",
-      "text": "Du greifst an der Haltestelle sofort zum Display, sobald eine kleine Lücke entsteht. Lass das Gerät heute in der Tasche und beobachte stattdessen die Gesichter um dich herum. Das schult deine Präsenz. Teile diesen Beitrag mit jemandem, der auch oft aufs Handy schaut. #motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset Musik: Tanner Helland – From Here (CC BY 4.0)",
-      "status": "sent",
-      "dueAt": "2026-12-12T06:00:00.000Z",
-      "sentAt": "2026-12-12T06:02:39.071Z",
-      "externalLink": "https://www.tiktok.com/@motus614/video/7718293264046083361?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-      "channelId": "6ab5124fea19ca0bded4aa0b",
-      "assets": [
-        {
-          "mimeType": "video/mp4",
-          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b1b59ac9b8eb9c2dd0a8d3f_video.mp4"
-        }
-      ]
-    },
-    {
-      "id": "6b1a639b1c984e8abe143d19",
-      "text": "Du hast heute eine unangenehme Wahrheit ausgesprochen und zweifelst nun, ob das wirklich klug war. Prüfe, ob du sachlich fair geblieben bist. Klarheit verlangt manchmal ein unbequemes Gespräch. Welches ehrliche Wort hat dich heute die meiste Überwindung gekostet? #motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset Musik: Tanner Helland – Lost Islands (CC BY 4.0)",
-      "status": "sent",
-      "dueAt": "2026-12-11T21:00:00.000Z",
-      "sentAt": "2026-12-11T21:03:22.935Z",
-      "externalLink": "https://www.tiktok.com/@motus614/video/7718154724553280801?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-      "channelId": "6ab5124fea19ca0bded4aa0b",
-      "assets": [
-        {
-          "mimeType": "video/mp4",
-          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b1a639b1c984e8abe143d19_video.mp4"
-        }
-      ]
-    },
-    {
-      "id": "6b1a6377ededef7c06ec0c5b",
-      "text": "Du denkst an einen Freund, dem du lange nicht gesagt hast, wie wichtig er dir ist. Schick eine kurze ehrliche Nachricht. Nähe braucht nicht immer einen besonderen Anlass. Du musst dafür keine große Geste planen; Aufmerksamkeit und echtes Interesse sind oft wertvoller. Ein kurzer Kontakt kann zeigen, dass du jemanden nicht nur in schwierigen Momenten wahrnimmst. Nähe beginnt häufig mit ehrlicher Aufmerksamkeit. Folge MOTUS für neue Impulse zu Selbstvertrauen und Klarheit. #motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset Musik: Tanner Helland – Remember (CC BY 4.0)",
-      "status": "sent",
-      "dueAt": "2026-12-11T17:30:00.000Z",
-      "sentAt": "2026-12-11T17:33:25.333Z",
-      "externalLink": "https://www.tiktok.com/@motus614/video/7718100675435023649?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-      "channelId": "6ab5124fea19ca0bded4aa0b",
-      "assets": [
-        {
-          "mimeType": "video/mp4",
-          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b1a6377ededef7c06ec0c5b_video.mp4"
         }
       ]
     }
