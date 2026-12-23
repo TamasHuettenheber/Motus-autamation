@@ -1,7 +1,7 @@
 {
   "episode_number": 68,
   "title": "Die Rinne, die von selbst fließt",
-  "status": "READY_FOR_BUFFER",
+  "status": "SCHEDULED",
   "publication_state": "planned_not_published",
   "user_approved_for_publication": true,
   "approval_date": "2026-12-23",
@@ -40,5 +40,15 @@
   "queue_precheck_result": "@jori.flimm verified; E068 absent; 2026-12-28T13:00:00.000Z free",
   "render_commit": "bd01e4a5284cad8ebbc5c73e7905b0dc9a8bf458",
   "preview_artifact_id": 17638618816,
-  "final_qc_artifact_id": 17640820346
+  "final_qc_artifact_id": 17640820346,
+  "buffer_post_id": "6b2b7db2b381c8984ad41c4c",
+  "buffer_status": "scheduled",
+  "buffer_channel_id": "6ad948ea778b240e2f839607",
+  "buffer_due_at": "2026-12-28T13:00:00.000Z",
+  "buffer_release_run_id": 51280062854,
+  "buffer_external_link": null,
+  "scheduler_release_commit": "61d33f3d06d78d189e38317e631459b9225d8aa2",
+  "buffer_postcheck_run_id": 51280442050,
+  "buffer_postcheck_verified_exactly_once": true,
+  "idempotence_release_run_id": null
 }
