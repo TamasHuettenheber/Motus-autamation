@@ -1,0 +1,87 @@
+{
+  "series": "Jori & Flimm",
+  "season": "Neustart",
+  "episode_number": 68,
+  "series_version": "relaunch-v2",
+  "title": "Die Rinne, die von selbst fließt",
+  "hook": "Jori, Flimm und der Sternenvogel standen vor der Mondperle und drei Wasserrinnen. Links führte die Rinne bergauf, in der Mitte blieb sie eben und rechts verlief sie sichtbar bergab.",
+  "story": "Über den Rinnen glitzerte der Hinweis: Nur die Rinne, in der Wasser von selbst fließt, bringt die Mondperle zu euch. Die linke Rinne stieg an, sodass Wasser hinaufgedrückt werden müsste. Die mittlere Rinne war ganz eben, dort gab es kein Gefälle. Die rechte Rinne führte nach unten, und ihr silbernes Wasser floss schon von allein. Flimm zeigte auf die funkelnde Strömung, während der Sternenvogel einen goldenen Bogen darüber zog.",
+  "question": "Welche Rinne sollen Jori und Flimm öffnen: A die linke Rinne bergauf, B die mittlere ebene Rinne oder C die rechte Rinne bergab?",
+  "answer": "C, die rechte Rinne bergab!",
+  "after": "Jori öffnete die goldene Schleuse der rechten Rinne. Das Wasser rauschte bergab und trug die Mondperle sicher zu ihnen. Flimm hüpfte neben der glitzernden Strömung her, und der Sternenvogel führte die Perle mit seinem Licht. Als Jori die Mondperle hob, erschien eine Treppe aus hellem Mondlicht. Sie stiegen hinauf in eine runde Sternenwarte mit leuchtenden Fenstern.",
+  "cliff": "Oben warteten drei schwebende Brücken. Die linke bestand aus dünnem Nebel, die mittlere aus losen Federn und die rechte aus festen goldenen Mondsteinen. Neben Jori stand eine schwere Sternenlaterne. Nur eine Brücke kann ihr Gewicht sicher tragen. Welche Brücke sollen Jori und Flimm nehmen?",
+  "riddle": {
+    "type": "choose_downhill_water_channel",
+    "question": "Welche Rinne lässt Wasser von selbst fließen: A bergauf, B eben oder C bergab?",
+    "answer": "C – die rechte Rinne bergab",
+    "evidence_in_story": "Wasser fließt durch die Schwerkraft von selbst bergab; bergauf müsste es gedrückt werden und ohne Gefälle fließt es nicht von allein.",
+    "pause_seconds": 7
+  },
+  "clue_mode": "visible_slope_and_water_flow_comparison",
+  "clues": [
+    "Linke Rinne: steigt bergauf",
+    "Mittlere Rinne: bleibt eben",
+    "Rechte Rinne: führt bergab",
+    "Wasser fließt von selbst nach unten"
+  ],
+  "correct": 2,
+  "puzzle_visual": "Ein TikTok-sicheres Rätselschild zeigt die drei Rinnen sowie A bergauf, B eben und C bergab vollständig zwischen x=60 und x=540.",
+  "continuity": "Setzt ohne Zeitsprung am Drei-Wasserrinnen-Cliffhanger aus Folge 067 ein.",
+  "voice": {
+    "provider": "Gemini TTS 3.8",
+    "model": "gemini-3.8-flash-lite-tts",
+    "speaker_id": "Sulafat"
+  },
+  "tts_status": "pending_verified_free_tier",
+  "scene_briefs": [
+    "Direkter Anschluss: Jori, Flimm und Sternenvogel vor Mondperle und drei Rinnen bergauf, eben und bergab.",
+    "Jori vergleicht Steigung, Ebene und Gefälle; nur rechts fließt Wasser sichtbar.",
+    "Denkbild mit allen drei Rinnen und klar erkennbarem Gefälle.",
+    "Lösung: Jori öffnet die rechte Schleuse; Wasser rauscht bergab.",
+    "Die Mondperle reist im rechten Wasserlauf sicher zu Jori.",
+    "Die gehobene Mondperle enthüllt eine Treppe zur Sternenwarte.",
+    "Cliffhanger: Brücken aus Nebel, Federn und festen Mondsteinen vor einer schweren Sternenlaterne."
+  ],
+  "visuals": [
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-068-v1/scene-01.jpg",
+      "scene": 1,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-068-v1/scene-02.jpg",
+      "scene": 2,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-068-v1/scene-03.jpg",
+      "scene": 3,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-068-v1/scene-04.jpg",
+      "scene": 4,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-068-v1/scene-05.jpg",
+      "scene": 5,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-068-v1/scene-06.jpg",
+      "scene": 6,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-068-v1/scene-07.jpg",
+      "scene": 7,
+      "generated": true
+    }
+  ],
+  "created_at": "2026-12-23T08:18:00+01:00",
+  "status": "STORY_READY_SEVEN_NEW_IMAGES_IMPORTED",
+  "previous_cliffhanger": "Vor der Mondperle teilte sich das Wasser in drei Rinnen: links floss es bergauf, in der Mitte blieb es ganz eben und rechts führte es sichtbar bergab. Ein Schild sagte: Nur die Rinne, in der Wasser von selbst fließt, bringt die Mondperle zu euch. Welche Rinne sollen Jori und Flimm öffnen?",
+  "narration": "Jori, Flimm und der Sternenvogel standen vor der Mondperle und drei Wasserrinnen. Links führte die Rinne bergauf, in der Mitte blieb sie eben und rechts verlief sie sichtbar bergab. [[SEGMENT]] Über den Rinnen glitzerte der Hinweis: Nur die Rinne, in der Wasser von selbst fließt, bringt die Mondperle zu euch. Die linke Rinne stieg an, sodass Wasser hinaufgedrückt werden müsste. Die mittlere Rinne war ganz eben, dort gab es kein Gefälle. Die rechte Rinne führte nach unten, und ihr silbernes Wasser floss schon von allein. Flimm zeigte auf die funkelnde Strömung, während der Sternenvogel einen goldenen Bogen darüber zog. [[SEGMENT]] Welche Rinne sollen Jori und Flimm öffnen: A die linke Rinne bergauf, B die mittlere ebene Rinne oder C die rechte Rinne bergab? [[PAUSE:7]] C, die rechte Rinne bergab! Jori öffnete die goldene Schleuse der rechten Rinne. Das Wasser rauschte bergab und trug die Mondperle sicher zu ihnen. Flimm hüpfte neben der glitzernden Strömung her, und der Sternenvogel führte die Perle mit seinem Licht. Als Jori die Mondperle hob, erschien eine Treppe aus hellem Mondlicht. Sie stiegen hinauf in eine runde Sternenwarte mit leuchtenden Fenstern. Oben warteten drei schwebende Brücken. Die linke bestand aus dünnem Nebel, die mittlere aus losen Federn und die rechte aus festen goldenen Mondsteinen. Neben Jori stand eine schwere Sternenlaterne. Nur eine Brücke kann ihr Gewicht sicher tragen. Welche Brücke sollen Jori und Flimm nehmen?",
+  "narration_tts": "Jori, Flimm und der Sternenvogel standen vor der Mondperle und drei Wasserrinnen. Links führte die Rinne bergauf, in der Mitte blieb sie eben und rechts verlief sie sichtbar bergab. [[SEGMENT]] Über den Rinnen glitzerte der Hinweis: Nur die Rinne, in der Wasser von selbst fließt, bringt die Mondperle zu euch. Die linke Rinne stieg an, sodass Wasser hinaufgedrückt werden müsste. Die mittlere Rinne war ganz eben, dort gab es kein Gefälle. Die rechte Rinne führte nach unten, und ihr silbernes Wasser floss schon von allein. Flimm zeigte auf die funkelnde Strömung, während der Sternenvogel einen goldenen Bogen darüber zog. [[SEGMENT]] Welche Rinne sollen Jori und Flimm öffnen: A die linke Rinne bergauf, B die mittlere ebene Rinne oder C die rechte Rinne bergab? [[PAUSE:7]] C, die rechte Rinne bergab! Jori öffnete die goldene Schleuse der rechten Rinne. Das Wasser rauschte bergab und trug die Mondperle sicher zu ihnen. Flimm hüpfte neben der glitzernden Strömung her, und der Sternenvogel führte die Perle mit seinem Licht. Als Jori die Mondperle hob, erschien eine Treppe aus hellem Mondlicht. Sie stiegen hinauf in eine runde Sternenwarte mit leuchtenden Fenstern. Oben warteten drei schwebende Brücken. Die linke bestand aus dünnem Nebel, die mittlere aus losen Federn und die rechte aus festen goldenen Mondsteinen. Neben Jori stand eine schwere Sternenlaterne. Nur eine Brücke kann ihr Gewicht sicher tragen. Welche Brücke sollen Jori und Flimm nehmen?"
+}
