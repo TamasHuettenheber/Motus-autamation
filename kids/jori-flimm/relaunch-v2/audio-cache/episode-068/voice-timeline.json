@@ -1,0 +1,42 @@
+{
+  "items": [
+    {
+      "kind": "speech",
+      "text": "Jori, Flimm und der Sternenvogel standen vor der Mondperle und drei Wasserrinnen. Links führte die Rinne bergauf, in der Mitte blieb sie eben und rechts verlief sie sichtbar bergab.",
+      "start": 0.0,
+      "end": 16.08,
+      "duration": 16.08
+    },
+    {
+      "kind": "speech",
+      "text": "Über den Rinnen glitzerte der Hinweis: Nur die Rinne, in der Wasser von selbst fließt, bringt die Mondperle zu euch. Die linke Rinne stieg an, sodass Wasser hinaufgedrückt werden müsste. Die mittlere Rinne war ganz eben, dort gab es kein Gefälle. Die rechte Rinne führte nach unten, und ihr silbernes Wasser floss schon von allein. Flimm zeigte auf die funkelnde Strömung, während der Sternenvogel einen goldenen Bogen darüber zog.",
+      "start": 16.08,
+      "end": 46.51,
+      "duration": 30.43
+    },
+    {
+      "kind": "speech",
+      "text": "Welche Rinne sollen Jori und Flimm öffnen: A die linke Rinne bergauf, B die mittlere ebene Rinne oder C die rechte Rinne bergab?",
+      "start": 46.51,
+      "end": 61.31,
+      "duration": 14.8
+    },
+    {
+      "kind": "pause",
+      "text": "",
+      "start": 61.31,
+      "end": 68.31,
+      "duration": 7.0
+    },
+    {
+      "kind": "speech",
+      "text": "C, die rechte Rinne bergab! Jori öffnete die goldene Schleuse der rechten Rinne. Das Wasser rauschte bergab und trug die Mondperle sicher zu ihnen. Flimm hüpfte neben der glitzernden Strömung her, und der Sternenvogel führte die Perle mit seinem Licht. Als Jori die Mondperle hob, erschien eine Treppe aus hellem Mondlicht. Sie stiegen hinauf in eine runde Sternenwarte mit leuchtenden Fenstern. Oben warteten drei schwebende Brücken. Die linke bestand aus dünnem Nebel, die mittlere aus losen Federn und die rechte aus festen goldenen Mondsteinen. Neben Jori stand eine schwere Sternenlaterne. Nur eine Brücke kann ihr Gewicht sicher tragen. Welche Brücke sollen Jori und Flimm nehmen?",
+      "start": 68.31,
+      "end": 121.52,
+      "duration": 53.21
+    }
+  ],
+  "duration": 121.52,
+  "provider": "Gemini TTS 3.8",
+  "speaker_id": "Sulafat"
+}
