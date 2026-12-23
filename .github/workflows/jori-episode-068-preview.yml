@@ -52,7 +52,7 @@ jobs:
           from PIL import Image,ImageStat
           base=Path('kids/jori-flimm/relaunch-v2')
           e=json.loads((base/'episode_068_story_draft.json').read_text())
-          p=json.loads((base/'episode_066_story_draft.json').read_text())
+          p=json.loads((base/'episode_067_story_draft.json').read_text())
           assert e['episode_number']==68 and e['title']=='Die Rinne, die von selbst fließt'
           assert e['previous_cliffhanger']==p['cliff']
           assert e['riddle']['type']=='choose_downhill_water_channel' and e['riddle']['pause_seconds']==7
