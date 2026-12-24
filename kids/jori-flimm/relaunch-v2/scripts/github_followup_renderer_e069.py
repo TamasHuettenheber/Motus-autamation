@@ -84,11 +84,22 @@ def draw_scene(section):
 for section in SCENES:draw_scene(section).save(W/f'{section}.png')
 def sentence_intervals(item):
  pieces=[x for x in re.split(r'(?<=[.!?])["»”]?\s+(?=[A-ZÄÖÜ„])',item['text'].strip()) if x.strip()]
- weights=[max(2,len(x)) for x in pieces];cur=item['start'];out=[]
- for i,(piece,weight) in enumerate(zip(pieces,weights)):
-  end=item['end'] if i==len(pieces)-1 else cur+(item['end']-cur)*weight/sum(weights[i:])
-  out.append((cur,end,piece));cur=end
- return out
+ # Speech onsets measured on the committed Sulafat recording for episode 069.
+ # If a replacement recording is ever used, stop and remeasure rather than drift.
+ starts_by_segment={
+  0.0:[0.00,3.02,6.26,10.19],
+  13.37:[13.37,17.16,20.70,24.52,30.02,31.80],
+  54.91:[54.91,59.98,63.18,71.59,77.55,81.06,83.71,88.74,92.96,97.76,104.55],
+ }
+ key=round(item['start'],2)
+ if key==34.81:
+  parts=re.split(r'(?<=Nebel,)\s+|(?<=Federn,)\s+',item['text'])
+  assert len(parts)==3,len(parts)
+  return list(zip([34.81,38.83,43.22],[38.83,43.22,item['end']],parts))
+ starts=starts_by_segment.get(key)
+ assert starts and len(starts)==len(pieces) and starts[-1]<item['end'],(item,starts)
+ return list(zip(starts,starts[1:]+[item['end']],pieces))
+
 pre=items[:pause_index];post=items[pause_index+1:];assert len(pre)==3 and len(post)==1
 story_intervals=sentence_intervals(pre[1])
 story_b_start=next(a for a,b,txt in story_intervals if txt.startswith('In der Mitte tanzten'))
@@ -132,7 +143,7 @@ for i,(a,b,rendered) in enumerate(cues):
 assert visible==expected_words,(len(visible),len(expected_words))
 sub=W/'captions.ass';sub.write_text(header)
 output=ROOT/'published/jori-flimm-2026-12-29-e069-v1.mp4';output.parent.mkdir(exist_ok=True)
-cmd('ffmpeg','-nostdin','-y','-loglevel','error','-i',video,'-i',audio,'-filter_complex',f'[0:v]ass={sub}[v]','-map','[v]','-map','1:a','-c:v','libx264','-preset','veryfast','-crf','21','-pix_fmt','yuv420p','-r','24','-c:a','aac','-b:a','192k','-movflags','+faststart','-shortest',output)
+cmd('ffmpeg','-nostdin','-y','-loglevel','error','-i',video,'-i',audio,'-filter_complex',f'[0:v]ass={sub},tpad=stop_mode=clone:stop_duration=0.25[v]','-map','[v]','-map','1:a','-c:v','libx264','-preset','veryfast','-crf','21','-pix_fmt','yuv420p','-r','24','-c:a','aac','-b:a','192k','-movflags','+faststart','-shortest',output)
 rendered=float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','default=noprint_wrappers=1:nokey=1',str(output)],text=True).strip())
 assert output.stat().st_size>1_000_000 and abs(rendered-D)<.25
 print(f'JORI_EPISODE_RENDER_OK episode=69 duration={rendered} bytes={output.stat().st_size} tiktok_safe_right=540')
