@@ -168,3 +168,5 @@ jobs:
 # E068 postcheck trigger 2026-12-23T08:53:00+01:00
 
 # E069 live queue precheck 2026-12-24.
+
+# E069 post-schedule exact-once check 2026-12-24.
