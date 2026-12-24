@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-23T20:34:51.663762+00:00",
+  "checked_at_utc": "2026-12-24T01:21:04.338424+00:00",
   "organization": {
     "id": "6ab500dfc949088b0ba1e58f",
     "name": "My organization"
@@ -10,6 +10,66 @@
     "service": "tiktok"
   },
   "posts": [
+    {
+      "id": "6b2c488bf4651c6202ba8776",
+      "text": "Der Plan für morgen beschäftigt dich, obwohl du alles Nötige vorbereitet hast. Unterscheide Vorbereitung von endloser Kontrolle. Du darfst jetzt den Tag abschließen. Ein klarer Maßstab erleichtert die Auswahl. Welcher Gedanke hilft dir dabei? Schreib es in die Kommentare.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – The Journey (Kroc's Theme) (CC BY 4.0)",
+      "status": "scheduled",
+      "dueAt": "2026-12-25T21:00:00.000Z",
+      "sentAt": null,
+      "externalLink": null,
+      "channelId": "6ab5124fea19ca0bded4aa0b",
+      "assets": [
+        {
+          "mimeType": "video/mp4",
+          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-25-2200.mp4"
+        }
+      ]
+    },
+    {
+      "id": "6b2c487919ced2050a759630",
+      "text": "Ein nahestehender Mensch hat gerade einen Fehler gemacht, sitzt nun still da und wartet angespannt auf deine Reaktion, während die Situation im Raum förmlich knistert. Atme erst einmal tief durch und besprecht gemeinsam, wie ihr die entstandenen Folgen jetzt am besten begrenzen könnt, statt alte Vorwürfe aufzuwärmen. Wahre Verantwortung und ehrliches Mitgefühl passen wunderbar zusammen, wenn man den Menschen vor das Problem stellt. Folge diesem Kanal für mehr Haltung im Alltag.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Home (CC BY 4.0)",
+      "status": "scheduled",
+      "dueAt": "2026-12-25T17:30:00.000Z",
+      "sentAt": null,
+      "externalLink": null,
+      "channelId": "6ab5124fea19ca0bded4aa0b",
+      "assets": [
+        {
+          "mimeType": "video/mp4",
+          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-25-1830.mp4"
+        }
+      ]
+    },
+    {
+      "id": "6b2c484dee91708c6ed7409e",
+      "text": "Zwei Aufgaben wirken gleich dringend, aber nur eine hat echte Folgen für andere. Prüfe Wirkung und Zusagen, statt nur auf die lauteste Forderung zu reagieren. Bei Gleichstand kannst du nach dem Aufwand entscheiden. Teile diesen Impuls mit jemandem, der diese Situation gut kennt.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Crossroads (CC BY 4.0)",
+      "status": "scheduled",
+      "dueAt": "2026-12-25T11:00:00.000Z",
+      "sentAt": null,
+      "externalLink": null,
+      "channelId": "6ab5124fea19ca0bded4aa0b",
+      "assets": [
+        {
+          "mimeType": "video/mp4",
+          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-25-1200.mp4"
+        }
+      ]
+    },
+    {
+      "id": "6b2c494ecf4001168b390103",
+      "text": "Du merkst, dass dein großes Ziel eigentlich die Erwartung anderer ist. Frag dich, welchen Weg du selbst wählen würdest. Klarheit ist wichtiger als Beifall. Ein fremdes Ideal kann vernünftig wirken und trotzdem nicht zu deinen Werten passen. Frage nach deinem eigentlichen Motiv, bevor du immer mehr Energie in ein Ziel investierst, das andere gewählt haben. Deine Ziele brauchen deine eigene Zustimmung. Speichere den Impuls, falls du ihn später brauchst.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Daybreak (CC BY 4.0)",
+      "status": "scheduled",
+      "dueAt": "2026-12-25T06:00:00.000Z",
+      "sentAt": null,
+      "externalLink": null,
+      "channelId": "6ab5124fea19ca0bded4aa0b",
+      "assets": [
+        {
+          "mimeType": "video/mp4",
+          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-25-0700.mp4"
+        }
+      ]
+    },
     {
       "id": "6b2b0996a30292cd832fe1a8",
       "text": "Eine alte Sorge taucht wieder auf, obwohl du heute nichts daran ändern kannst. Benenne deinen tatsächlichen Einfluss. Gelassenheit heißt, Kraft dort einzusetzen, wo Handeln möglich ist. Unterscheide zwischen einem Problem, das du beeinflussen kannst, und einer Vorstellung, die noch gar nicht bestätigt ist. Mit dieser Unterscheidung kannst du über einen sinnvollen Schritt nachdenken, statt jede Möglichkeit auszumalen. Nicht jeder Gedanke ist eine Tatsache. Wenn dich diese Perspektive anspricht, folge MOTUS für mehr.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Nevermore (CC BY 4.0)",
@@ -73,15 +133,15 @@
     {
       "id": "6b29bb37b3fbd43a639ab93f",
       "text": "Zwischen all den offenen Aufgaben und dem To-do-Listen-Druck ist ein kleiner schöner Moment heute fast völlig untergegangen. Erinnere dich jetzt bewusst an eine Begegnung, die dir gutgetan hat. Ein Tag hat immer mehr als nur eine anstrengende Geschichte. Teile diesen Gedanken mit jemandem.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Hidden Tears (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-23T21:00:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-23T21:05:14.192Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7722608063336811815",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-23-2200.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b29bb37b3fbd43a639ab93f_video.mp4"
         }
       ]
     },
@@ -697,66 +757,6 @@
         {
           "mimeType": "video/mp4",
           "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b1d145eeb81417f37fdf590_video.mp4"
-        }
-      ]
-    },
-    {
-      "id": "6b1d140ae4127730e1515d67",
-      "text": "Jemand erwartet am Küchentisch sofort deine fundierte Einschätzung zu einem Finanzthema, das du kaum kennst. Sag offen, was du weißt und was du in Ruhe prüfen musst. Verlässlichkeit braucht keine Allwissenheit. Welches Thema schiebst du gerade auf? Schreib es in die Kommentare. #motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset Musik: Tanner Helland – Destiny (CC BY 4.0)",
-      "status": "sent",
-      "dueAt": "2026-12-13T11:00:00.000Z",
-      "sentAt": "2026-12-13T11:03:02.084Z",
-      "externalLink": "https://www.tiktok.com/@motus614/video/7718742152271924513?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-      "channelId": "6ab5124fea19ca0bded4aa0b",
-      "assets": [
-        {
-          "mimeType": "video/mp4",
-          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b1d140ae4127730e1515d67_video.mp4"
-        }
-      ]
-    },
-    {
-      "id": "6b1d1456f30f22d706b99727",
-      "text": "Du versuchst seit Tagen, ein Problem allein zu lösen, obwohl dir eine bestimmte Fähigkeit fehlt. Bitte eine Person gezielt um Hilfe bei diesem einen Schritt. Die Entscheidung bleibt bei dir. Du musst nicht jede Schwierigkeit ohne Unterstützung bewältigen. Sag möglichst genau, an welchem Punkt du festhängst und welche Unterstützung du dafür brauchst. Eine konkrete Bitte lässt Raum für ein ehrliches Nein. Wenn dich diese Perspektive anspricht, folge MOTUS für mehr. #motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset Musik: Tanner Helland – The Forest Awakes (CC BY 4.0)",
-      "status": "sent",
-      "dueAt": "2026-12-13T06:00:00.000Z",
-      "sentAt": "2026-12-13T06:02:24.804Z",
-      "externalLink": "https://www.tiktok.com/@motus614/video/7718664373664877857?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-      "channelId": "6ab5124fea19ca0bded4aa0b",
-      "assets": [
-        {
-          "mimeType": "video/mp4",
-          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b1d1456f30f22d706b99727_video.mp4"
-        }
-      ]
-    },
-    {
-      "id": "6b1b596b9b8eb9c2dd0a72c0",
-      "text": "Beim Essen kreisen deine Gedanken noch immer um offene Aufgaben und berufliche Absprachen des Tages. Das Abendessen verliert so seine erholsame Wirkung und du nimmst den Druck mit in den Abend. Schreibe jetzt einen konkreten Wiedereinstiegspunkt für morgen auf einen Zettel und lege ihn zur Seite. Damit signalisierst du deinem Gehirn, dass der Arbeitstag offiziell beendet ist und du dich nun erholen darfst. Speichere diesen Beitrag für deinen nächsten arbeitsfreien Abend. #motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset Musik: Tanner Helland – Fate (CC BY 4.0)",
-      "status": "sent",
-      "dueAt": "2026-12-12T21:00:00.000Z",
-      "sentAt": "2026-12-12T21:03:10.139Z",
-      "externalLink": "https://www.tiktok.com/@motus614/video/7718525726273621287?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-      "channelId": "6ab5124fea19ca0bded4aa0b",
-      "assets": [
-        {
-          "mimeType": "video/mp4",
-          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b1b596b9b8eb9c2dd0a72c0_video.mp4"
-        }
-      ]
-    },
-    {
-      "id": "6b1b596aa46e408d20975c36",
-      "text": "Ein Familienmitglied entscheidet anders, als du es selbst getan hättest. Frag nach seinen Gründen, bevor du Ratschläge gibst. Unterstützung braucht nicht immer Zustimmung. Respekt braucht nicht immer Zustimmung. Welcher Gedanke hilft dir dabei? Schreib es in die Kommentare. #motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset Musik: Tanner Helland – Faith (CC BY 4.0)",
-      "status": "sent",
-      "dueAt": "2026-12-12T17:30:00.000Z",
-      "sentAt": "2026-12-12T17:33:23.843Z",
-      "externalLink": "https://www.tiktok.com/@motus614/video/7718471672923196711?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-      "channelId": "6ab5124fea19ca0bded4aa0b",
-      "assets": [
-        {
-          "mimeType": "video/mp4",
-          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b1b596aa46e408d20975c36_video.mp4"
         }
       ]
     }
