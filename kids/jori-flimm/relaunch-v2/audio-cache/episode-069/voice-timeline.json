@@ -1,0 +1,42 @@
+{
+  "items": [
+    {
+      "kind": "speech",
+      "text": "Die schwere Sternenlaterne kippte. Jori fing den Henkel mit beiden Händen ab. Flimm stemmte die Pfoten gegen den Fuß der Laterne. Jetzt mussten sie einen sicheren Weg hinüberfinden.",
+      "start": 0.0,
+      "end": 13.37,
+      "duration": 13.37
+    },
+    {
+      "kind": "speech",
+      "text": "Flimm pustete einmal ganz leicht. Links löste sich der dünne Nebel auf. In der Mitte tanzten die losen Federn davon. Rechts blieben die festen Mondsteine auf ihren Pfeilern liegen. Jori sah hinüber. Welche Brücke würde die schwere Laterne tragen?",
+      "start": 13.37,
+      "end": 34.81,
+      "duration": 21.44
+    },
+    {
+      "kind": "speech",
+      "text": "A, die linke Brücke aus Nebel, B, die mittlere aus losen Federn, oder C, die rechte aus festen Mondsteinen?",
+      "start": 34.81,
+      "end": 47.91,
+      "duration": 13.1
+    },
+    {
+      "kind": "pause",
+      "text": "",
+      "start": 47.91,
+      "end": 54.91,
+      "duration": 7.0
+    },
+    {
+      "kind": "speech",
+      "text": "C, die rechte Brücke aus festen Mondsteinen! Die Steine lagen fest auf ihren Pfeilern. Jori hielt den Henkel, Flimm stützte die Laterne von unten, und gemeinsam trugen sie die Laterne hinüber. Auf der anderen Seite passte die Laterne genau in eine runde Vertiefung. Ihr Licht fiel auf eine Silberwand. Die Wand glitt zur Seite. Dahinter entdeckten sie einen Raum mit einem riesigen Kompass im Boden. Der Sternenvogel flog eine Runde über dem Kompass. Da löste sich die silberne Nadel und blieb in der Luft stehen. Sie zeigte weder nach links noch nach rechts, sondern geradewegs unter den gläsernen Boden. Und dort unten ging plötzlich ein Licht an.",
+      "start": 54.91,
+      "end": 107.12,
+      "duration": 52.21
+    }
+  ],
+  "duration": 107.12,
+  "provider": "Gemini TTS 3.8",
+  "speaker_id": "Sulafat"
+}
