@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-24T08:41:57.787375+00:00",
+  "checked_at_utc": "2026-12-24T16:21:54.352498+00:00",
   "organization": {
     "id": "6ab500dfc949088b0ba1e58f",
     "name": "My organization"
@@ -103,15 +103,15 @@
     {
       "id": "6b2b09fda7f3c175859f6336",
       "text": "Du sollst eine Aufgabe übernehmen, aber das gewünschte Ergebnis bleibt unklar. Frag nach dem Ziel, bevor du loslegst. Gute Arbeit beginnt mit gemeinsamem Verständnis. Viele Missverständnisse beginnen nicht mit böser Absicht, sondern mit unklaren Erwartungen. Eine präzise Rückfrage kann unnötige Arbeit verhindern und allen Beteiligten ein gemeinsames Ziel geben. Gerade eine unauffällige Rückfrage zur richtigen Zeit spart später vermeidbare Diskussionen und enttäuschte Erwartungen. Speichere dir diesen Gedanken für einen schwierigen Tag.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Syntheticity (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-24T11:00:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-24T11:04:47.639Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7722824592879865121",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-24-1200.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b2b09fda7f3c175859f6336_video.mp4"
         }
       ]
     },
