@@ -1,0 +1,84 @@
+{
+  "series": "Jori & Flimm",
+  "season": "Neustart",
+  "episode_number": 69,
+  "series_version": "relaunch-v2",
+  "title": "Die Brücke der Mondsteine",
+  "hook": "Die schwere Sternenlaterne kippte. Jori fing den Henkel mit beiden Händen ab. Flimm stemmte die Pfoten gegen den Fuß der Laterne. Jetzt mussten sie einen sicheren Weg hinüberfinden.",
+  "story": "Flimm pustete einmal ganz leicht. Links löste sich der dünne Nebel auf. In der Mitte tanzten die losen Federn davon. Rechts blieben die festen Mondsteine auf ihren Pfeilern liegen. Jori sah hinüber. Welche Brücke würde die schwere Laterne tragen?",
+  "question": "A, die linke Brücke aus Nebel, B, die mittlere aus losen Federn, oder C, die rechte aus festen Mondsteinen?",
+  "answer": "C, die rechte Brücke aus festen Mondsteinen!",
+  "after": "Auf der anderen Seite passte die Laterne genau in eine runde Vertiefung. Ihr Licht fiel auf eine Silberwand. Die Wand glitt zur Seite. Dahinter entdeckten sie einen Raum mit einem riesigen Kompass im Boden.",
+  "cliff": "Der Sternenvogel flog eine Runde über dem Kompass. Da löste sich die silberne Nadel und blieb in der Luft stehen. Sie zeigte weder nach links noch nach rechts, sondern geradewegs unter den gläsernen Boden. Und dort unten ging plötzlich ein Licht an.",
+  "narration": "Die schwere Sternenlaterne kippte. Jori fing den Henkel mit beiden Händen ab. Flimm stemmte die Pfoten gegen den Fuß der Laterne. Jetzt mussten sie einen sicheren Weg hinüberfinden. [[SEGMENT]] Flimm pustete einmal ganz leicht. Links löste sich der dünne Nebel auf. In der Mitte tanzten die losen Federn davon. Rechts blieben die festen Mondsteine auf ihren Pfeilern liegen. Jori sah hinüber. Welche Brücke würde die schwere Laterne tragen? [[SEGMENT]] A, die linke Brücke aus Nebel, B, die mittlere aus losen Federn, oder C, die rechte aus festen Mondsteinen? [[PAUSE:7]] C, die rechte Brücke aus festen Mondsteinen! Die Steine lagen fest auf ihren Pfeilern. Jori hielt den Henkel, Flimm stützte die Laterne von unten, und gemeinsam trugen sie die Laterne hinüber. Auf der anderen Seite passte die Laterne genau in eine runde Vertiefung. Ihr Licht fiel auf eine Silberwand. Die Wand glitt zur Seite. Dahinter entdeckten sie einen Raum mit einem riesigen Kompass im Boden. Der Sternenvogel flog eine Runde über dem Kompass. Da löste sich die silberne Nadel und blieb in der Luft stehen. Sie zeigte weder nach links noch nach rechts, sondern geradewegs unter den gläsernen Boden. Und dort unten ging plötzlich ein Licht an.",
+  "narration_tts": "Die schwere Sternenlaterne kippte. Jori fing den Henkel mit beiden Händen ab. Flimm stemmte die Pfoten gegen den Fuß der Laterne. Jetzt mussten sie einen sicheren Weg hinüberfinden. [[SEGMENT]] Flimm pustete einmal ganz leicht. Links löste sich der dünne Nebel auf. In der Mitte tanzten die losen Federn davon. Rechts blieben die festen Mondsteine auf ihren Pfeilern liegen. Jori sah hinüber. Welche Brücke würde die schwere Laterne tragen? [[SEGMENT]] A, die linke Brücke aus Nebel, B, die mittlere aus losen Federn, oder C, die rechte aus festen Mondsteinen? [[PAUSE:7]] C, die rechte Brücke aus festen Mondsteinen! Die Steine lagen fest auf ihren Pfeilern. Jori hielt den Henkel, Flimm stützte die Laterne von unten, und gemeinsam trugen sie die Laterne hinüber. Auf der anderen Seite passte die Laterne genau in eine runde Vertiefung. Ihr Licht fiel auf eine Silberwand. Die Wand glitt zur Seite. Dahinter entdeckten sie einen Raum mit einem riesigen Kompass im Boden. Der Sternenvogel flog eine Runde über dem Kompass. Da löste sich die silberne Nadel und blieb in der Luft stehen. Sie zeigte weder nach links noch nach rechts, sondern geradewegs unter den gläsernen Boden. Und dort unten ging plötzlich ein Licht an.",
+  "previous_cliffhanger": "Oben warteten drei schwebende Brücken. Die linke bestand aus dünnem Nebel, die mittlere aus losen Federn und die rechte aus festen goldenen Mondsteinen. Neben Jori stand eine schwere Sternenlaterne. Nur eine Brücke kann ihr Gewicht sicher tragen. Welche Brücke sollen Jori und Flimm nehmen?",
+  "continuity": "Setzt unmittelbar an den drei Brücken in der Sternenwarte an.",
+  "riddle": {
+    "type": "compare_bridge_material_and_support",
+    "question": "Welche Brücke trägt die schwere Laterne?",
+    "answer": "C, die rechte Brücke aus festen Mondsteinen!",
+    "evidence_in_story": "Nebel löst sich auf; lose Federn wehen weg; feste Steine liegen auf Pfeilern.",
+    "pause_seconds": 7
+  },
+  "clues": [
+    "Links: dünner Nebel löst sich auf.",
+    "Mitte: lose Federn wehen weg.",
+    "Rechts: feste Mondsteine auf Pfeilern."
+  ],
+  "correct": 2,
+  "clue_mode": "bridge_material_and_support",
+  "voice": {
+    "provider": "Gemini TTS 3.8",
+    "model": "gemini-3.8-flash-lite-tts",
+    "speaker_id": "Sulafat"
+  },
+  "status": "STORY_READY_SEVEN_NEW_IMAGES_IMPORTED",
+  "tts_status": "pending_verified_free_tier",
+  "scene_briefs": [
+    "Jori und Flimm fangen die kippende Laterne ab.",
+    "Flimm pustet: Nebel und Federn weichen; die Mondsteine bleiben liegen.",
+    "Stille: Frage und drei Hinweise bleiben im Bild.",
+    "Beide tragen die Laterne über die Steinbrücke.",
+    "Auf dem Sockel leuchtet die Laterne zur Silberwand.",
+    "Hinter der Wand liegt der Kompassraum.",
+    "Die losgelöste Nadel zeigt unter den Glasboden."
+  ],
+  "visuals": [
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-069-v1/scene-01.jpg",
+      "scene": 1,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-069-v1/scene-02.jpg",
+      "scene": 2,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-069-v1/scene-03.jpg",
+      "scene": 3,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-069-v1/scene-04.jpg",
+      "scene": 4,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-069-v1/scene-05.jpg",
+      "scene": 5,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-069-v1/scene-06.jpg",
+      "scene": 6,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-069-v1/scene-07.jpg",
+      "scene": 7,
+      "generated": true
+    }
+  ]
+}
