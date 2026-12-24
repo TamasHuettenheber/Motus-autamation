@@ -1,29 +1,29 @@
 {
   "series": "Jori & Flimm",
   "branch": "feature/jori-flimm-neustart-folge001",
-  "updated_at": "2026-12-23T08:54:00+01:00",
-  "latest_fully_qc_episode": 68,
-  "latest_scheduled_episode": 68,
-  "next_episode_number": 69,
-  "latest_title": "Die Rinne, die von selbst fließt",
-  "next_continuity_anchor": "Am Ende der Folge 068 standen Jori, Flimm und der Sternenvogel in einer Sternenwarte vor drei schwebenden Brücken: links dünner Nebel, in der Mitte lose Federn und rechts feste goldene Mondsteine. Neben Jori stand eine schwere Sternenlaterne. Folge 069 setzt direkt mit der Frage fort, welche Brücke ihr Gewicht sicher tragen kann.",
-  "video_path": "published/jori-flimm-2026-12-28-e068-v1.mp4",
+  "updated_at": "2026-12-24T08:32:31+01:00",
+  "latest_fully_qc_episode": 69,
+  "latest_scheduled_episode": 69,
+  "next_episode_number": 70,
+  "latest_title": "Die Brücke der Mondsteine",
+  "next_continuity_anchor": "Am Ende von Folge 069 schwebt die losgelöste silberne Kompassnadel im runden Kompassraum und zeigt geradewegs unter den gläsernen Boden. Dort ist ein Licht angegangen. Folge 070 setzt ohne Zeitsprung an diesem Licht unter dem Boden an.",
+  "video_path": "published/jori-flimm-2026-12-29-e069-v1.mp4",
   "buffer": {
-    "post_id": "6b2b7db2b381c8984ad41c4c",
+    "post_id": "6b2cca65f4651c6202e098a7",
     "status": "scheduled",
     "channel": "@jori.flimm",
     "channel_id": "6ad948ea778b240e2f839607",
-    "due_at": "2026-12-28T13:00:00.000Z",
-    "local_time": "2026-12-28T14:00:00+01:00"
+    "due_at": "2026-12-29T13:00:00.000Z",
+    "local_time": "2026-12-29T14:00:00+01:00"
   },
   "evidence": {
-    "queue_precheck_run_id": 51273640851,
-    "preview_run_id": 51278551048,
-    "final_qc_run_id": 51278551048,
-    "release_run_id": 51280062854,
-    "postcheck_run_id": 51280442050,
-    "preview_artifact_id": 17638618816,
-    "final_qc_artifact_id": 17640820346
+    "queue_precheck_run_id": 51533363742,
+    "preview_run_id": 51535387571,
+    "final_qc_run_id": 51535387571,
+    "release_run_id": 51536420693,
+    "postcheck_run_id": 51536776122,
+    "preview_artifact_id": 17747850605,
+    "final_qc_artifact_id": 17747149180
   },
   "episode_064_holiday_exception": {
     "status": "scheduled_exactly_once",
@@ -60,6 +60,14 @@
     "duration_seconds": 121.459,
     "seven_unique_new_scenes": true,
     "measured_pause_seconds": 7,
+    "safe_zone": "x=60..540",
+    "sulafat_free_tier": true
+  },
+  "episode_069_standard": {
+    "status": "scheduled_exactly_once",
+    "duration_seconds": 107.125,
+    "seven_unique_new_scenes": true,
+    "measured_pause_seconds": 7.004042,
     "safe_zone": "x=60..540",
     "sulafat_free_tier": true
   }
