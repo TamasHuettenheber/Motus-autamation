@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-25T17:38:23.632642+00:00",
+  "checked_at_utc": "2026-12-25T22:44:50.298523+00:00",
   "organization": {
     "id": "6ab500dfc949088b0ba1e58f",
     "name": "My organization"
@@ -73,15 +73,15 @@
     {
       "id": "6b2c488bf4651c6202ba8776",
       "text": "Der Plan für morgen beschäftigt dich, obwohl du alles Nötige vorbereitet hast. Unterscheide Vorbereitung von endloser Kontrolle. Du darfst jetzt den Tag abschließen. Ein klarer Maßstab erleichtert die Auswahl. Welcher Gedanke hilft dir dabei? Schreib es in die Kommentare.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – The Journey (Kroc's Theme) (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-25T21:00:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-25T21:03:22.548Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7723349927983713575",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-25-2200.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b2c488bf4651c6202ba8776_video.mp4"
         }
       ]
     },
