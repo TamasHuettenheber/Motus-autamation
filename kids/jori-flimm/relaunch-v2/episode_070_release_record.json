@@ -2,8 +2,8 @@
   "episode_number": 70,
   "title": "Der Stern unter Glas",
   "series": "Jori & Flimm",
-  "status": "READY_FOR_BUFFER",
-  "publication_state": "awaiting_buffer",
+  "status": "SCHEDULED",
+  "publication_state": "planned_not_published",
   "user_approved_for_publication": true,
   "approval_date": "2026-12-25",
   "approval_note": "Freigabe für vollständig geprüfte tägliche Folgen auf dem verifizierten freien 14-Uhr-Slot.",
@@ -46,5 +46,15 @@
     "run_id": 51746985927,
     "reason": "Invalid post: Video could not be read from its URL",
     "branch_and_pinned_bytes_verified_sha256": "9bccbee8a7f55a7b1cb1379804c9873148f4cef0ebbc7b64c4c978a349a07845"
-  }
+  },
+  "buffer_post_id": "6b2e1b4e6a8dfd2bf7ad18db",
+  "buffer_status": "scheduled",
+  "buffer_channel_id": "6ad948ea778b240e2f839607",
+  "buffer_due_at": "2026-12-30T13:00:00.000Z",
+  "buffer_local_time": "2026-12-30T14:00:00+01:00",
+  "buffer_external_link": null,
+  "buffer_release_run_id": 51747455363,
+  "scheduler_release_commit": "26e889269214b3ef132791d0272db733fe62f837",
+  "buffer_postcheck_run_id": 51747684756,
+  "buffer_postcheck_verified_exactly_once": true
 }
