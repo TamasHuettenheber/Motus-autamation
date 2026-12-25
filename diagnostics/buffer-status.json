@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-24T21:56:31.911174+00:00",
+  "checked_at_utc": "2026-12-25T10:15:58.844913+00:00",
   "organization": {
     "id": "6ab500dfc949088b0ba1e58f",
     "name": "My organization"
@@ -118,15 +118,15 @@
     {
       "id": "6b2c494ecf4001168b390103",
       "text": "Du merkst, dass dein großes Ziel eigentlich die Erwartung anderer ist. Frag dich, welchen Weg du selbst wählen würdest. Klarheit ist wichtiger als Beifall. Ein fremdes Ideal kann vernünftig wirken und trotzdem nicht zu deinen Werten passen. Frage nach deinem eigentlichen Motiv, bevor du immer mehr Energie in ein Ziel investierst, das andere gewählt haben. Deine Ziele brauchen deine eigene Zustimmung. Speichere den Impuls, falls du ihn später brauchst.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Daybreak (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-25T06:00:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-25T06:01:45.688Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7723117586476436775",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-25-0700.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b2c494ecf4001168b390103_video.mp4"
         }
       ]
     },
