@@ -172,3 +172,5 @@ jobs:
 # E069 post-schedule exact-once check 2026-12-24.
 
 # E070 live queue precheck 2026-12-25.
+
+# E070 read-only check after Buffer rejected the media URL.
