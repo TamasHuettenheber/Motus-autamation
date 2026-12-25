@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-25T10:15:58.844913+00:00",
+  "checked_at_utc": "2026-12-25T17:38:23.632642+00:00",
   "organization": {
     "id": "6ab500dfc949088b0ba1e58f",
     "name": "My organization"
@@ -88,30 +88,30 @@
     {
       "id": "6b2c487919ced2050a759630",
       "text": "Ein nahestehender Mensch hat gerade einen Fehler gemacht, sitzt nun still da und wartet angespannt auf deine Reaktion, während die Situation im Raum förmlich knistert. Atme erst einmal tief durch und besprecht gemeinsam, wie ihr die entstandenen Folgen jetzt am besten begrenzen könnt, statt alte Vorwürfe aufzuwärmen. Wahre Verantwortung und ehrliches Mitgefühl passen wunderbar zusammen, wenn man den Menschen vor das Problem stellt. Folge diesem Kanal für mehr Haltung im Alltag.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Home (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-25T17:30:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-25T17:33:10.535Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7723295689928641825",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-25-1830.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b2c487919ced2050a759630_video.mp4"
         }
       ]
     },
     {
       "id": "6b2c484dee91708c6ed7409e",
       "text": "Zwei Aufgaben wirken gleich dringend, aber nur eine hat echte Folgen für andere. Prüfe Wirkung und Zusagen, statt nur auf die lauteste Forderung zu reagieren. Bei Gleichstand kannst du nach dem Aufwand entscheiden. Teile diesen Impuls mit jemandem, der diese Situation gut kennt.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Crossroads (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-25T11:00:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-25T11:04:47.073Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7723195628674731297",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-25-1200.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b2c484dee91708c6ed7409e_video.mp4"
         }
       ]
     },
