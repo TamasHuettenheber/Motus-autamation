@@ -1,0 +1,84 @@
+{
+  "series": "Jori & Flimm",
+  "season": "Neustart",
+  "episode_number": 70,
+  "series_version": "relaunch-v2",
+  "title": "Der Stern unter Glas",
+  "hook": "Das Licht unter dem Glasboden blitzte auf. Jori tippte neben die silberne Kompassnadel, die nach unten zeigte. Flimm entdeckte am Rand eine goldene Fassung. Daneben stand eine kleine Laterne mit einer Öffnung in Sternform.",
+  "story": "Jori hielt die Laterne hinter drei Platten. Links blieb der Stern durch klares Glas scharf. In der Mitte machte Milchglas daraus einen verschwommenen Fleck. Rechts hielt eine Kupferplatte das Licht ganz zurück.",
+  "question": "Welche Platte lässt einen scharf umrissenen Lichtstern hindurch? A, das klare Glas links. B, das Milchglas in der Mitte. Oder C, das Kupfer rechts?",
+  "answer": "A, das klare Glas links!",
+  "after": "A, das klare Glas links! Flimm hielt die Laterne ruhig. Jori schob die klare Platte in die goldene Fassung. Ein heller Stern mit fünf scharfen Spitzen fiel auf den Boden. Genau dort sprang eine sternförmige Klappe auf. Der Sternenvogel flog voran. Unter der Klappe wand sich eine Steintreppe in die Tiefe. Jori ging die ersten Stufen hinunter, und Flimm hüpfte ihr hinterher. Unten gelangten sie in einen runden Raum. Von der Decke hing ein schweres Messingpendel. Die beiden blieben am Rand des steinernen Rings stehen. Das Pendel rührte sich nicht.",
+  "cliff": "Doch sein Schatten wanderte langsam über die Wand. Jori zeigte mit dem Finger darauf. Flimm rückte näher. Was bewegte den Schatten, obwohl das Pendel ganz still hing?",
+  "narration": "Das Licht unter dem Glasboden blitzte auf. Jori tippte neben die silberne Kompassnadel, die nach unten zeigte. Flimm entdeckte am Rand eine goldene Fassung. Daneben stand eine kleine Laterne mit einer Öffnung in Sternform. [[SEGMENT]] Jori hielt die Laterne hinter drei Platten. Links blieb der Stern durch klares Glas scharf. In der Mitte machte Milchglas daraus einen verschwommenen Fleck. Rechts hielt eine Kupferplatte das Licht ganz zurück. [[SEGMENT]] Welche Platte lässt einen scharf umrissenen Lichtstern hindurch? A, das klare Glas links. B, das Milchglas in der Mitte. Oder C, das Kupfer rechts? [[PAUSE:7]] A, das klare Glas links! Flimm hielt die Laterne ruhig. Jori schob die klare Platte in die goldene Fassung. Ein heller Stern mit fünf scharfen Spitzen fiel auf den Boden. [[SEGMENT]] Genau dort sprang eine sternförmige Klappe auf. Der Sternenvogel flog voran. Unter der Klappe wand sich eine Steintreppe in die Tiefe. Jori ging die ersten Stufen hinunter, und Flimm hüpfte ihr hinterher. [[SEGMENT]] Unten gelangten sie in einen runden Raum. Von der Decke hing ein schweres Messingpendel. Die beiden blieben am Rand des steinernen Rings stehen. Das Pendel rührte sich nicht. [[SEGMENT]] Doch sein Schatten wanderte langsam über die Wand. Jori zeigte mit dem Finger darauf. Flimm rückte näher. Was bewegte den Schatten, obwohl das Pendel ganz still hing?",
+  "narration_tts": "Das Licht unter dem Glasboden blitzte auf. Jori tippte neben die silberne Kompassnadel, die nach unten zeigte. Flimm entdeckte am Rand eine goldene Fassung. Daneben stand eine kleine Laterne mit einer Öffnung in Sternform. [[SEGMENT]] Jori hielt die Laterne hinter drei Platten. Links blieb der Stern durch klares Glas scharf. In der Mitte machte Milchglas daraus einen verschwommenen Fleck. Rechts hielt eine Kupferplatte das Licht ganz zurück. [[SEGMENT]] Welche Platte lässt einen scharf umrissenen Lichtstern hindurch? A, das klare Glas links. B, das Milchglas in der Mitte. Oder C, das Kupfer rechts? [[PAUSE:7]] A, das klare Glas links! Flimm hielt die Laterne ruhig. Jori schob die klare Platte in die goldene Fassung. Ein heller Stern mit fünf scharfen Spitzen fiel auf den Boden. [[SEGMENT]] Genau dort sprang eine sternförmige Klappe auf. Der Sternenvogel flog voran. Unter der Klappe wand sich eine Steintreppe in die Tiefe. Jori ging die ersten Stufen hinunter, und Flimm hüpfte ihr hinterher. [[SEGMENT]] Unten gelangten sie in einen runden Raum. Von der Decke hing ein schweres Messingpendel. Die beiden blieben am Rand des steinernen Rings stehen. Das Pendel rührte sich nicht. [[SEGMENT]] Doch sein Schatten wanderte langsam über die Wand. Jori zeigte mit dem Finger darauf. Flimm rückte näher. Was bewegte den Schatten, obwohl das Pendel ganz still hing?",
+  "previous_cliffhanger": "Der Sternenvogel flog eine Runde über dem Kompass. Da löste sich die silberne Nadel und blieb in der Luft stehen. Sie zeigte weder nach links noch nach rechts, sondern geradewegs unter den gläsernen Boden. Und dort unten ging plötzlich ein Licht an.",
+  "continuity": "Setzt unmittelbar an dem Licht unter dem Glasboden und der silbernen Kompassnadel aus Folge 069 an.",
+  "riddle": {
+    "type": "compare_light_transmission_and_sharpness",
+    "question": "Welche Platte lässt einen scharf umrissenen Lichtstern hindurch?",
+    "answer": "A, das klare Glas links!",
+    "evidence_in_story": "Durch klares Glas bleibt die Form scharf; Milchglas ergibt einen Fleck; Kupfer lässt kein Licht durch.",
+    "pause_seconds": 7
+  },
+  "clues": [
+    "Links: Klares Glas, Stern scharf.",
+    "Mitte: Milchglas, Stern verschwommen.",
+    "Rechts: Kupfer, kein Licht."
+  ],
+  "correct": 0,
+  "clue_mode": "visible_light_transmission",
+  "voice": {
+    "provider": "Gemini TTS 3.8",
+    "model": "gemini-3.8-flash-lite-tts",
+    "speaker_id": "Sulafat"
+  },
+  "status": "STORY_READY_SEVEN_NEW_IMAGES_IMPORTED",
+  "tts_status": "pending_verified_free_tier",
+  "scene_briefs": [
+    "Licht unter dem Glasboden und Kompassnadel.",
+    "Laterne und drei Platten im Vergleich.",
+    "Rätselfrage mit drei Hinweisen im Bild.",
+    "A: Die klare Platte zeichnet den Lichtstern.",
+    "Sternklappe und Wendeltreppe.",
+    "Stilles Messingpendel im unterirdischen Raum.",
+    "Ein Schatten bewegt sich ohne sein Pendel."
+  ],
+  "visuals": [
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-070-v1/scene-01.jpg",
+      "scene": 1,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-070-v1/scene-02.jpg",
+      "scene": 2,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-070-v1/scene-03.jpg",
+      "scene": 3,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-070-v1/scene-04.jpg",
+      "scene": 4,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-070-v1/scene-05.jpg",
+      "scene": 5,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-070-v1/scene-06.jpg",
+      "scene": 6,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-070-v1/scene-07.jpg",
+      "scene": 7,
+      "generated": true
+    }
+  ]
+}
