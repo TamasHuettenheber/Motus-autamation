@@ -1,0 +1,63 @@
+{
+  "items": [
+    {
+      "kind": "speech",
+      "text": "Das Licht unter dem Glasboden blitzte auf. Jori tippte neben die silberne Kompassnadel, die nach unten zeigte. Flimm entdeckte am Rand eine goldene Fassung. Daneben stand eine kleine Laterne mit einer Öffnung in Sternform.",
+      "start": 0.0,
+      "end": 18.75,
+      "duration": 18.75
+    },
+    {
+      "kind": "speech",
+      "text": "Jori hielt die Laterne hinter drei Platten. Links blieb der Stern durch klares Glas scharf. In der Mitte machte Milchglas daraus einen verschwommenen Fleck. Rechts hielt eine Kupferplatte das Licht ganz zurück.",
+      "start": 18.75,
+      "end": 36.52,
+      "duration": 17.77
+    },
+    {
+      "kind": "speech",
+      "text": "Welche Platte lässt einen scharf umrissenen Lichtstern hindurch? A, das klare Glas links. B, das Milchglas in der Mitte. Oder C, das Kupfer rechts?",
+      "start": 36.52,
+      "end": 51.85,
+      "duration": 15.33
+    },
+    {
+      "kind": "pause",
+      "text": "",
+      "start": 51.85,
+      "end": 58.85,
+      "duration": 7.0
+    },
+    {
+      "kind": "speech",
+      "text": "A, das klare Glas links! Flimm hielt die Laterne ruhig. Jori schob die klare Platte in die goldene Fassung. Ein heller Stern mit fünf scharfen Spitzen fiel auf den Boden.",
+      "start": 58.85,
+      "end": 72.95,
+      "duration": 14.1
+    },
+    {
+      "kind": "speech",
+      "text": "Genau dort sprang eine sternförmige Klappe auf. Der Sternenvogel flog voran. Unter der Klappe wand sich eine Steintreppe in die Tiefe. Jori ging die ersten Stufen hinunter, und Flimm hüpfte ihr hinterher.",
+      "start": 72.95,
+      "end": 90.73,
+      "duration": 17.78
+    },
+    {
+      "kind": "speech",
+      "text": "Unten gelangten sie in einen runden Raum. Von der Decke hing ein schweres Messingpendel. Die beiden blieben am Rand des steinernen Rings stehen. Das Pendel rührte sich nicht.",
+      "start": 90.73,
+      "end": 103.56,
+      "duration": 12.83
+    },
+    {
+      "kind": "speech",
+      "text": "Doch sein Schatten wanderte langsam über die Wand. Jori zeigte mit dem Finger darauf. Flimm rückte näher. Was bewegte den Schatten, obwohl das Pendel ganz still hing?",
+      "start": 103.56,
+      "end": 117.69,
+      "duration": 14.13
+    }
+  ],
+  "duration": 117.69,
+  "provider": "Gemini TTS 3.8",
+  "speaker_id": "Sulafat"
+}
