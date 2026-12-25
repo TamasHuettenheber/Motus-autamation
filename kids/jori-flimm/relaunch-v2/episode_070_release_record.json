@@ -10,11 +10,11 @@
   "target_channel": "@jori.flimm",
   "target_due_at": "2026-12-30T14:00:00+01:00",
   "video_path": "published/jori-flimm-2026-12-30-e070-v1.mp4",
-  "video_url": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/feature/jori-flimm-neustart-folge001/published/jori-flimm-2026-12-30-e070-v1.mp4",
+  "video_url": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/931b5f0bc8cece61e0cd9ba86f7d89eb75bb350e/published/jori-flimm-2026-12-30-e070-v1.mp4",
   "preview_run_id": 51745677248,
   "final_qc_run_id": 51745677248,
-  "queue_check_run_id": 51744844924,
-  "queue_precheck_commit": "bda731cd251d909c0e9a8127cf0c284c33794996",
+  "queue_check_run_id": 51747358569,
+  "queue_precheck_commit": "bdcc61b2779470be3e519ed87148f6ed89cdfd20",
   "queue_precheck_result": "@jori.flimm; vollständige Warteschlange: E070 fehlt; 30.12.2026 14:00 Europe/Berlin frei",
   "render_qc_passed": true,
   "story_continuity_checked": true,
@@ -41,5 +41,10 @@
   "render_commit": "931b5f0bc8cece61e0cd9ba86f7d89eb75bb350e",
   "preview_artifact_id": 17832938760,
   "final_qc_artifact_id": 17832933081,
-  "visual_spotcheck_source": "Committed MP4; 12 frames with TikTok overlay, including three pause frames and the reveal."
+  "visual_spotcheck_source": "Committed MP4; 12 frames with TikTok overlay, including three pause frames and the reveal.",
+  "previous_buffer_rejection": {
+    "run_id": 51746985927,
+    "reason": "Invalid post: Video could not be read from its URL",
+    "branch_and_pinned_bytes_verified_sha256": "9bccbee8a7f55a7b1cb1379804c9873148f4cef0ebbc7b64c4c978a349a07845"
+  }
 }
