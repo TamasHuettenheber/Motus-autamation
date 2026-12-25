@@ -170,3 +170,5 @@ jobs:
 # E069 live queue precheck 2026-12-24.
 
 # E069 post-schedule exact-once check 2026-12-24.
+
+# E070 live queue precheck 2026-12-25.
