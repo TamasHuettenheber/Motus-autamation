@@ -4,7 +4,7 @@ import hashlib,json,re,shutil,subprocess,sys,wave
 from pathlib import Path
 root=Path.cwd();base=root/"kids/jori-flimm/relaunch-v2"
 e=json.loads((base/"episode_071_story_draft.json").read_text(encoding="utf-8"))
-assert e["episode_number"]==64 and e["episode_type"]=="holiday_special_new_years_eve"
+assert e["episode_number"]==71 and e["episode_type"]=="holiday_special_new_years_eve"
 assert e["voice"]=={"provider":"Gemini TTS 3.8","model":"gemini-3.8-flash-lite-tts","speaker_id":"Sulafat"}
 assert e["riddle"] is None and e["pause_seconds"]==0 and e["solution"] is None and e["cliffhanger"] is None
 assert [x["type"] for x in e["voice_segments"]]==["speech"]*5
