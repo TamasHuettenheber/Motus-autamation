@@ -1,12 +1,6 @@
 {
   "uses": [
     {
-      "output_name": "motus-2026-12-02-1200",
-      "clip_id": "desk-thinking-5704904",
-      "source": "https://www.pexels.com/video/woman-working-on-the-desk-5704904/",
-      "used_at_utc": "2026-11-30T22:26:38.673039+00:00"
-    },
-    {
       "output_name": "motus-2026-12-03-1200",
       "clip_id": "man-thinking-8448889",
       "source": "https://www.pexels.com/video/man-thinking-and-writing-8448889/",
@@ -599,6 +593,12 @@
       "clip_id": "morning-writing-8085706",
       "source": "https://www.pexels.com/video/a-person-writing-in-a-notebook-8085706/",
       "used_at_utc": "2026-12-26T00:35:44.123697+00:00"
+    },
+    {
+      "output_name": "motus-2026-12-27-1830",
+      "clip_id": "friends-cafe-talk-5359021",
+      "source": "https://www.pexels.com/video/man-at-a-coffee-bar-talking-to-his-friend-5359021/",
+      "used_at_utc": "2026-12-26T00:35:54.838115+00:00"
     }
   ]
 }
