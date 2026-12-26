@@ -2,8 +2,8 @@
   "episode_number": 71,
   "episode_type": "holiday_special_new_years_eve",
   "title": "Ein Stern für das neue Jahr",
-  "status": "READY_FOR_BUFFER",
-  "publication_state": "awaiting_buffer",
+  "status": "SCHEDULED",
+  "publication_state": "planned_not_published",
   "target_due_at": "2026-12-31T14:00:00+01:00",
   "target_channel": "@jori.flimm",
   "holiday_exception_source_commit": "469aeac5c3e8ad6c501269ae600ed290f998eefa",
@@ -60,5 +60,15 @@
   "subtitle_numeric_year": "2027 entspricht dem gesprochenen zweitausendsiebenundzwanzig.",
   "sulafat_generation_run_id": 51914720889,
   "tts_new_requests": 5,
-  "tts_request_spacing_seconds": 22
+  "tts_request_spacing_seconds": 22,
+  "buffer_post_id": "6b2f6c40b240e18b87d5c29e",
+  "buffer_status": "scheduled",
+  "buffer_channel_id": "6ad948ea778b240e2f839607",
+  "buffer_due_at": "2026-12-31T13:00:00.000Z",
+  "buffer_local_time": "2026-12-31T14:00:00+01:00",
+  "buffer_external_link": null,
+  "buffer_release_run_id": 51915284763,
+  "scheduler_release_commit": "0d0df88d29874fb80a1bfe78621ec75155ff4ba3",
+  "buffer_postcheck_run_id": 51915482175,
+  "buffer_postcheck_verified_exactly_once": true
 }
