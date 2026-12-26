@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-26T16:14:45.543811+00:00",
+  "checked_at_utc": "2026-12-26T20:46:27.536382+00:00",
   "organization": {
     "id": "6ab500dfc949088b0ba1e58f",
     "name": "My organization"
@@ -88,15 +88,15 @@
     {
       "id": "6b2d927d17c09749fe21d0a5",
       "text": "Du denkst an einen Freund, dem du schon lange nicht mehr gesagt hast, wie wichtig er dir ist. Schick ihm genau jetzt eine kurze, ehrliche Nachricht ohne großen Vorwand. Tiefe Nähe braucht keinen feierlichen Anlass. Wie pflegst du solche Freundschaften?\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Remember (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-26T17:30:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-26T17:33:01.471Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7723666673483418913",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-26-1830.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b2d927d17c09749fe21d0a5_video.mp4"
         }
       ]
     },
