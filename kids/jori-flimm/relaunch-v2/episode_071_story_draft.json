@@ -1,0 +1,65 @@
+{
+  "series": "Jori & Flimm",
+  "season": "Neustart",
+  "series_version": "relaunch-v2",
+  "episode_number": 71,
+  "title": "Ein Stern für das neue Jahr",
+  "episode_type": "holiday_special_new_years_eve",
+  "target_date": "2026-12-31",
+  "target_duration_seconds": {
+    "min": 25,
+    "max": 40
+  },
+  "direct_address": "Hallo, ihr Lieben, hier ist Jori! Schön, dass ihr heute dabei seid. Danke, dass ihr Flimm, den Sternenvogel und mich in diesem Jahr begleitet habt. Seht mal, Flimm hüpft vor Freude! Und unser Sternenvogel lässt den Himmel für euch funkeln. Wir wünschen euch einen guten Rutsch und ein neues Jahr voller schöner Überraschungen. Ich freue mich auf unsere nächsten Abenteuer mit euch im Jahr zweitausendsiebenundzwanzig!",
+  "voice_segments": [
+    {
+      "type": "speech",
+      "text": "Hallo, ihr Lieben, hier ist Jori! Schön, dass ihr heute dabei seid."
+    },
+    {
+      "type": "speech",
+      "text": "Danke, dass ihr Flimm, den Sternenvogel und mich in diesem Jahr begleitet habt."
+    },
+    {
+      "type": "speech",
+      "text": "Seht mal, Flimm hüpft vor Freude! Und unser Sternenvogel lässt den Himmel für euch funkeln."
+    },
+    {
+      "type": "speech",
+      "text": "Wir wünschen euch einen guten Rutsch und ein neues Jahr voller schöner Überraschungen."
+    },
+    {
+      "type": "speech",
+      "text": "Ich freue mich auf unsere nächsten Abenteuer mit euch im Jahr zweitausendsiebenundzwanzig!"
+    }
+  ],
+  "narration": "Hallo, ihr Lieben, hier ist Jori! Schön, dass ihr heute dabei seid. [[SEGMENT]] Danke, dass ihr Flimm, den Sternenvogel und mich in diesem Jahr begleitet habt. [[SEGMENT]] Seht mal, Flimm hüpft vor Freude! Und unser Sternenvogel lässt den Himmel für euch funkeln. [[SEGMENT]] Wir wünschen euch einen guten Rutsch und ein neues Jahr voller schöner Überraschungen. [[SEGMENT]] Ich freue mich auf unsere nächsten Abenteuer mit euch im Jahr zweitausendsiebenundzwanzig!",
+  "narration_tts": "Hallo, ihr Lieben, hier ist Jori! Schön, dass ihr heute dabei seid. Danke, dass ihr Flimm, den Sternenvogel und mich in diesem Jahr begleitet habt. Seht mal, Flimm hüpft vor Freude! Und unser Sternenvogel lässt den Himmel für euch funkeln. Wir wünschen euch einen guten Rutsch und ein neues Jahr voller schöner Überraschungen. Ich freue mich auf unsere nächsten Abenteuer mit euch im Jahr zweitausendsiebenundzwanzig!",
+  "riddle": null,
+  "pause_seconds": 0,
+  "solution": null,
+  "cliffhanger": null,
+  "holiday_exception": {
+    "source": "HOLIDAY_SPECIALS_2026.md",
+    "source_commit": "469aeac5c3e8ad6c501269ae600ed290f998eefa",
+    "allows_no_riddle_pause_solution_cliffhanger": true
+  },
+  "continuity": "Silvesterspecial außerhalb der Handlung. Folge 072 setzt direkt nach Folge 070 am stillstehenden Messingpendel und seinem wandernden Schatten an.",
+  "voice": {
+    "provider": "Gemini TTS 3.8",
+    "model": "gemini-3.8-flash-lite-tts",
+    "speaker_id": "Sulafat"
+  },
+  "visual_plan": {
+    "backgrounds": [
+      "kids/jori-flimm/relaunch-v2/assets/episode-071-v1/background-01.png",
+      "kids/jori-flimm/relaunch-v2/assets/episode-071-v1/background-02.png",
+      "kids/jori-flimm/relaunch-v2/assets/episode-071-v1/background-03.png",
+      "kids/jori-flimm/relaunch-v2/assets/episode-071-v1/background-04.png",
+      "kids/jori-flimm/relaunch-v2/assets/episode-071-v1/background-05.png"
+    ],
+    "character_layer_source": "kids/jori-flimm/relaunch-v2/assets/episode-064-v1",
+    "new_backgrounds": true
+  },
+  "status": "STORY_AND_ANIMATION_LAYERS_READY"
+}

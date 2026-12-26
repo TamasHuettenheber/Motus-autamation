@@ -1,0 +1,61 @@
+name: Jori & Flimm — Folge 071 Buffer release
+
+on:
+  push:
+    branches:
+      - feature/jori-flimm-neustart-folge001
+    paths:
+      - kids/jori-flimm/relaunch-v2/episode_071_release_record.json
+
+permissions:
+  contents: read
+
+concurrency:
+  group: jori-episode-071-buffer-release
+  cancel-in-progress: false
+
+jobs:
+  validate-and-schedule:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: feature/jori-flimm-neustart-folge001
+          fetch-depth: 1
+          sparse-checkout: |
+            kids/jori-flimm/relaunch-v2/episode_071_release_record.json
+            kids/jori-flimm/relaunch-v2/episode_071_story_draft.json
+            kids/jori-flimm/relaunch-v2/audio-cache/episode-071
+            kids/jori-flimm/relaunch-v2/scripts/github_followup_buffer_e071.py
+            kids/jori-flimm/relaunch-v2/scripts/test_buffer_e071.py
+            published/jori-flimm-2026-12-31-e071-v1.mp4
+      - name: Install isolated static FFmpeg probe tools
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/ffmpeg-tools" "$RUNNER_TEMP/bin"
+          npm --silent install --prefix "$RUNNER_TEMP/ffmpeg-tools" ffmpeg-static@5.2.0 ffprobe-static@3.1.0
+          ln -sf "$(node -p "require('$RUNNER_TEMP/ffmpeg-tools/node_modules/ffmpeg-static')")" "$RUNNER_TEMP/bin/ffmpeg"
+          ln -sf "$(node -p "require('$RUNNER_TEMP/ffmpeg-tools/node_modules/ffprobe-static').path")" "$RUNNER_TEMP/bin/ffprobe"
+          chmod +x "$RUNNER_TEMP/bin/ffmpeg" "$RUNNER_TEMP/bin/ffprobe"
+          echo "$RUNNER_TEMP/bin" >> "$GITHUB_PATH"
+      - name: Test schedule guards and recheck the actual video
+        run: |
+          set -euo pipefail
+          export PYTHONPATH=kids/jori-flimm/relaunch-v2/scripts
+          python3 -m unittest -v test_buffer_e071
+          python3 - <<'PY'
+          import json,subprocess
+          import github_followup_buffer_e071 as e
+          record=json.loads((e.BASE/'episode_071_release_record.json').read_text());e.check_record(record)
+          p=json.loads(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration:stream=codec_name,width,height,codec_type','-of','json',e.VIDEO],text=True))
+          v,a=p['streams'];assert (v['codec_name'],v['width'],v['height'],a['codec_name'])==('h264',720,1280,'aac')
+          assert 25<=float(p['format']['duration'])<=40 and abs(float(p['format']['duration'])-record['duration_seconds'])<.01
+          t=json.loads((e.BASE/'audio-cache/episode-071/voice-timeline.json').read_text());assert t['speaker_id']=='Sulafat' and [x['kind'] for x in t['items']]==['speech']*5
+          print('JORI_E071_RELEASE_MEDIA_QC_OK')
+          PY
+      - name: Schedule only the verified E071 on Jori TikTok
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: python3 kids/jori-flimm/relaunch-v2/scripts/github_followup_buffer_e071.py

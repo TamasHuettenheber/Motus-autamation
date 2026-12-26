@@ -1,0 +1,79 @@
+#!/usr/bin/env python3
+"""Only the reviewed and approved 31 December 2026 Jori Silvester video."""
+from datetime import datetime, timezone
+from pathlib import Path
+import hashlib, json, os, re, urllib.request
+
+REPO='TamasHuettenheber/Motus-autamation'
+CHANNEL='6ad948ea778b240e2f839607'
+DUE='2026-12-31T13:00:00.000Z'
+VIDEO='published/jori-flimm-2026-12-31-e071-v1.mp4'
+BASE=Path('kids/jori-flimm/relaunch-v2')
+SOURCE='469aeac5c3e8ad6c501269ae600ed290f998eefa'
+FLAGS=('approved_for_buffer','render_qc_passed','actual_mp4_visual_spotcheck','tiktok_safezone_checked','full_bleed_right_edge_checked','five_new_backgrounds','jori_body_gesture_mouth_motion','flimm_hop_gesture_motion','starbird_flight_sparkle_motion','sulafat_free_tier_verified','subtitle_text_and_sync_checked')
+
+def require(ok,msg):
+    if not ok: raise ValueError(msg)
+
+def check_record(r):
+    require(r['episode_number']==71 and r['episode_type']=='holiday_special_new_years_eve' and r['title']=='Ein Stern für das neue Jahr' and r['status']=='READY_FOR_BUFFER','Wrong episode or final approval missing')
+    require(r['target_due_at']=='2026-12-31T14:00:00+01:00' and r['target_channel']=='@jori.flimm' and r['holiday_exception_source_commit']==SOURCE,'Wrong calendar or channel')
+    require(all(r.get(k) is True for k in FLAGS),'Incomplete holiday QC')
+    require(25<=r['duration_seconds']<=40 and r['safe_x']==[60,540],'Duration or safe area gate')
+    require(all(type(r.get(k)) is int and r[k]>0 for k in ('preview_run_id','final_qc_run_id','queue_check_run_id')),'Missing QC or queue receipts')
+    require(r['video_path']==VIDEO and bool(re.fullmatch(r'[0-9a-f]{40}',r['render_commit'])),'Unpinned media')
+    require(r['video_url']==f"https://raw.githubusercontent.com/{REPO}/{r['render_commit']}/{VIDEO}",'Unexpected media URL')
+    require(bool(re.fullmatch(r'[0-9a-f]{64}',r['video_sha256'])),'Missing MP4 checksum')
+    return r['video_url']
+
+def due(x):return datetime.fromisoformat(x.replace('Z','+00:00')).astimezone(timezone.utc)
+
+def check_queue(posts):
+    require(posts.get('pageInfo',{}).get('hasNextPage') is False,'Queue is incomplete')
+    nodes=[x['node'] for x in posts['edges']]
+    require(all(x['channelId']==CHANNEL for x in nodes),'Queue contains a different channel')
+    existing=[x for x in nodes if re.search(r'\bFolge\s+0?71\b',x.get('text') or '',re.I)]
+    occupied=[x for x in nodes if due(x['dueAt'])==due(DUE)]
+    if not existing and not occupied:return None
+    require(len(existing)==1 and len(occupied)==1 and existing[0]['id']==occupied[0]['id'],'Episode or date already occupied; no mutation')
+    return existing[0]['id']
+
+def main():
+    require(os.environ.get('GITHUB_REPOSITORY')==REPO,'Wrong repo')
+    r=json.loads((BASE/'episode_071_release_record.json').read_text())
+    media=check_record(r)
+    require(datetime.now(timezone.utc)<due(DUE),'Slot is in the past')
+    local=Path(VIDEO).read_bytes()
+    require(hashlib.sha256(local).hexdigest()==r['video_sha256'],'Checkout MP4 differs from QC')
+    with urllib.request.urlopen(media,timeout=35) as res:
+        require(res.status==200 and res.read(len(local)+1)==local,'GitHub raw MP4 differs from QC')
+    key=os.environ.get('BUFFER_API_KEY','').strip()
+    require(bool(key),'Buffer connection unavailable')
+    def gql(query,variables=None):
+        data=json.dumps({'query':query,'variables':variables or {}}).encode()
+        req=urllib.request.Request('https://api.buffer.com',method='POST',data=data,headers={'Authorization':'Bearer '+key,'Content-Type':'application/json'})
+        with urllib.request.urlopen(req,timeout=45) as res:result=json.load(res)
+        require(not result.get('errors'),str(result.get('errors')))
+        return result['data']
+    orgs=gql("query{account{organizations{id name}}}")['account']['organizations']
+    matches=[]
+    for org in orgs:
+        cn=gql('query($id:OrganizationId!){channels(input:{organizationId:$id}){id name displayName service}}',{'id':org['id']})['channels']
+        for c in cn:
+            if c['service'].lower()=='tiktok' and 'jori.flimm' in {str(c.get(k,'')).lower().lstrip('@') for k in ('name','displayName')}:
+                matches.append((org['id'],c['id']))
+    require(len(matches)==1 and matches[0][1]==CHANNEL,'Jori TikTok not unambiguously verified')
+    oid,ch=matches[0]
+    query='query{posts(input:{organizationId:'+json.dumps(oid)+',filter:{status:[scheduled],channelIds:['+json.dumps(ch)+']}}){edges{node{id text dueAt channelId}}pageInfo{hasNextPage}}}'
+    existing=check_queue(gql(query)['posts'])
+    if existing:
+        print('JORI_E071_ALREADY_SCHEDULED',existing);return
+    mutation='mutation($input:CreatePostInput!){createPost(input:$input){__typename ... on PostActionSuccess{post{id status dueAt channelId assets{mimeType source}}} ... on MutationError{message}}}'
+    payload={'text':'Jori & Flimm | Folge 071: Ein Stern für das neue Jahr. Danke fürs Mitfiebern und guten Rutsch! #JoriUndFlimm #Silvester #GutenRutsch','channelId':ch,'schedulingType':'automatic','mode':'customScheduled','dueAt':DUE,'aiAssisted':True,'metadata':{'tiktok':{'isAiGenerated':True}},'assets':[{'video':{'url':media,'metadata':{'thumbnailOffset':1000}}}]}
+    result=gql(mutation,{'input':payload})['createPost']
+    require(result.get('__typename')=='PostActionSuccess',str(result))
+    post=result['post']
+    require(bool(re.fullmatch(r'[0-9a-f]{24}',post['id'])) and post['status']=='scheduled' and post['channelId']==CHANNEL and due(post['dueAt'])==due(DUE) and any(x['source']==media for x in post['assets']),'Buffer response did not confirm exact target')
+    print('JORI_BUFFER_SCHEDULED_CONFIRMED 71',json.dumps(post,ensure_ascii=False))
+
+if __name__=='__main__':main()

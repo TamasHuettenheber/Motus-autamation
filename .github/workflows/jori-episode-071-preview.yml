@@ -1,0 +1,110 @@
+name: Jori & Flimm — Folge 071 animated Silvester preview
+on:
+  push:
+    branches: [feature/jori-flimm-neustart-folge001]
+    paths:
+      - .github/workflows/jori-episode-071-preview.yml
+      - kids/jori-flimm/relaunch-v2/episode_071_story_draft.json
+      - kids/jori-flimm/relaunch-v2/assets/episode-071-v1/**
+      - kids/jori-flimm/relaunch-v2/scripts/github_followup_renderer_e071.py
+      - kids/jori-flimm/relaunch-v2/scripts/github_followup_voice_e071.py
+      - kids/jori-flimm/relaunch-v2/scripts/generate_voice_gemini_e071.py
+      - kids/jori-flimm/relaunch-v2/scripts/qc_e071.py
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: jori-episode-071-animated-silvester
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: feature/jori-flimm-neustart-folge001
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /kids/jori-flimm/relaunch-v2/episode_071_story_draft.json
+            /kids/jori-flimm/relaunch-v2/assets/episode-071-v1/
+            /kids/jori-flimm/relaunch-v2/assets/episode-064-v1/
+            /kids/jori-flimm/relaunch-v2/audio-cache/episode-071/
+            /kids/jori-flimm/relaunch-v2/scripts/*e071.py
+      - name: Install isolated animation tools
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/ffmpeg-tools" "$RUNNER_TEMP/bin"
+          npm --silent install --prefix "$RUNNER_TEMP/ffmpeg-tools" ffmpeg-static@5.2.0 ffprobe-static@3.1.0
+          ln -sf "$(node -p "require('$RUNNER_TEMP/ffmpeg-tools/node_modules/ffmpeg-static')")" "$RUNNER_TEMP/bin/ffmpeg"
+          ln -sf "$(node -p "require('$RUNNER_TEMP/ffmpeg-tools/node_modules/ffprobe-static').path")" "$RUNNER_TEMP/bin/ffprobe"
+          chmod +x "$RUNNER_TEMP/bin/ffmpeg" "$RUNNER_TEMP/bin/ffprobe"
+          echo "$RUNNER_TEMP/bin" >> "$GITHUB_PATH"
+          python3 -c 'import PIL' || python3 -m pip install --user --disable-pip-version-check Pillow
+      - name: Validate story, five new backgrounds and authorized character layers
+        run: |
+          set -euo pipefail
+          P=kids/jori-flimm/relaunch-v2/scripts
+          python3 -m py_compile "$P"/*e071.py
+          PYTHONPATH="$P" python3 -m unittest -v test_buffer_e071
+          python3 - <<'PY'
+          import hashlib,json
+          from pathlib import Path
+          from PIL import Image,ImageStat
+          p=Path('kids/jori-flimm/relaunch-v2')
+          e=json.loads((p/'episode_071_story_draft.json').read_text())
+          assert (e['episode_number'],e['episode_type'],e['target_date'])==(71,'holiday_special_new_years_eve','2026-12-31')
+          assert e['holiday_exception']['source_commit']=='469aeac5c3e8ad6c501269ae600ed290f998eefa'
+          assert e['riddle'] is None and e['pause_seconds']==0 and e['solution'] is None and e['cliffhanger'] is None
+          assert all(x in e['narration_tts'].casefold() for x in ('hier ist jori','danke','guten rutsch','zweitausendsiebenundzwanzig'))
+          assert e['voice']=={'provider':'Gemini TTS 3.8','model':'gemini-3.8-flash-lite-tts','speaker_id':'Sulafat'}
+          paths=[Path(x) for x in e['visual_plan']['backgrounds']]
+          assert len(paths)==5
+          hashes=set()
+          for f in paths:
+              im=Image.open(f).convert('RGB');assert im.width>=720 and im.height>=1280 and abs(im.width/im.height-9/16)<.001
+              assert sum(ImageStat.Stat(im.resize((720,1280)).crop((640,0,720,1280))).stddev)/3>8
+              hashes.add(hashlib.sha256(f.read_bytes()).hexdigest())
+          assert len(hashes)==5 and not hashes.intersection(hashlib.sha256(x.read_bytes()).hexdigest() for x in (p/'assets/episode-064-v1').glob('background-*.png'))
+          print('JORI_E071_STORY_AND_LAYER_QC_OK')
+          PY
+      - name: Generate Sulafat using verified Standard Free Tier model
+        env:
+          JORI_GEMINI_API_KEY: ${{ secrets.JORI_GEMINI_API_KEY }}
+          JORI_TTS_MODEL: gemini-3.8-flash-lite-tts
+        run: python3 kids/jori-flimm/relaunch-v2/scripts/github_followup_voice_e071.py
+      - name: Store the generated voice segments for reuse
+        if: always()
+        run: |
+          set -euo pipefail
+          d='kids/jori-flimm/relaunch-v2/audio-cache/episode-071'
+          if [ -d "$d" ]; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add --sparse "$d"
+            if ! git diff --cached --quiet; then git commit -m 'kids: cache Sulafat for Silvester episode 071'; git pull --rebase origin feature/jori-flimm-neustart-folge001; git push origin HEAD:feature/jori-flimm-neustart-folge001; fi
+          fi
+      - name: Animate the three characters over new backgrounds
+        run: python3 kids/jori-flimm/relaunch-v2/scripts/github_followup_renderer_e071.py
+      - name: Decode and verify the actual MP4
+        run: python3 kids/jori-flimm/relaunch-v2/scripts/qc_e071.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Jori-E071-Silvester-Animation-QC
+          path: |
+            published/jori-flimm-2026-12-31-e071-v1.mp4
+            work/episode_071/actual-mp4-safe-zone.jpg
+            work/episode_071/mp4-qc.json
+            work/episode_071/motion-evidence.json
+            work/episode_071/captions.ass
+          retention-days: 14
+      - name: Commit only the technically verified MP4 for visual review
+        if: success()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add --sparse published/jori-flimm-2026-12-31-e071-v1.mp4
+          if ! git diff --cached --quiet; then git commit -m 'kids: add animated Jori 071 MP4 for visual review'; git pull --rebase origin feature/jori-flimm-neustart-folge001; git push origin HEAD:feature/jori-flimm-neustart-folge001; fi
