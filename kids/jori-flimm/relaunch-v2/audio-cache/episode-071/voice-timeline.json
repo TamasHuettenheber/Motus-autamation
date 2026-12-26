@@ -1,0 +1,43 @@
+{
+  "items": [
+    {
+      "kind": "speech",
+      "text": "Hallo, ihr Lieben, hier ist Jori! Schön, dass ihr heute dabei seid.",
+      "start": 0.0,
+      "end": 4.88,
+      "duration": 4.88
+    },
+    {
+      "kind": "speech",
+      "text": "Danke, dass ihr Flimm, den Sternenvogel und mich in diesem Jahr begleitet habt.",
+      "start": 5.33,
+      "end": 10.86,
+      "duration": 5.53
+    },
+    {
+      "kind": "speech",
+      "text": "Seht mal, Flimm hüpft vor Freude! Und unser Sternenvogel lässt den Himmel für euch funkeln.",
+      "start": 11.31,
+      "end": 18.69,
+      "duration": 7.38
+    },
+    {
+      "kind": "speech",
+      "text": "Wir wünschen euch einen guten Rutsch und ein neues Jahr voller schöner Überraschungen.",
+      "start": 19.14,
+      "end": 24.84,
+      "duration": 5.7
+    },
+    {
+      "kind": "speech",
+      "text": "Ich freue mich auf unsere nächsten Abenteuer mit euch im Jahr zweitausendsiebenundzwanzig!",
+      "start": 25.29,
+      "end": 31.05,
+      "duration": 5.76
+    }
+  ],
+  "duration": 31.047,
+  "provider": "Gemini TTS 3.8",
+  "speaker_id": "Sulafat",
+  "tempo": 1.0
+}
