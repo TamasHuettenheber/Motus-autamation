@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-26T09:43:53.351263+00:00",
+  "checked_at_utc": "2026-12-26T16:14:45.543811+00:00",
   "organization": {
     "id": "6ab500dfc949088b0ba1e58f",
     "name": "My organization"
@@ -103,15 +103,15 @@
     {
       "id": "6b2d928abc1a406ff0c64e35",
       "text": "Du entdeckst einen Fehler in einem gemeinsamen Ergebnis und möchtest ihn am liebsten verschweigen. Anstatt zu hoffen, dass es niemand merkt, sprich die Abweichung jetzt früh und absolut konkret an. Echte Verantwortung zeigt sich nicht erst beim perfekten Resultat, sondern im offenen Umgang mit Missgeschicken. Wenn du diesen wertvollen Impuls für mehr Mut im Alltag schätzt, folge diesem Kanal für tägliche mentale Stärke und klare Haltung.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Familiar Roads (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-26T11:00:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-26T11:04:57.927Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7723566663068618017",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-26-1200.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b2d928abc1a406ff0c64e35_video.mp4"
         }
       ]
     },
