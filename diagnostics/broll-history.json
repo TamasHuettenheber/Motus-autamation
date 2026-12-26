@@ -1,12 +1,6 @@
 {
   "uses": [
     {
-      "output_name": "motus-2026-12-03-0700",
-      "clip_id": "happy-journal-6951182",
-      "source": "https://www.pexels.com/video/happy-woman-writing-in-journal-6951182/",
-      "used_at_utc": "2026-12-01T22:31:22.581450+00:00"
-    },
-    {
       "output_name": "motus-2026-12-04-0700",
       "clip_id": "work-laptop-8479274",
       "source": "https://www.pexels.com/video/man-using-laptop-at-work-8479274/",
@@ -599,6 +593,12 @@
       "clip_id": "journal-7260657",
       "source": "https://www.pexels.com/video/a-woman-writing-on-a-journal-7260657/",
       "used_at_utc": "2026-12-26T22:50:49.202630+00:00"
+    },
+    {
+      "output_name": "motus-2026-12-28-1200",
+      "clip_id": "work-laptop-8479274",
+      "source": "https://www.pexels.com/video/man-using-laptop-at-work-8479274/",
+      "used_at_utc": "2026-12-26T22:52:02.990089+00:00"
     }
   ]
 }
