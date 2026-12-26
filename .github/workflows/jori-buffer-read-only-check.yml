@@ -176,3 +176,5 @@ jobs:
 # E070 read-only check after Buffer rejected the media URL.
 
 # E070 post-schedule exact-once check 2026-12-25.
+
+# E071 Silvester live queue precheck 2026-12-26.
