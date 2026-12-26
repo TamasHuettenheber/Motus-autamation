@@ -93,13 +93,13 @@ def frame(t):
 # Keep captions inside the safe area and tied to the measured start/end of each recorded phrase.
 def tt(t):
     n=round(t*100);return f'{n//360000}:{(n//6000)%60:02}:{(n//100)%60:02}.{n%100:02}'
-def words(s):return re.findall(r'\w+',s.replace('\\N',' ').casefold())
+def words(s):return re.findall(r'\w+',s.replace('\\N',' ').casefold().replace('zweitausendsiebenundzwanzig','2027'))
 sil=subprocess.run(['ffmpeg','-hide_banner','-i',str(voice),'-af','silencedetect=n=-40dB:d=0.16','-f','null','-'],capture_output=True,check=True,text=True).stderr
 gaps=[(float(a),float(b)) for a,b in re.findall(r'silence_start: ([\d.]+).*?silence_end: ([\d.]+)',sil,re.S)]
 caps=[]
 for item in items:
     lines=[];line=''
-    for word in item['text'].split():
+    for word in item['text'].replace('zweitausendsiebenundzwanzig','2027').split():
         trial=(line+' '+word).strip()
         if line and font(31).getlength(trial)>440:lines.append(line);line=word
         else:line=trial

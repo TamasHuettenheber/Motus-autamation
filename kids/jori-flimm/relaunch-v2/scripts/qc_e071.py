@@ -18,7 +18,7 @@ assert ev['new_backgrounds']==5 and ev['jori_gesture_poses']==3 and ev['jori_voi
 ass=[l.split(',',9) for l in (W/'captions.ass').read_text().splitlines() if l.startswith('Dialogue:')]
 def sec(t):
  h,m,s=t.split(':');return int(h)*3600+int(m)*60+float(s)
-def words(s):return re.findall(r'\w+',s.replace('\\N',' ').casefold())
+def words(s):return re.findall(r'\w+',s.replace('\\N',' ').casefold().replace('zweitausendsiebenundzwanzig','2027'))
 assert words(' '.join(x[9] for x in ass))==words(' '.join(x['text'] for x in voice['items']))
 cap_starts=[sec(x[1]) for x in ass]
 assert all(any(abs(item['start']-t)<=.011 for t in cap_starts) for item in voice['items'])
