@@ -1,0 +1,63 @@
+{
+  "items": [
+    {
+      "kind": "speech",
+      "text": "Der Schatten zog weiter über die Wand. Jori zeigte Flimm die lange dunkle Form. Das Messingpendel darüber hing ganz still. Flimm senkte den Blick und entdeckte eine gebogene Silberschiene dicht über dem Boden.",
+      "start": 0.0,
+      "end": 18.51,
+      "duration": 18.51
+    },
+    {
+      "kind": "speech",
+      "text": "Neben der Schiene standen drei Laternen. Links war die blaue Laterne aus. In der Mitte leuchtete eine Laterne fest auf einem Sockel. Rechts rollte eine leuchtende Laterne auf Rädern am stillen Pendel vorbei.",
+      "start": 18.51,
+      "end": 38.44,
+      "duration": 19.93
+    },
+    {
+      "kind": "speech",
+      "text": "Welche Laterne lässt den Schatten wandern? A, die dunkle Laterne links. B, die feste Laterne in der Mitte. Oder C, die rollende Laterne rechts?",
+      "start": 38.44,
+      "end": 54.1,
+      "duration": 15.66
+    },
+    {
+      "kind": "pause",
+      "text": "",
+      "start": 54.1,
+      "end": 61.1,
+      "duration": 7.0
+    },
+    {
+      "kind": "speech",
+      "text": "C, die rollende Laterne rechts! Ihr Licht trifft das Pendel jedes Mal aus einer anderen Richtung. Jori hielt den kleinen Wagen an. Sofort blieb auch der Schatten stehen, genau über einem eingemeißelten Stern.",
+      "start": 61.1,
+      "end": 79.4,
+      "duration": 18.3
+    },
+    {
+      "kind": "speech",
+      "text": "Flimm drückte vorsichtig auf den Stern. Die Steinplatte glitt zur Seite. Dahinter leuchtete ein Gang aus blauen Kristallen. Der Sternenvogel schwebte hinein, und Jori folgte seinem warmen Licht.",
+      "start": 79.4,
+      "end": 96.8,
+      "duration": 17.4
+    },
+    {
+      "kind": "speech",
+      "text": "Auf dem frostigen Boden war keine einzige Spur. Jori und Flimm gingen ein paar Schritte weiter. Vor ihnen ragte eine geschlossene Tür aus türkisfarbenem Kristall auf. Der Sternenvogel hielt in der Luft inne.",
+      "start": 96.8,
+      "end": 116.43,
+      "duration": 19.63
+    },
+    {
+      "kind": "speech",
+      "text": "Da erschien im Frost ein goldener Fußabdruck. Gleich daneben tauchte ein zweiter auf, dann ein dritter. Die Abdrücke führten zur geschlossenen Tür. Aber niemand war zu sehen. Wer ging dort vor ihnen?",
+      "start": 116.43,
+      "end": 135.17,
+      "duration": 18.74
+    }
+  ],
+  "duration": 135.17,
+  "provider": "Gemini TTS 3.8",
+  "speaker_id": "Sulafat"
+}
