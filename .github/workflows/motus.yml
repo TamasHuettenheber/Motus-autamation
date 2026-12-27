@@ -295,6 +295,9 @@ jobs:
                   score+=4
               if assessment_scene and any(fold(str(tag)) in {'denken','lernen','reflexion'} for tag in clip.get('tags',[])):
                   score+=4
+              # #150: technical troubleshooting with specialist help is more concrete than generic sunrise footage.
+              if output.endswith('-0700') and clip['id']=='work-laptop-8479274' and re.search(r'\btechnisch\w*\s+problem\w*\b',text) and re.search(r'\b(?:fachkenntnis\w*|fachwissen|fachlich\w*\s+hilfe)\b',text):
+                  score+=5
               if conversation_scene and output.endswith('-1200') and clip['id'] in {'desk-thinking-5704904','office-thinking-8873099','man-thinking-8448889'}:
                   score+=3
               if conversation_scene and output.endswith('-1830') and clip['id']=='friends-cafe-talk-5359021':
