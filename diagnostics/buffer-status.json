@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-27T00:35:03.170184+00:00",
+  "checked_at_utc": "2026-12-27T07:01:29.021845+00:00",
   "organization": {
     "id": "6ab500dfc949088b0ba1e58f",
     "name": "My organization"
@@ -118,15 +118,15 @@
     {
       "id": "6b2f0c0a73b72b98a4e6569b",
       "text": "Du greifst aus Gewohnheit zum Handy, sobald eine kurze Wartezeit entsteht. Lass es für diese Minute in der Tasche und nimm wahr, was um dich herum geschieht. Eine kurze Pause muss nicht sofort mit neuen Eindrücken gefüllt werden. Achte darauf, welche Gedanken auftauchen, wenn du den Bildschirm bewusst nicht einschaltest. So erkennst du, wann du Ablenkung suchst. Wenn dich diese Perspektive anspricht, folge MOTUS für mehr.\n\n#motus #fokus #digitalbalance #aufmerksamkeit #selbstentwicklung\n\nMusik: Tanner Helland – From Here (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-27T06:00:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-27T06:01:33.593Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7723859718430526753",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-27-0700.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b2f0c0a73b72b98a4e6569b_video.mp4"
         }
       ]
     },
