@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-27T07:01:29.021845+00:00",
+  "checked_at_utc": "2026-12-27T14:25:51.374781+00:00",
   "organization": {
     "id": "6ab500dfc949088b0ba1e58f",
     "name": "My organization"
@@ -103,15 +103,15 @@
     {
       "id": "6b2f0be6b240e18b87b9d424",
       "text": "Eine Diskussion wird persönlich, obwohl ihr eigentlich ein Problem lösen wolltet. Benenne das gemeinsame Ziel und kehre zu überprüfbaren Fakten zurück. Sachlichkeit schafft Handlungsspielraum. Das macht wieder Raum für Lösungen. Was hat dir in so einem Moment geholfen? Kommentiere deine Erfahrung.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Find You (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-27T11:00:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-27T11:04:10.849Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7723937653506247975",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-27-1200.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b2f0be6b240e18b87b9d424_video.mp4"
         }
       ]
     },
