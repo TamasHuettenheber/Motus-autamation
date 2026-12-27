@@ -180,3 +180,5 @@ jobs:
 # E071 Silvester live queue precheck 2026-12-26.
 
 # E071 Silvester post-schedule exact-once check 2026-12-26.
+
+# E072 Jori queue precheck 2026-12-27.
