@@ -1,28 +1,28 @@
 {
   "series": "Jori & Flimm",
   "branch": "feature/jori-flimm-neustart-folge001",
-  "updated_at": "2026-12-26T08:27:50+01:00",
-  "latest_fully_qc_episode": 71,
-  "latest_scheduled_episode": 71,
-  "next_episode_number": 72,
-  "latest_title": "Ein Stern für das neue Jahr",
-  "next_continuity_anchor": "Folge 072 schließt ohne Zeitsprung an Folge 070 an: Das Messingpendel im unterirdischen Raum steht still, sein Schatten wandert über die Wand, und Jori weist Flimm darauf hin. Folge 071 war ein Silvestergruß außerhalb der Handlung.",
-  "video_path": "published/jori-flimm-2026-12-31-e071-v1.mp4",
+  "updated_at": "2026-12-27T08:29:13.015+01:00",
+  "latest_fully_qc_episode": 72,
+  "latest_scheduled_episode": 72,
+  "next_episode_number": 73,
+  "latest_title": "Die Laterne auf Rädern",
+  "next_continuity_anchor": "Folge 073 schließt ohne Zeitsprung an Folge 072 an: Vor der geschlossenen Tür aus türkisfarbenem Kristall erscheinen nacheinander drei goldene Fußabdrücke im Frost. Jori und Flimm sehen niemanden; der Sternenvogel hält in der Luft inne.",
+  "video_path": "published/jori-flimm-2027-01-01-e072-v1.mp4",
   "buffer": {
-    "post_id": "6b2f6c40b240e18b87d5c29e",
+    "post_id": "6b30be23eecc05c0d3dbecb9",
     "status": "scheduled",
     "channel": "@jori.flimm",
     "channel_id": "6ad948ea778b240e2f839607",
-    "due_at": "2026-12-31T13:00:00.000Z",
-    "local_time": "2026-12-31T14:00:00+01:00"
+    "due_at": "2027-01-01T13:00:00.000Z",
+    "local_time": "2027-01-01T14:00:00+01:00"
   },
   "evidence": {
-    "queue_precheck_run_id": 51914105281,
-    "preview_run_id": 51915081186,
-    "final_qc_run_id": 51915081186,
-    "release_run_id": 51915284763,
-    "postcheck_run_id": 51915482175,
-    "final_qc_artifact_id": 17899361841
+    "queue_precheck_run_id": 52073687419,
+    "preview_run_id": 52074315062,
+    "final_qc_run_id": 52074315062,
+    "release_run_id": 52075025800,
+    "postcheck_run_id": 52075211551,
+    "final_qc_artifact_id": 17961439275
   },
   "episode_064_holiday_exception": {
     "status": "scheduled_exactly_once",
@@ -95,5 +95,16 @@
     "five_new_backgrounds": true,
     "riddle_pause_solution_cliffhanger_omitted_as_authorized": true,
     "sulafat_free_tier": true
+  },
+  "episode_072_standard": {
+    "status": "scheduled_exactly_once",
+    "duration_seconds": 135.208333,
+    "seven_unique_new_scenes": true,
+    "measured_pause_seconds": 7.000708,
+    "safe_zone": "x=60..540",
+    "sulafat_free_tier": true,
+    "actual_mp4_visual_spotcheck": true,
+    "video_sha256": "2822c77705b70fc2828f88e10e43544b1ed595289bb218627e0e6e34f08e0f46",
+    "render_commit": "78fff091a3a75c9d597ca2412bbad82c00e5f002"
   }
 }
