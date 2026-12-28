@@ -1,0 +1,76 @@
+{
+  "series": "Jori & Flimm",
+  "season": "Neustart",
+  "episode_number": 73,
+  "series_version": "relaunch-v2",
+  "title": "Die Spur mit dem Frostrand",
+  "hook": "Der dritte Fußabdruck knisterte. Kleine Frostkörnchen kullerten über den Boden. Jori zeigte auf die geschlossene Kristalltür. Die drei goldenen Spuren führten genau bis zu ihrer Schwelle.",
+  "story": "Flimm leuchtete auf die drei Spuren. Links lag nur ein goldener Umriss oben auf dem Frost. In der Mitte war eine Mulde mit einem Rand aus hochgeschobenem Frost. Rechts spiegelte sich ein goldener Fuß, doch die Eisfläche war ganz glatt.",
+  "question": "Welche Spur hat den Frost wirklich eingedrückt?",
+  "answer": "B, die Spur in der Mitte!",
+  "after": "B, die Spur in der Mitte! Wo ein Fuß einsinkt, schiebt er Frost an den Rand. Flimm drückte vorsichtig seine Pfote in die Mulde. Da lief ein goldener Lichtfaden zur Tür. Die Kristalltür schwang nach innen. Der Sternenvogel flog voraus. Dahinter lag ein Wintergarten aus Glas. Zwischen den weißen Farnen glitzerten frische Frostkörnchen. Jori folgte den Körnchen bis zu einer niedrigen Steinbank. Darauf lag ein gläserner Samen, kaum größer als eine Eichel. Flimm hielt ganz still, damit Jori genauer hinsehen konnte.",
+  "cliff": "Auf einmal sprang der Samen in zwei Hälften. Dazwischen entfaltete sich ein winziges blaues Blatt. An seiner Spitze hing ein heller Tropfen. Dann rollte der Tropfen am Blatt nach oben. Was zog ihn hinauf?",
+  "narration": "Der dritte Fußabdruck knisterte. Kleine Frostkörnchen kullerten über den Boden. Jori zeigte auf die geschlossene Kristalltür. Die drei goldenen Spuren führten genau bis zu ihrer Schwelle. [[SEGMENT]] Flimm leuchtete auf die drei Spuren. Links lag nur ein goldener Umriss oben auf dem Frost. In der Mitte war eine Mulde mit einem Rand aus hochgeschobenem Frost. Rechts spiegelte sich ein goldener Fuß, doch die Eisfläche war ganz glatt. [[SEGMENT]] Welche Spur hat den Frost wirklich eingedrückt? A, der Umriss links. B, die Mulde mit Frostrand in der Mitte. Oder C, das Spiegelbild rechts? [[PAUSE:7]] B, die Spur in der Mitte! Wo ein Fuß einsinkt, schiebt er Frost an den Rand. Flimm drückte vorsichtig seine Pfote in die Mulde. Da lief ein goldener Lichtfaden zur Tür. [[SEGMENT]] Die Kristalltür schwang nach innen. Der Sternenvogel flog voraus. Dahinter lag ein Wintergarten aus Glas. Zwischen den weißen Farnen glitzerten frische Frostkörnchen. [[SEGMENT]] Jori folgte den Körnchen bis zu einer niedrigen Steinbank. Darauf lag ein gläserner Samen, kaum größer als eine Eichel. Flimm hielt ganz still, damit Jori genauer hinsehen konnte. [[SEGMENT]] Auf einmal sprang der Samen in zwei Hälften. Dazwischen entfaltete sich ein winziges blaues Blatt. An seiner Spitze hing ein heller Tropfen. Dann rollte der Tropfen am Blatt nach oben. Was zog ihn hinauf?",
+  "narration_tts": "Der dritte Fußabdruck knisterte. Kleine Frostkörnchen kullerten über den Boden. Jori zeigte auf die geschlossene Kristalltür. Die drei goldenen Spuren führten genau bis zu ihrer Schwelle. [[SEGMENT]] Flimm leuchtete auf die drei Spuren. Links lag nur ein goldener Umriss oben auf dem Frost. In der Mitte war eine Mulde mit einem Rand aus hochgeschobenem Frost. Rechts spiegelte sich ein goldener Fuß, doch die Eisfläche war ganz glatt. [[SEGMENT]] Welche Spur hat den Frost wirklich eingedrückt? A, der Umriss links. B, die Mulde mit Frostrand in der Mitte. Oder C, das Spiegelbild rechts? [[PAUSE:7]] B, die Spur in der Mitte! Wo ein Fuß einsinkt, schiebt er Frost an den Rand. Flimm drückte vorsichtig seine Pfote in die Mulde. Da lief ein goldener Lichtfaden zur Tür. [[SEGMENT]] Die Kristalltür schwang nach innen. Der Sternenvogel flog voraus. Dahinter lag ein Wintergarten aus Glas. Zwischen den weißen Farnen glitzerten frische Frostkörnchen. [[SEGMENT]] Jori folgte den Körnchen bis zu einer niedrigen Steinbank. Darauf lag ein gläserner Samen, kaum größer als eine Eichel. Flimm hielt ganz still, damit Jori genauer hinsehen konnte. [[SEGMENT]] Auf einmal sprang der Samen in zwei Hälften. Dazwischen entfaltete sich ein winziges blaues Blatt. An seiner Spitze hing ein heller Tropfen. Dann rollte der Tropfen am Blatt nach oben. Was zog ihn hinauf?",
+  "previous_cliffhanger": "Da erschien im Frost ein goldener Fußabdruck. Gleich daneben tauchte ein zweiter auf, dann ein dritter. Die Abdrücke führten zur geschlossenen Tür. Aber niemand war zu sehen. Wer ging dort vor ihnen?",
+  "previous_regular_episode": 72,
+  "continuity": "Beginnt an der geschlossenen türkisfarbenen Kristalltür bei den drei soeben erschienenen goldenen Fußabdrücken. Jori beobachtet und Flimm beleuchtet und ertastet die echte Spur. Die Tür öffnet einen neuen Wintergarten.",
+  "riddle": {
+    "type": "distinguish_physical_footprint_from_images",
+    "question": "Welche Spur hat den Frost wirklich eingedrückt?",
+    "answer": "B, die Spur in der Mitte!",
+    "evidence_in_story": "Nur B zeigt eine eingedrückte Mulde und hochgeschobenen Frost. A ist oben aufgemalt; C ist ein Spiegelbild auf ganz glattem Eis.",
+    "pause_seconds": 7
+  },
+  "clues": [
+    "Links: flacher Umriss",
+    "Mitte: Mulde mit Frostrand",
+    "Rechts: Spiegelbild auf glattem Eis"
+  ],
+  "correct": 1,
+  "clue_mode": "visual_three_choices",
+  "voice": {
+    "provider": "Gemini TTS 3.8",
+    "model": "gemini-3.8-flash-lite-tts",
+    "speaker_id": "Sulafat"
+  },
+  "status": "draft_for_preview_qc",
+  "tts_status": "free_tier_sulafat_required",
+  "visuals": [
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-073-v1/scene-01.jpg",
+      "scene": 1,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-073-v1/scene-02.jpg",
+      "scene": 2,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-073-v1/scene-03.jpg",
+      "scene": 3,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-073-v1/scene-04.jpg",
+      "scene": 4,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-073-v1/scene-05.jpg",
+      "scene": 5,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-073-v1/scene-06.jpg",
+      "scene": 6,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-073-v1/scene-07.jpg",
+      "scene": 7,
+      "generated": true
+    }
+  ]
+}
