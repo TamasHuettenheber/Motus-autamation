@@ -1,28 +1,28 @@
 {
   "series": "Jori & Flimm",
   "branch": "feature/jori-flimm-neustart-folge001",
-  "updated_at": "2026-12-27T08:29:13.015+01:00",
-  "latest_fully_qc_episode": 72,
-  "latest_scheduled_episode": 72,
-  "next_episode_number": 73,
-  "latest_title": "Die Laterne auf Rädern",
-  "next_continuity_anchor": "Folge 073 schließt ohne Zeitsprung an Folge 072 an: Vor der geschlossenen Tür aus türkisfarbenem Kristall erscheinen nacheinander drei goldene Fußabdrücke im Frost. Jori und Flimm sehen niemanden; der Sternenvogel hält in der Luft inne.",
-  "video_path": "published/jori-flimm-2027-01-01-e072-v1.mp4",
+  "updated_at": "2026-12-28T08:25:03.878+01:00",
+  "latest_fully_qc_episode": 73,
+  "latest_scheduled_episode": 73,
+  "next_episode_number": 74,
+  "latest_title": "Die Spur mit dem Frostrand",
+  "next_continuity_anchor": "Folge 074 beginnt in demselben frostigen Wintergarten vor der Steinbank: Der gläserne Samen ist offen, und Jori und Flimm sehen, wie ein heller Tropfen am winzigen blauen Blatt nach oben rollt. Der Sternenvogel schwebt bei ihnen.",
+  "video_path": "published/jori-flimm-2027-01-02-e073-v1.mp4",
   "buffer": {
-    "post_id": "6b30be23eecc05c0d3dbecb9",
+    "post_id": "6b320eb3566862e1b5af91b1",
     "status": "scheduled",
     "channel": "@jori.flimm",
     "channel_id": "6ad948ea778b240e2f839607",
-    "due_at": "2027-01-01T13:00:00.000Z",
-    "local_time": "2027-01-01T14:00:00+01:00"
+    "due_at": "2027-01-02T13:00:00.000Z",
+    "local_time": "2027-01-02T14:00:00+01:00"
   },
   "evidence": {
-    "queue_precheck_run_id": 52073687419,
-    "preview_run_id": 52074315062,
-    "final_qc_run_id": 52074315062,
-    "release_run_id": 52075025800,
-    "postcheck_run_id": 52075211551,
-    "final_qc_artifact_id": 17961439275
+    "queue_precheck_run_id": 52245293338,
+    "preview_run_id": 52246358706,
+    "final_qc_run_id": 52246358706,
+    "release_run_id": 52247311798,
+    "postcheck_run_id": 52247560585,
+    "final_qc_artifact_id": 18030073504
   },
   "episode_064_holiday_exception": {
     "status": "scheduled_exactly_once",
@@ -106,5 +106,16 @@
     "actual_mp4_visual_spotcheck": true,
     "video_sha256": "2822c77705b70fc2828f88e10e43544b1ed595289bb218627e0e6e34f08e0f46",
     "render_commit": "78fff091a3a75c9d597ca2412bbad82c00e5f002"
+  },
+  "episode_073_standard": {
+    "status": "scheduled_exactly_once",
+    "duration_seconds": 121.88,
+    "seven_unique_new_scenes": true,
+    "measured_pause_seconds": 7.000167,
+    "safe_zone": "x=60..540",
+    "sulafat_free_tier": true,
+    "actual_mp4_visual_spotcheck": true,
+    "video_sha256": "7e56163fb86cbf509e64d8ca1f943a479942e8c3748fd451be97e01f04044e9d",
+    "render_commit": "213a5b2e6f0c3939f6dfc75439a93e7d62673871"
   }
 }
