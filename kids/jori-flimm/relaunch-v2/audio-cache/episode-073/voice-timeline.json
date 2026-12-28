@@ -1,0 +1,63 @@
+{
+  "items": [
+    {
+      "kind": "speech",
+      "text": "Der dritte Fußabdruck knisterte. Kleine Frostkörnchen kullerten über den Boden. Jori zeigte auf die geschlossene Kristalltür. Die drei goldenen Spuren führten genau bis zu ihrer Schwelle.",
+      "start": 0.0,
+      "end": 16.76,
+      "duration": 16.76
+    },
+    {
+      "kind": "speech",
+      "text": "Flimm leuchtete auf die drei Spuren. Links lag nur ein goldener Umriss oben auf dem Frost. In der Mitte war eine Mulde mit einem Rand aus hochgeschobenem Frost. Rechts spiegelte sich ein goldener Fuß, doch die Eisfläche war ganz glatt.",
+      "start": 16.76,
+      "end": 36.85,
+      "duration": 20.09
+    },
+    {
+      "kind": "speech",
+      "text": "Welche Spur hat den Frost wirklich eingedrückt? A, der Umriss links. B, die Mulde mit Frostrand in der Mitte. Oder C, das Spiegelbild rechts?",
+      "start": 36.85,
+      "end": 51.48,
+      "duration": 14.63
+    },
+    {
+      "kind": "pause",
+      "text": "",
+      "start": 51.48,
+      "end": 58.48,
+      "duration": 7.0
+    },
+    {
+      "kind": "speech",
+      "text": "B, die Spur in der Mitte! Wo ein Fuß einsinkt, schiebt er Frost an den Rand. Flimm drückte vorsichtig seine Pfote in die Mulde. Da lief ein goldener Lichtfaden zur Tür.",
+      "start": 58.48,
+      "end": 73.58,
+      "duration": 15.1
+    },
+    {
+      "kind": "speech",
+      "text": "Die Kristalltür schwang nach innen. Der Sternenvogel flog voraus. Dahinter lag ein Wintergarten aus Glas. Zwischen den weißen Farnen glitzerten frische Frostkörnchen.",
+      "start": 73.58,
+      "end": 88.07,
+      "duration": 14.49
+    },
+    {
+      "kind": "speech",
+      "text": "Jori folgte den Körnchen bis zu einer niedrigen Steinbank. Darauf lag ein gläserner Samen, kaum größer als eine Eichel. Flimm hielt ganz still, damit Jori genauer hinsehen konnte.",
+      "start": 88.07,
+      "end": 103.78,
+      "duration": 15.71
+    },
+    {
+      "kind": "speech",
+      "text": "Auf einmal sprang der Samen in zwei Hälften. Dazwischen entfaltete sich ein winziges blaues Blatt. An seiner Spitze hing ein heller Tropfen. Dann rollte der Tropfen am Blatt nach oben. Was zog ihn hinauf?",
+      "start": 103.78,
+      "end": 121.48,
+      "duration": 17.7
+    }
+  ],
+  "duration": 121.48,
+  "provider": "Gemini TTS 3.8",
+  "speaker_id": "Sulafat"
+}
