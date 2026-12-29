@@ -1,0 +1,76 @@
+{
+  "series": "Jori & Flimm",
+  "season": "Neustart",
+  "episode_number": 74,
+  "series_version": "relaunch-v2",
+  "title": "Der Tropfen, der sich teilte",
+  "hook": "Der Tropfen kletterte noch ein Stück. Jori hielt den Atem an. Unter der blauen Blatthaut schimmerte eine hauchdünne Ader. Sie zog Wasser nach oben wie ein winziger Trinkhalm.",
+  "story": "Flimm fand neben dem Samen einen flachen Stein. Oben war eine Mulde mit drei Rinnen. Unten warteten zwei trockene Blattschalen. Jori hielt das blaue Blatt über die Mulde. Ein Tropfen für beide Schalen. Ob das ging?",
+  "question": "Welche Rinne bringt Wasser in beide Schalen?",
+  "answer": "B, die Rinne mit der Gabel!",
+  "after": "B, die Rinne mit der Gabel! Flimm öffnete den mittleren Schieber. Jori ließ den Tropfen fallen. An der Gabel teilte er sich. In jeder Schale blitzte ein halber Tropfen. Aus den beiden Schalen wuchsen zwei helle Farne. Ihre Wedel klappten zur Seite wie Vorhänge. Dahinter lag ein kleiner Brunnen aus Glas. Der Sternenvogel flog hinüber, und Jori folgte ihm. Im Brunnen schaukelte ein goldenes Papierboot. Jori beugte sich über den Rand. An der Spitze des Boots war ein silberner Faden festgebunden. Flimm zeigte auf das andere Ende.",
+  "cliff": "Plötzlich spannte sich der Faden. Das Boot ruckte vorwärts. Der Faden verschwand in einem dunklen Loch knapp unter Wasser. Jori streckte die Hand aus. Doch das Boot wurde schon wieder gezogen. Was zog es dort hinein?",
+  "narration": "Der Tropfen kletterte noch ein Stück. Jori hielt den Atem an. Unter der blauen Blatthaut schimmerte eine hauchdünne Ader. Sie zog Wasser nach oben wie ein winziger Trinkhalm. [[SEGMENT]] Flimm fand neben dem Samen einen flachen Stein. Oben war eine Mulde mit drei Rinnen. Unten warteten zwei trockene Blattschalen. Jori hielt das blaue Blatt über die Mulde. Ein Tropfen für beide Schalen. Ob das ging? [[SEGMENT]] Die linke Rinne bog nach links. Die mittlere wurde zu zwei Wegen. Die rechte führte außen vorbei. Welche Rinne bringt Wasser in beide Schalen? A, die linke? B, die mittlere? Oder C, die rechte? [[PAUSE:7]] B, die Rinne mit der Gabel! Flimm öffnete den mittleren Schieber. Jori ließ den Tropfen fallen. An der Gabel teilte er sich. In jeder Schale blitzte ein halber Tropfen. [[SEGMENT]] Aus den beiden Schalen wuchsen zwei helle Farne. Ihre Wedel klappten zur Seite wie Vorhänge. Dahinter lag ein kleiner Brunnen aus Glas. Der Sternenvogel flog hinüber, und Jori folgte ihm. [[SEGMENT]] Im Brunnen schaukelte ein goldenes Papierboot. Jori beugte sich über den Rand. An der Spitze des Boots war ein silberner Faden festgebunden. Flimm zeigte auf das andere Ende. [[SEGMENT]] Plötzlich spannte sich der Faden. Das Boot ruckte vorwärts. Der Faden verschwand in einem dunklen Loch knapp unter Wasser. Jori streckte die Hand aus. Doch das Boot wurde schon wieder gezogen. Was zog es dort hinein?",
+  "narration_tts": "Der Tropfen kletterte noch ein Stück. Jori hielt den Atem an. Unter der blauen Blatthaut schimmerte eine hauchdünne Ader. Sie zog Wasser nach oben wie ein winziger Trinkhalm. [[SEGMENT]] Flimm fand neben dem Samen einen flachen Stein. Oben war eine Mulde mit drei Rinnen. Unten warteten zwei trockene Blattschalen. Jori hielt das blaue Blatt über die Mulde. Ein Tropfen für beide Schalen. Ob das ging? [[SEGMENT]] Die linke Rinne bog nach links. Die mittlere wurde zu zwei Wegen. Die rechte führte außen vorbei. Welche Rinne bringt Wasser in beide Schalen? A, die linke? B, die mittlere? Oder C, die rechte? [[PAUSE:7]] B, die Rinne mit der Gabel! Flimm öffnete den mittleren Schieber. Jori ließ den Tropfen fallen. An der Gabel teilte er sich. In jeder Schale blitzte ein halber Tropfen. [[SEGMENT]] Aus den beiden Schalen wuchsen zwei helle Farne. Ihre Wedel klappten zur Seite wie Vorhänge. Dahinter lag ein kleiner Brunnen aus Glas. Der Sternenvogel flog hinüber, und Jori folgte ihm. [[SEGMENT]] Im Brunnen schaukelte ein goldenes Papierboot. Jori beugte sich über den Rand. An der Spitze des Boots war ein silberner Faden festgebunden. Flimm zeigte auf das andere Ende. [[SEGMENT]] Plötzlich spannte sich der Faden. Das Boot ruckte vorwärts. Der Faden verschwand in einem dunklen Loch knapp unter Wasser. Jori streckte die Hand aus. Doch das Boot wurde schon wieder gezogen. Was zog es dort hinein?",
+  "previous_cliffhanger": "Auf einmal sprang der Samen in zwei Hälften. Dazwischen entfaltete sich ein winziges blaues Blatt. An seiner Spitze hing ein heller Tropfen. Dann rollte der Tropfen am Blatt nach oben. Was zog ihn hinauf?",
+  "previous_regular_episode": 73,
+  "continuity": "Schließt unmittelbar am Tropfen auf dem winzigen blauen Blatt des geöffneten Glassamens an. Jori entdeckt die Blattader und lenkt den Tropfen in die Mulde; Flimm findet den Rinnenstein und bedient den Schieber.",
+  "riddle": {
+    "type": "trace_branched_route_to_two_targets",
+    "question": "Welche Rinne bringt Wasser in beide Schalen?",
+    "answer": "B, die Rinne mit der Gabel!",
+    "evidence_in_story": "Nur die mittlere Rinne gabelt sich und hat einen Weg zu jeder Blattschale. A läuft nur zur linken Schale; C läuft außen an beiden vorbei.",
+    "pause_seconds": 7
+  },
+  "clues": [
+    "A: biegt links ab",
+    "B: zwei Äste nach links und rechts",
+    "C: führt außen vorbei"
+  ],
+  "correct": 1,
+  "clue_mode": "visual_three_choices",
+  "voice": {
+    "provider": "Gemini TTS 3.8",
+    "model": "gemini-3.8-flash-lite-tts",
+    "speaker_id": "Sulafat"
+  },
+  "status": "draft_for_preview_qc",
+  "tts_status": "free_tier_sulafat_required",
+  "visuals": [
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-074-v1/scene-01.jpg",
+      "scene": 1,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-074-v1/scene-02.jpg",
+      "scene": 2,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-074-v1/scene-03.jpg",
+      "scene": 3,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-074-v1/scene-04.jpg",
+      "scene": 4,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-074-v1/scene-05.jpg",
+      "scene": 5,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-074-v1/scene-06.jpg",
+      "scene": 6,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-074-v1/scene-07.jpg",
+      "scene": 7,
+      "generated": true
+    }
+  ]
+}
