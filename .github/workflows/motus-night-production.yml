@@ -471,6 +471,22 @@ jobs:
               )) if valid else None
               if result is None:
                   raise SystemExit("EDITORIAL_FALLBACK_LENGTH_INVALID "+t+" "+card["motif"])
+              # Prefer a less recently used closing phrase when the fallback body still fits.
+              # Keep the original CTA type, content and length; no additional generation.
+              def cta_age(candidate):
+                  return min((age for previous,age in zip(past_editorial_texts,past_editorial_ages)
+                              if previous.strip().casefold().endswith(candidate.casefold())),default=15)
+              if cta_age(cta)<=7:
+                  body=result[:-(len(cta)+1)]
+                  alternatives=[candidate for candidate in cta_options[cta_type]
+                                if cta_age(candidate)>cta_age(cta)
+                                and low<=word_count(body+" "+candidate)<=high
+                                and not duplicate_against(tokens(body+" "+candidate),old_tokens,7,0.43)
+                                and not duplicate_against(tokens(body+" "+candidate),current_day_tokens,6,0.32)]
+                  if alternatives:
+                      best=max(alternatives,key=cta_age)
+                      result=body+" "+best
+                      print("EDITORIAL_CTA_HISTORY_ROTATED",target,t,"type",cta_type,"old_age",cta_age(cta),"new_age",cta_age(best))
               return result
           previous_texts=[]
           try:
