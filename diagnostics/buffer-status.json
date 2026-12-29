@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-28T16:19:37.957949+00:00",
+  "checked_at_utc": "2026-12-29T00:58:18.868540+00:00",
   "organization": {
     "id": "6ab500dfc949088b0ba1e58f",
     "name": "My organization"
@@ -10,6 +10,21 @@
     "service": "tiktok"
   },
   "posts": [
+    {
+      "id": "6b3305457cf40506c86405d3",
+      "text": "Ein Freund erzählt begeistert von einem Erfolg und du spürst einen Stich Neid. Gratuliere ehrlich und frage, wie er dorthin gekommen ist. Freude und eigener Ehrgeiz schließen sich nicht aus. Was hat dir in so einem Moment geholfen? Kommentiere deine Erfahrung.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Home (CC BY 4.0)",
+      "status": "scheduled",
+      "dueAt": "2026-12-30T17:30:00.000Z",
+      "sentAt": null,
+      "externalLink": null,
+      "channelId": "6ab5124fea19ca0bded4aa0b",
+      "assets": [
+        {
+          "mimeType": "video/mp4",
+          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-30-1830.mp4"
+        }
+      ]
+    },
     {
       "id": "6b31a8cbda623337d25c6ca6",
       "text": "Du hast am späten Abend noch freie Zeit und willst sie sofort effizient und sinnvoll nutzen. Lass diesen Leistungsdruck los und wähle bewusst eine Tätigkeit, die dir einfach nur reine Freude bereitet. Sie muss heute keinen messbaren Nutzen erfüllen. Schreib es in die Kommentare.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Nevermore (CC BY 4.0)",
@@ -73,30 +88,30 @@
     {
       "id": "6b3044f4eecc05c0d3b4ec30",
       "text": "Beim Abendessen beantwortest du im Kopf noch immer die Fragen aus der Arbeit. Notiere einen Wiedereinstiegspunkt für morgen und wähle etwas, das dich jetzt auf andere Gedanken bringt. Ein bewusst gewählter Übergang hilft dir, den Feierabend wahrzunehmen, statt unbemerkt im Arbeitsmodus zu bleiben. Vielleicht hilft dir dabei ein kurzer Spaziergang, ein Stück Musik oder ein Gespräch über etwas völlig anderes. Folge MOTUS, wenn du bewusste Entscheidungen im Alltag stärken willst.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Hidden Tears (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-28T21:00:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-28T21:04:38.610Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7724463594473000231",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-28-2200.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b3044f4eecc05c0d3b4ec30_video.mp4"
         }
       ]
     },
     {
       "id": "6b3044e3eecc05c0d3b4e696",
       "text": "Ein Freund erzählt begeistert von einem Hobby, das du bisher überhaupt nicht verstehst. Frag nach einem Beispiel, das ihn daran fasziniert, statt das Gespräch höflich abzuwürgen. Aufrichtiges Interesse schafft Nähe. Teile diesen Impuls mit jemandem, der diese Situation gut kennt.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Deserve to be Loved (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-28T17:30:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-28T17:33:33.148Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7724409164620991783",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-28-1830.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b3044e3eecc05c0d3b4e696_video.mp4"
         }
       ]
     },
@@ -742,21 +757,6 @@
         {
           "mimeType": "video/mp4",
           "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b22437b2a113b8d9fccd0d2_video.mp4"
-        }
-      ]
-    },
-    {
-      "id": "6b22438074f9ee3c522a097f",
-      "text": "Eine Einladung freut dich, doch du brauchst heute auch Zeit für dich. Antworte freundlich und klar. Nähe muss nicht bedeuten, jederzeit verfügbar zu sein. Eine freundliche Grenze schützt Zeit und Vertrauen zugleich. Wer die eigenen Möglichkeiten ehrlich ausspricht, verspricht weniger, hält dafür aber mehr ein. Du darfst freundlich bleiben und trotzdem deutlich sagen, was du leisten kannst und was nicht. Speichere den Impuls, falls du ihn später brauchst. #motus #beziehungen #selbstrespekt #alltagspsychologie #selbstentwicklung Musik: Tanner Helland – Faith (CC BY 4.0)",
-      "status": "sent",
-      "dueAt": "2026-12-17T17:30:00.000Z",
-      "sentAt": "2026-12-17T17:34:19.303Z",
-      "externalLink": "https://www.tiktok.com/@motus614/video/7720327189731790119?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-      "channelId": "6ab5124fea19ca0bded4aa0b",
-      "assets": [
-        {
-          "mimeType": "video/mp4",
-          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b22438074f9ee3c522a097f_video.mp4"
         }
       ]
     }
