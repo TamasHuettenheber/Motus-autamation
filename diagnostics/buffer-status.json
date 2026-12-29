@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-29T17:07:24.458030+00:00",
+  "checked_at_utc": "2026-12-29T23:26:19.186378+00:00",
   "organization": {
     "id": "6ab500dfc949088b0ba1e58f",
     "name": "My organization"
@@ -10,6 +10,66 @@
     "service": "tiktok"
   },
   "posts": [
+    {
+      "id": "6b34313283506ddaddf4ae60",
+      "text": "Die Worte aus dem heutigen Streit hallen in deinem Kopf nach und du willst unbedingt sofort eine endgültige Lösung finden. Erlaube dir stattdessen, die Frage heute Abend einfach offen zu lassen. Manche Erkenntnisse brauchen etwas mentalen Abstand. Teile diesen Gedanken mit jemandem.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Lost Islands (CC BY 4.0)",
+      "status": "scheduled",
+      "dueAt": "2026-12-31T21:00:00.000Z",
+      "sentAt": null,
+      "externalLink": null,
+      "channelId": "6ab5124fea19ca0bded4aa0b",
+      "assets": [
+        {
+          "mimeType": "video/mp4",
+          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-31-2200.mp4"
+        }
+      ]
+    },
+    {
+      "id": "6b343154929979eff778676e",
+      "text": "Ein Mensch in deiner Nähe redet sich selbst ständig klein. Nenne eine konkrete Stärke, die du beobachtet hast. Ehrliche Ermutigung ist mehr als pauschaler Trost. Beschreibe lieber das beobachtete Verhalten als eine allgemeine Eigenschaft, damit dein Gegenüber das Beispiel nachvollziehen kann. Lass dem Menschen Zeit, deine Beobachtung anzunehmen, ohne ihn zu einer sofortigen positiven Selbsteinschätzung zu drängen. Ein konkretes Beispiel macht Mut. Speichere dir diesen Gedanken für einen schwierigen Tag.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Remember (CC BY 4.0)",
+      "status": "scheduled",
+      "dueAt": "2026-12-31T17:30:00.000Z",
+      "sentAt": null,
+      "externalLink": null,
+      "channelId": "6ab5124fea19ca0bded4aa0b",
+      "assets": [
+        {
+          "mimeType": "video/mp4",
+          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-31-1830.mp4"
+        }
+      ]
+    },
+    {
+      "id": "6b3431168c7ad6599ffa32d4",
+      "text": "Ein Kunde beschwert sich laut über eine verspätete Lieferung und dein erster Impuls ist eine schnelle Ausrede. Stoppe diesen Reflex. Wiederhole stattdessen sachlich sein Anliegen und erkläre direkt den nächsten Lösungsschritt. Kommentiere kurz: Welcher Schritt hilft dir bei Kritik am meisten?\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Familiar Roads (CC BY 4.0)",
+      "status": "scheduled",
+      "dueAt": "2026-12-31T11:00:00.000Z",
+      "sentAt": null,
+      "externalLink": null,
+      "channelId": "6ab5124fea19ca0bded4aa0b",
+      "assets": [
+        {
+          "mimeType": "video/mp4",
+          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-31-1200.mp4"
+        }
+      ]
+    },
+    {
+      "id": "6b34313e2a68e87cc68d0e95",
+      "text": "Jemand lobt deine Arbeit und du redest deinen Beitrag sofort klein. Sag einfach Danke. Du darfst deine Leistung anerkennen, ohne überheblich zu sein. Viele Menschen übernehmen im Alltag unauffällige Aufgaben, ohne dass ihre Mühe im Ergebnis sichtbar wird. Achte darauf, auch unscheinbare Tätigkeiten wahrzunehmen, und gib einem Menschen eine Rückmeldung, der sonst selten im Mittelpunkt steht. Ehrliche Würdigung stärkt das Miteinander. Folge MOTUS für neue Impulse zu Selbstvertrauen und Klarheit.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Now or Never (CC BY 4.0)",
+      "status": "scheduled",
+      "dueAt": "2026-12-31T06:00:00.000Z",
+      "sentAt": null,
+      "externalLink": null,
+      "channelId": "6ab5124fea19ca0bded4aa0b",
+      "assets": [
+        {
+          "mimeType": "video/mp4",
+          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-31-0700.mp4"
+        }
+      ]
+    },
     {
       "id": "6b3305e06e771785420219c4",
       "text": "Du liegst im Bett und siehst vor allem die Aufgaben, die heute mal wieder liegen geblieben sind. Drehe diesen Spieß jetzt bewusst um. Benenne laut und deutlich eine konkrete Sache, für die du heute Verantwortung übernommen und die du gut gelöst hast. Ein erfolgreicher Tag muss nicht perfekt sein, sondern dich einfach nur ein kleines Stück weitergebracht haben. Speichere diesen Gedanken ab, um morgen gnädiger mit dir selbst zu sein.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – The Journey (Kroc's Theme) (CC BY 4.0)",
@@ -73,30 +133,30 @@
     {
       "id": "6b31a8cbda623337d25c6ca6",
       "text": "Du hast am späten Abend noch freie Zeit und willst sie sofort effizient und sinnvoll nutzen. Lass diesen Leistungsdruck los und wähle bewusst eine Tätigkeit, die dir einfach nur reine Freude bereitet. Sie muss heute keinen messbaren Nutzen erfüllen. Schreib es in die Kommentare.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Nevermore (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-29T21:00:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-29T21:04:54.636Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7724834725654727969",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-29-2200.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b31a8cbda623337d25c6ca6_video.mp4"
         }
       ]
     },
     {
       "id": "6b31a8e07b4f623d92acc3d9",
       "text": "Jemand hat im Hintergrund enorm viel geleistet und dafür bisher kaum verdiente Anerkennung bekommen. Warte nicht auf offizielle Lobeshymnen, sondern geh direkt auf die Person zu und benenne ganz konkret, welcher Beitrag dir heute besonders geholfen hat. Ein ehrlicher, spezifischer Dank macht unsichtbare Arbeit endlich sichtbar, stärkt das gegenseitige Vertrauen im Team nachhaltig und schafft eine wertschätzende Atmosphäre, von der alle Beteiligten langfristig profitieren. Folge uns für tägliche Impulse zu starker Haltung.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – A Memory Away (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-29T17:30:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-29T17:33:52.092Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7724780368758459681",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-29-1830.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b31a8e07b4f623d92acc3d9_video.mp4"
         }
       ]
     },
@@ -697,66 +757,6 @@
         {
           "mimeType": "video/mp4",
           "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b2464b9c0c7ba1de15d4ab5_video.mp4"
-        }
-      ]
-    },
-    {
-      "id": "6b2464cffe56bf747ccf353a",
-      "text": "Viele Ideen liegen auf dem Tisch, aber niemand übernimmt die Umsetzung. Entscheidet nach Wirkung und Aufwand und benennt eine verantwortliche Person. Ideen brauchen Handlung. Klare Kriterien machen Ideen überprüfbar. Schick den Gedanken jemandem, mit dem du darüber sprechen möchtest. #motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset Musik: Tanner Helland – Syntheticity (CC BY 4.0)",
-      "status": "sent",
-      "dueAt": "2026-12-19T11:00:00.000Z",
-      "sentAt": "2026-12-19T11:03:32.603Z",
-      "externalLink": "https://www.tiktok.com/@motus614/video/7720968890586565921?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-      "channelId": "6ab5124fea19ca0bded4aa0b",
-      "assets": [
-        {
-          "mimeType": "video/mp4",
-          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b2464cffe56bf747ccf353a_video.mp4"
-        }
-      ]
-    },
-    {
-      "id": "6b2465511944729d88906b1f",
-      "text": "Du stellst fest, dass dein bisheriger Weg nicht mehr zu deinem Leben passt und der alte Plan dich nur noch ausbremst. Es ist völlig normal, dass sich Bedürfnisse ändern. Erkläre dir heute ganz bewusst, was du in den letzten Monaten dazugelernt hast und warum deine Prioritäten heute woanders liegen. Eine kluge Kurskorrektur ist niemals ein Scheitern, sondern ein Zeichen echter Weiterentwicklung. Speichere diesen Beitrag, um dich bei deinem nächsten Richtungswechsel daran zu erinnern. #motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset Musik: Tanner Helland – Wild Waters (CC BY 4.0)",
-      "status": "sent",
-      "dueAt": "2026-12-19T06:00:00.000Z",
-      "sentAt": "2026-12-19T06:02:56.710Z",
-      "externalLink": "https://www.tiktok.com/@motus614/video/7720890995679808801?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-      "channelId": "6ab5124fea19ca0bded4aa0b",
-      "assets": [
-        {
-          "mimeType": "video/mp4",
-          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b2465511944729d88906b1f_video.mp4"
-        }
-      ]
-    },
-    {
-      "id": "6b233072b6be098f5944c0a8",
-      "text": "Du hattest dich auf etwas gefreut, doch der Abend ist anders gelaufen als erhofft. Benenne ehrlich, was dich enttäuscht, ohne sofort nach einem positiven Aspekt zu suchen. Es ist möglich, eine Enttäuschung ernst zu nehmen, ohne den ganzen Tag deshalb schlecht zu bewerten. Wenn du ein Gefühl nicht sofort wegargumentierst, kannst du besser verstehen, was dir wirklich wichtig war. Folge MOTUS, wenn du bewusste Entscheidungen im Alltag stärken willst. #motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset Musik: Tanner Helland – Hidden Tears (CC BY 4.0)",
-      "status": "sent",
-      "dueAt": "2026-12-18T21:00:00.000Z",
-      "sentAt": "2026-12-18T21:03:33.348Z",
-      "externalLink": "https://www.tiktok.com/@motus614/video/7720752432220736807?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-      "channelId": "6ab5124fea19ca0bded4aa0b",
-      "assets": [
-        {
-          "mimeType": "video/mp4",
-          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b233072b6be098f5944c0a8_video.mp4"
-        }
-      ]
-    },
-    {
-      "id": "6b232f4e9d055cc19db0b1fc",
-      "text": "Bei einem Treffen merkst du, dass du mehr von dir erzählst als zuhörst. Stell eine offene Frage und lass deinem Gegenüber Zeit. Aufmerksamkeit ist ein echtes Geschenk. Zuhören ist eine bewusste Entscheidung. Teile diesen Impuls mit jemandem, der diese Situation gut kennt. #motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset Musik: Tanner Helland – Deserve to be Loved (CC BY 4.0)",
-      "status": "sent",
-      "dueAt": "2026-12-18T17:30:00.000Z",
-      "sentAt": "2026-12-18T17:34:33.809Z",
-      "externalLink": "https://www.tiktok.com/@motus614/video/7720698341293559079?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-      "channelId": "6ab5124fea19ca0bded4aa0b",
-      "assets": [
-        {
-          "mimeType": "video/mp4",
-          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b232f4e9d055cc19db0b1fc_video.mp4"
         }
       ]
     }
