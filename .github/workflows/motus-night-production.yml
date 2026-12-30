@@ -436,6 +436,12 @@ jobs:
                   "Wirklich zuhören":"Hör zu, ohne zu unterbrechen.",
                   "Morgen besser zuhören":"Plane dafür bewusst Zeit ein.",
               }.get(card["topic"],bridge)
+              # #153: accepting praise is not the act of praising somebody else.
+              if t=="07:00" and card["topic"]=="Lob annehmen":
+                  first="Wenn dir jemand Anerkennung schenkt, musst du nicht sofort erklären, warum dein Anteil angeblich gar nicht so wichtig war."
+                  second="Nimm wahr, was die Person konkret würdigt, und lass ihre Rückmeldung einen Moment stehen."
+                  bridge="Du musst Lob nicht relativieren."
+                  extended="Wenn dir ein einfaches Danke ungewohnt vorkommt, erinnere dich an die Mühe, die du selbst in diese Arbeit gesteckt hast."
               # #136: self-recognition at night is not the social act of thanking others.
               if t=="22:00" and card["topic"]=="Leistung anerkennen":
                   first="Vielleicht hast du heute eine Zusage eingehalten, ein Problem geklärt oder jemanden in einer schwierigen Situation unterstützt."
