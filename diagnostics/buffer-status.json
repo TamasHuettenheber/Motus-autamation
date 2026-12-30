@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-29T23:26:19.186378+00:00",
+  "checked_at_utc": "2026-12-30T14:04:24.948460+00:00",
   "organization": {
     "id": "6ab500dfc949088b0ba1e58f",
     "name": "My organization"
@@ -103,30 +103,30 @@
     {
       "id": "6b330812b998d6803b119e0d",
       "text": "Eine neue Kollegin fragt dich zum dritten Mal nach demselben Arbeitsschritt. Zeig ihr den genauen Ablauf und lass sie ihn anschließend am eigenen Bildschirm selbst erklären. So erkennst du sofort, welche Information noch gefehlt hat, und stärkst nachhaltig ihre Selbstständigkeit im Team. Damit verhinderst du künftige Frustration auf beiden Seiten und schaffst eine verlässliche Basis für die Zusammenarbeit. Folge diesem Kanal für tägliche Impulse zu mentaler Stärke im Job.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Crossroads (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-30T11:00:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-30T11:03:51.820Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7725050968965926183",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-30-1200.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b330812b998d6803b119e0d_video.mp4"
         }
       ]
     },
     {
       "id": "6b3305c113c76ae06209a59c",
       "text": "Deine Idee liegt seit Wochen unberührt, weil du auf Perfektion wartest. Hör auf, im stillen Kämmerlein zu feilen. Zeig einer vertrauten Person heute noch einen ersten unfertigen Entwurf. Echte Rückmeldung bringt dich weiter. Schick dieses Video an jemanden, der auch gerade ein Projekt aufschiebt.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Daybreak (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-30T06:00:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-30T06:03:30.169Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7724973311712709921",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-30-0700.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b3305c113c76ae06209a59c_video.mp4"
         }
       ]
     },
