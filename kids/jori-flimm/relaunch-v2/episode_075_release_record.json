@@ -2,8 +2,8 @@
   "episode_number": 75,
   "episode_type": "standard",
   "title": "Das Rad unter dem Brunnen",
-  "status": "READY_FOR_BUFFER",
-  "publication_state": "awaiting_buffer",
+  "status": "SCHEDULED",
+  "publication_state": "planned_not_published",
   "target_due_at": "2027-01-04T14:00:00+01:00",
   "target_channel": "@jori.flimm",
   "approved_for_buffer": true,
@@ -69,5 +69,15 @@
   "tts_model": "gemini-3.8-flash-lite-tts",
   "tts_voice": "Sulafat",
   "tts_new_requests": 7,
-  "tts_request_spacing_seconds": 22
+  "tts_request_spacing_seconds": 22,
+  "buffer_post_id": "6b34b195f825697b22a4b313",
+  "buffer_status": "scheduled",
+  "buffer_channel_id": "6ad948ea778b240e2f839607",
+  "buffer_due_at": "2027-01-04T13:00:00.000Z",
+  "buffer_local_time": "2027-01-04T14:00:00+01:00",
+  "buffer_external_link": null,
+  "buffer_release_run_id": 52702455363,
+  "scheduler_release_commit": "9c0501d520cab0aa7eb8e1fe1b8afcb285af0ff3",
+  "buffer_postcheck_run_id": 52702676167,
+  "buffer_postcheck_verified_exactly_once": true
 }

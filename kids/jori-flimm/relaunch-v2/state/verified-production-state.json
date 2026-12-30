@@ -1,28 +1,28 @@
 {
   "series": "Jori & Flimm",
   "branch": "feature/jori-flimm-neustart-folge001",
-  "updated_at": "2026-12-29T08:34:25.233+01:00",
-  "latest_fully_qc_episode": 74,
-  "latest_scheduled_episode": 74,
-  "next_episode_number": 75,
-  "latest_title": "Der Tropfen, der sich teilte",
-  "next_continuity_anchor": "Folge 075 beginnt am Glasbrunnen im Wintergarten: Ein straff gespannter Silberfaden zieht das goldene Papierboot zu einem dunklen Loch knapp unter der Wasseroberfläche. Jori streckt die Hand nach dem Boot aus; Flimm und der Sternenvogel sind bei ihr.",
-  "video_path": "published/jori-flimm-2027-01-03-e074-v1.mp4",
+  "updated_at": "2026-12-30T08:24:38.184+01:00",
+  "latest_fully_qc_episode": 75,
+  "latest_scheduled_episode": 75,
+  "next_episode_number": 76,
+  "latest_title": "Das Rad unter dem Brunnen",
+  "next_continuity_anchor": "Folge 076 beginnt vor derselben geschlossenen Tür aus bernsteinfarbenem Glas. Hinter ihr glimmt der silberne Farn, und ein zweites Klingeln antwortet Jori, während ihre kleine leere Blütenglocke still in der Hand liegt. Flimm und der Sternenvogel bleiben bei ihr.",
+  "video_path": "published/jori-flimm-2027-01-04-e075-v1.mp4",
   "buffer": {
-    "post_id": "6b336263f01cea63a0e214fe",
+    "post_id": "6b34b195f825697b22a4b313",
     "status": "scheduled",
     "channel": "@jori.flimm",
     "channel_id": "6ad948ea778b240e2f839607",
-    "due_at": "2027-01-03T13:00:00.000Z",
-    "local_time": "2027-01-03T14:00:00+01:00"
+    "due_at": "2027-01-04T13:00:00.000Z",
+    "local_time": "2027-01-04T14:00:00+01:00"
   },
   "evidence": {
-    "queue_precheck_run_id": 52471231007,
-    "preview_run_id": 52472697592,
-    "final_qc_run_id": 52472697592,
-    "release_run_id": 52473603447,
-    "postcheck_run_id": 52473881257,
-    "final_qc_artifact_id": 18124931621
+    "queue_precheck_run_id": 52700576942,
+    "preview_run_id": 52701562453,
+    "final_qc_run_id": 52701562453,
+    "release_run_id": 52702455363,
+    "postcheck_run_id": 52702676167,
+    "final_qc_artifact_id": 18220227237
   },
   "episode_064_holiday_exception": {
     "status": "scheduled_exactly_once",
@@ -128,5 +128,16 @@
     "actual_mp4_visual_spotcheck": true,
     "video_sha256": "464267b0e8940564f2caf0e8dbfd3091039ee959dc28c7a731ae6de6202f72f2",
     "render_commit": "2e249367f51e8415e3c2845596b0570bb2259911"
+  },
+  "episode_075_standard": {
+    "status": "scheduled_exactly_once",
+    "duration_seconds": 128.82,
+    "seven_unique_new_scenes": true,
+    "measured_pause_seconds": 6.994542,
+    "safe_zone": "x=60..540",
+    "sulafat_free_tier": true,
+    "actual_mp4_visual_spotcheck": true,
+    "video_sha256": "33606334fe4954138569a49f9e56cf5103a3aa376a34c7abdc8096b5f9055474",
+    "render_commit": "8691bb12d9ad4caff31c209506c8e1d8e64b68f8"
   }
 }
