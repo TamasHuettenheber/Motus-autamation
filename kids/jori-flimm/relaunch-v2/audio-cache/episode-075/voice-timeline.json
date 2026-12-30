@@ -1,0 +1,63 @@
+{
+  "items": [
+    {
+      "kind": "speech",
+      "text": "Das Papierboot ruckte noch einmal. Jori hielt es vorsichtig fest. Der Silberfaden blieb straff. Flimm zeigte auf eine Glasscheibe tief im Brunnenrand. Dahinter drehte sich etwas Goldenes.",
+      "start": 0.0,
+      "end": 16.44,
+      "duration": 16.44
+    },
+    {
+      "kind": "speech",
+      "text": "Jori beugte sich tiefer. Wasser fiel auf ein kleines Messingrad. Auf seiner Achse wickelte sich der Silberfaden auf. Neben der Scheibe leuchtete eine Reihe von Zeichen. Darunter waren drei Tasten. Eine davon hielt das Rad an.",
+      "start": 16.44,
+      "end": 35.8,
+      "duration": 19.36
+    },
+    {
+      "kind": "speech",
+      "text": "Jori las die Zeichen von links: Kreis, Kreis, Stern. Dann wieder Kreis, Kreis. Das letzte Feld war leer. Welches Zeichen gehört ins letzte Feld? A, der Stern? B, die Raute? Oder C, der Kreis?",
+      "start": 35.8,
+      "end": 57.36,
+      "duration": 21.56
+    },
+    {
+      "kind": "pause",
+      "text": "",
+      "start": 57.36,
+      "end": 64.36,
+      "duration": 7.0
+    },
+    {
+      "kind": "speech",
+      "text": "A, der Stern! Nach zwei Kreisen kommt wieder ein Stern. Jori drückte auf die Sterntaste. Das Rad blieb stehen. Der Faden wurde locker, und Flimm hob das Papierboot aus dem Wasser.",
+      "start": 64.36,
+      "end": 79.84,
+      "duration": 15.48
+    },
+    {
+      "kind": "speech",
+      "text": "Auf der Steinbank faltete Jori das Boot auseinander. Darin lag eine winzige silberne Glocke. Sie hatte die Form einer Blüte. Flimm schnupperte daran und stupste sie mit der Nase an.",
+      "start": 79.84,
+      "end": 97.25,
+      "duration": 17.41
+    },
+    {
+      "kind": "speech",
+      "text": "Jori hielt die Glocke kopfüber. Innen war sie ganz leer. Trotzdem klingelte sie leise in ihrer Hand. Der Sternenvogel drehte den Kopf zu einer Tür aus bernsteinfarbenem Glas.",
+      "start": 97.25,
+      "end": 113.11,
+      "duration": 15.86
+    },
+    {
+      "kind": "speech",
+      "text": "Jori ging zwei Schritte auf die Tür zu. Hinter dem Glas glomm ein Farn silbern auf. Dann kam von drinnen noch ein Klingeln. Ihre Glocke stand dabei ganz still. Wer hatte ihr geantwortet?",
+      "start": 113.11,
+      "end": 128.42,
+      "duration": 15.31
+    }
+  ],
+  "duration": 128.42,
+  "provider": "Gemini TTS 3.8",
+  "speaker_id": "Sulafat"
+}
