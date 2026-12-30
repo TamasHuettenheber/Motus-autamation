@@ -1,0 +1,79 @@
+{
+  "series": "Jori & Flimm",
+  "season": "Neustart",
+  "episode_number": 75,
+  "series_version": "relaunch-v2",
+  "title": "Das Rad unter dem Brunnen",
+  "hook": "Das Papierboot ruckte noch einmal. Jori hielt es vorsichtig fest. Der Silberfaden blieb straff. Flimm zeigte auf eine Glasscheibe tief im Brunnenrand. Dahinter drehte sich etwas Goldenes.",
+  "story": "Jori beugte sich tiefer. Wasser fiel auf ein kleines Messingrad. Auf seiner Achse wickelte sich der Silberfaden auf. Neben der Scheibe leuchtete eine Reihe von Zeichen. Darunter waren drei Tasten. Eine davon hielt das Rad an.",
+  "question": "Welches Zeichen gehört ins letzte Feld?",
+  "answer": "A, der Stern!",
+  "after": "A, der Stern! Nach zwei Kreisen kommt wieder ein Stern. Jori drückte auf die Sterntaste. Das Rad blieb stehen. Der Faden wurde locker, und Flimm hob das Papierboot aus dem Wasser. Auf der Steinbank faltete Jori das Boot auseinander. Darin lag eine winzige silberne Glocke. Sie hatte die Form einer Blüte. Flimm schnupperte daran und stupste sie mit der Nase an. Jori hielt die Glocke kopfüber. Innen war sie ganz leer. Trotzdem klingelte sie leise in ihrer Hand. Der Sternenvogel drehte den Kopf zu einer Tür aus bernsteinfarbenem Glas.",
+  "cliff": "Jori ging zwei Schritte auf die Tür zu. Hinter dem Glas glomm ein Farn silbern auf. Dann kam von drinnen noch ein Klingeln. Ihre Glocke stand dabei ganz still. Wer hatte ihr geantwortet?",
+  "narration": "Das Papierboot ruckte noch einmal. Jori hielt es vorsichtig fest. Der Silberfaden blieb straff. Flimm zeigte auf eine Glasscheibe tief im Brunnenrand. Dahinter drehte sich etwas Goldenes. [[SEGMENT]] Jori beugte sich tiefer. Wasser fiel auf ein kleines Messingrad. Auf seiner Achse wickelte sich der Silberfaden auf. Neben der Scheibe leuchtete eine Reihe von Zeichen. Darunter waren drei Tasten. Eine davon hielt das Rad an. [[SEGMENT]] Jori las die Zeichen von links: Kreis, Kreis, Stern. Dann wieder Kreis, Kreis. Das letzte Feld war leer. Welches Zeichen gehört ins letzte Feld? A, der Stern? B, die Raute? Oder C, der Kreis? [[PAUSE:7]] A, der Stern! Nach zwei Kreisen kommt wieder ein Stern. Jori drückte auf die Sterntaste. Das Rad blieb stehen. Der Faden wurde locker, und Flimm hob das Papierboot aus dem Wasser. [[SEGMENT]] Auf der Steinbank faltete Jori das Boot auseinander. Darin lag eine winzige silberne Glocke. Sie hatte die Form einer Blüte. Flimm schnupperte daran und stupste sie mit der Nase an. [[SEGMENT]] Jori hielt die Glocke kopfüber. Innen war sie ganz leer. Trotzdem klingelte sie leise in ihrer Hand. Der Sternenvogel drehte den Kopf zu einer Tür aus bernsteinfarbenem Glas. [[SEGMENT]] Jori ging zwei Schritte auf die Tür zu. Hinter dem Glas glomm ein Farn silbern auf. Dann kam von drinnen noch ein Klingeln. Ihre Glocke stand dabei ganz still. Wer hatte ihr geantwortet?",
+  "narration_tts": "Das Papierboot ruckte noch einmal. Jori hielt es vorsichtig fest. Der Silberfaden blieb straff. Flimm zeigte auf eine Glasscheibe tief im Brunnenrand. Dahinter drehte sich etwas Goldenes. [[SEGMENT]] Jori beugte sich tiefer. Wasser fiel auf ein kleines Messingrad. Auf seiner Achse wickelte sich der Silberfaden auf. Neben der Scheibe leuchtete eine Reihe von Zeichen. Darunter waren drei Tasten. Eine davon hielt das Rad an. [[SEGMENT]] Jori las die Zeichen von links: Kreis, Kreis, Stern. Dann wieder Kreis, Kreis. Das letzte Feld war leer. Welches Zeichen gehört ins letzte Feld? A, der Stern? B, die Raute? Oder C, der Kreis? [[PAUSE:7]] A, der Stern! Nach zwei Kreisen kommt wieder ein Stern. Jori drückte auf die Sterntaste. Das Rad blieb stehen. Der Faden wurde locker, und Flimm hob das Papierboot aus dem Wasser. [[SEGMENT]] Auf der Steinbank faltete Jori das Boot auseinander. Darin lag eine winzige silberne Glocke. Sie hatte die Form einer Blüte. Flimm schnupperte daran und stupste sie mit der Nase an. [[SEGMENT]] Jori hielt die Glocke kopfüber. Innen war sie ganz leer. Trotzdem klingelte sie leise in ihrer Hand. Der Sternenvogel drehte den Kopf zu einer Tür aus bernsteinfarbenem Glas. [[SEGMENT]] Jori ging zwei Schritte auf die Tür zu. Hinter dem Glas glomm ein Farn silbern auf. Dann kam von drinnen noch ein Klingeln. Ihre Glocke stand dabei ganz still. Wer hatte ihr geantwortet?",
+  "previous_cliffhanger": "Plötzlich spannte sich der Faden. Das Boot ruckte vorwärts. Der Faden verschwand in einem dunklen Loch knapp unter Wasser. Jori streckte die Hand aus. Doch das Boot wurde schon wieder gezogen. Was zog es dort hinein?",
+  "previous_regular_episode": 74,
+  "continuity": "Beginnt unmittelbar am Glasbrunnen: Jori hält das vom straffen Silberfaden gezogene Papierboot fest. Flimm entdeckt das Rad und hebt das Boot aus dem Wasser; Jori löst das Muster und hält das Rad an.",
+  "riddle": {
+    "type": "complete_repeating_symbol_triplet",
+    "question": "Welches Zeichen gehört ins letzte Feld?",
+    "answer": "A, der Stern!",
+    "evidence_in_story": "Von links Kreis, Kreis, Stern, Kreis, Kreis, leer. Dieselbe Dreiergruppe beginnt zum zweiten Mal. In das leere Feld gehört daher A, der Stern.",
+    "pause_seconds": 7
+  },
+  "clues": [
+    "Kreis",
+    "Kreis",
+    "Stern",
+    "Kreis",
+    "Kreis",
+    "?"
+  ],
+  "correct": 0,
+  "clue_mode": "visual_three_choices",
+  "voice": {
+    "provider": "Gemini TTS 3.8",
+    "model": "gemini-3.8-flash-lite-tts",
+    "speaker_id": "Sulafat"
+  },
+  "status": "draft_for_preview_qc",
+  "tts_status": "free_tier_sulafat_required",
+  "visuals": [
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-075-v1/scene-01.jpg",
+      "scene": 1,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-075-v1/scene-02.jpg",
+      "scene": 2,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-075-v1/scene-03.jpg",
+      "scene": 3,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-075-v1/scene-04.jpg",
+      "scene": 4,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-075-v1/scene-05.jpg",
+      "scene": 5,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-075-v1/scene-06.jpg",
+      "scene": 6,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-075-v1/scene-07.jpg",
+      "scene": 7,
+      "generated": true
+    }
+  ]
+}
