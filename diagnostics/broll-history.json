@@ -1,12 +1,6 @@
 {
   "uses": [
     {
-      "output_name": "motus-2026-12-07-2200",
-      "clip_id": "journal-7260657",
-      "source": "https://www.pexels.com/video/a-woman-writing-on-a-journal-7260657/",
-      "used_at_utc": "2026-12-06T01:55:35.380902+00:00"
-    },
-    {
       "output_name": "motus-2026-12-07-0700",
       "clip_id": "sunrise-sea-18303443",
       "source": "https://www.pexels.com/video/sunrise-over-the-sea-vertical-video-18303443/",
@@ -599,6 +593,12 @@
       "clip_id": "sunrise-sea-18303443",
       "source": "https://www.pexels.com/video/sunrise-over-the-sea-vertical-video-18303443/",
       "used_at_utc": "2026-12-30T22:58:36.120517+00:00"
+    },
+    {
+      "output_name": "motus-2027-01-01-2200",
+      "clip_id": "night-walk-4121893",
+      "source": "https://www.pexels.com/video/a-person-walking-in-the-street-at-night-4121893/",
+      "used_at_utc": "2026-12-30T22:58:43.071814+00:00"
     }
   ]
 }
