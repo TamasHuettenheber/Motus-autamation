@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-30T14:04:24.948460+00:00",
+  "checked_at_utc": "2026-12-30T20:42:30.698056+00:00",
   "organization": {
     "id": "6ab500dfc949088b0ba1e58f",
     "name": "My organization"
@@ -88,15 +88,15 @@
     {
       "id": "6b3305457cf40506c86405d3",
       "text": "Ein Freund erzählt begeistert von einem Erfolg und du spürst einen Stich Neid. Gratuliere ehrlich und frage, wie er dorthin gekommen ist. Freude und eigener Ehrgeiz schließen sich nicht aus. Was hat dir in so einem Moment geholfen? Kommentiere deine Erfahrung.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Home (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-30T17:30:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-30T17:34:11.068Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7725151447830105383",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-30-1830.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b3305457cf40506c86405d3_video.mp4"
         }
       ]
     },
