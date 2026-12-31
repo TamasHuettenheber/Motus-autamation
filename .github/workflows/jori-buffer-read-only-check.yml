@@ -196,3 +196,5 @@ jobs:
 # E075 Jori queue precheck 2026-12-30.
 
 # E075 Jori read-only post-schedule exact-once check 2026-12-30.
+
+# E076 Jori queue precheck 2026-12-31.
