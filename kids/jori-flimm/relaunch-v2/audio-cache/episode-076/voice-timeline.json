@@ -1,0 +1,63 @@
+{
+  "items": [
+    {
+      "kind": "speech",
+      "text": "Es klingelte noch einmal. Jori hielt ihre kleine Glocke fest. Hinter der bernsteinfarbenen Tür wippte der silberne Farn. An seiner Spitze saß eine helle Perle. Sie tippte gegen das Glas. Daher kam das Klingeln.",
+      "start": 0.0,
+      "end": 17.24,
+      "duration": 17.24
+    },
+    {
+      "kind": "speech",
+      "text": "Flimm strich den Reif von einem Sims neben der Tür. Drei kleine Blätter aus Messing kamen zum Vorschein. Jori entdeckte darüber eine Mulde in Blattform. Links am Rand ragte eine kleine Zacke hinein.",
+      "start": 17.24,
+      "end": 35.15,
+      "duration": 17.91
+    },
+    {
+      "kind": "speech",
+      "text": "A war am Rand glatt. B hatte rechts eine Kerbe. C hatte links eine Kerbe. Die Zacke der Mulde brauchte genau dort Platz. Welches Blatt passt genau in die Mulde? A, B oder C?",
+      "start": 35.15,
+      "end": 53.84,
+      "duration": 18.69
+    },
+    {
+      "kind": "pause",
+      "text": "",
+      "start": 53.84,
+      "end": 60.84,
+      "duration": 7.0
+    },
+    {
+      "kind": "speech",
+      "text": "C, das Blatt mit der Kerbe links! Dort hat die Zacke Platz. Flimm reichte Jori das Blatt. Sie drückte es in die Mulde. Es klickte leise, und die Glastür öffnete sich.",
+      "start": 60.84,
+      "end": 73.98,
+      "duration": 13.14
+    },
+    {
+      "kind": "speech",
+      "text": "Dahinter lag ein runder Garten voller violetter Farne. Der Sternenvogel flog zu einem Weg aus flachen Steinen. Jori und Flimm folgten seinem goldenen Licht. Auf dem Boden schwebte ein bisschen Nebel.",
+      "start": 73.98,
+      "end": 92.38,
+      "duration": 18.4
+    },
+    {
+      "kind": "speech",
+      "text": "Als Jori den Kopf zu Flimm drehte, schimmerte hinter ihr ein Stein golden auf. Sie schaute zurück. Das Licht blieb. Mitten auf dem Stein glühte der Abdruck eines kleinen Fußes.",
+      "start": 92.38,
+      "end": 107.63,
+      "duration": 15.25
+    },
+    {
+      "kind": "speech",
+      "text": "Da hob sich der Stein vom Boden. Darunter war kein Stiel und keine Schnur. Er stieg langsam höher, bis er vor Joris Knie in der Luft stand. Was hielt den Stein dort oben?",
+      "start": 107.63,
+      "end": 123.6,
+      "duration": 15.97
+    }
+  ],
+  "duration": 123.6,
+  "provider": "Gemini TTS 3.8",
+  "speaker_id": "Sulafat"
+}
