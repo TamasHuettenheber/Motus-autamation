@@ -1,28 +1,28 @@
 {
   "series": "Jori & Flimm",
   "branch": "feature/jori-flimm-neustart-folge001",
-  "updated_at": "2026-12-30T08:24:38.184+01:00",
-  "latest_fully_qc_episode": 75,
-  "latest_scheduled_episode": 75,
-  "next_episode_number": 76,
-  "latest_title": "Das Rad unter dem Brunnen",
-  "next_continuity_anchor": "Folge 076 beginnt vor derselben geschlossenen Tür aus bernsteinfarbenem Glas. Hinter ihr glimmt der silberne Farn, und ein zweites Klingeln antwortet Jori, während ihre kleine leere Blütenglocke still in der Hand liegt. Flimm und der Sternenvogel bleiben bei ihr.",
-  "video_path": "published/jori-flimm-2027-01-04-e075-v1.mp4",
+  "updated_at": "2026-12-31T08:26:58.532+01:00",
+  "latest_fully_qc_episode": 76,
+  "latest_scheduled_episode": 76,
+  "next_episode_number": 77,
+  "latest_title": "Das Blatt mit der Kerbe",
+  "next_continuity_anchor": "Folge 077 beginnt im selben violetten Farngarten. Der goldene Stein mit einem kleinen leuchtenden Fußabdruck schwebt vor Joris Knie in der Luft. Jori, Flimm und der Sternenvogel sehen zu; unter dem Stein ist kein Stiel und keine Schnur.",
+  "video_path": "published/jori-flimm-2027-01-05-e076-v1.mp4",
   "buffer": {
-    "post_id": "6b34b195f825697b22a4b313",
+    "post_id": "6b3603ac6fcef7f14c679f86",
     "status": "scheduled",
     "channel": "@jori.flimm",
     "channel_id": "6ad948ea778b240e2f839607",
-    "due_at": "2027-01-04T13:00:00.000Z",
-    "local_time": "2027-01-04T14:00:00+01:00"
+    "due_at": "2027-01-05T13:00:00.000Z",
+    "local_time": "2027-01-05T14:00:00+01:00"
   },
   "evidence": {
-    "queue_precheck_run_id": 52700576942,
-    "preview_run_id": 52701562453,
-    "final_qc_run_id": 52701562453,
-    "release_run_id": 52702455363,
-    "postcheck_run_id": 52702676167,
-    "final_qc_artifact_id": 18220227237
+    "queue_precheck_run_id": 52921484328,
+    "preview_run_id": 52923073392,
+    "final_qc_run_id": 52923073392,
+    "release_run_id": 52923329161,
+    "postcheck_run_id": 52923449010,
+    "final_qc_artifact_id": 18312501924
   },
   "episode_064_holiday_exception": {
     "status": "scheduled_exactly_once",
@@ -139,5 +139,16 @@
     "actual_mp4_visual_spotcheck": true,
     "video_sha256": "33606334fe4954138569a49f9e56cf5103a3aa376a34c7abdc8096b5f9055474",
     "render_commit": "8691bb12d9ad4caff31c209506c8e1d8e64b68f8"
+  },
+  "episode_076_standard": {
+    "status": "scheduled_exactly_once",
+    "duration_seconds": 124,
+    "seven_unique_new_scenes": true,
+    "measured_pause_seconds": 7.000458,
+    "safe_zone": "x=60..540",
+    "sulafat_free_tier": true,
+    "actual_mp4_visual_spotcheck": true,
+    "video_sha256": "0c131eb81b3cf476f418ad7351fc6bc4ef1d84b0b1e008732883d7c43eef130e",
+    "render_commit": "2983fec008cffd06f30ca46a9f8c348b43081561"
   }
 }
