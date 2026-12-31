@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-31T09:15:52.237613+00:00",
+  "checked_at_utc": "2026-12-31T17:49:23.697314+00:00",
   "organization": {
     "id": "6ab500dfc949088b0ba1e58f",
     "name": "My organization"
@@ -88,30 +88,30 @@
     {
       "id": "6b343154929979eff778676e",
       "text": "Ein Mensch in deiner Nähe redet sich selbst ständig klein. Nenne eine konkrete Stärke, die du beobachtet hast. Ehrliche Ermutigung ist mehr als pauschaler Trost. Beschreibe lieber das beobachtete Verhalten als eine allgemeine Eigenschaft, damit dein Gegenüber das Beispiel nachvollziehen kann. Lass dem Menschen Zeit, deine Beobachtung anzunehmen, ohne ihn zu einer sofortigen positiven Selbsteinschätzung zu drängen. Ein konkretes Beispiel macht Mut. Speichere dir diesen Gedanken für einen schwierigen Tag.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Remember (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-31T17:30:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-31T17:33:34.133Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7725522435436563745",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-31-1830.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b343154929979eff778676e_video.mp4"
         }
       ]
     },
     {
       "id": "6b3431168c7ad6599ffa32d4",
       "text": "Ein Kunde beschwert sich laut über eine verspätete Lieferung und dein erster Impuls ist eine schnelle Ausrede. Stoppe diesen Reflex. Wiederhole stattdessen sachlich sein Anliegen und erkläre direkt den nächsten Lösungsschritt. Kommentiere kurz: Welcher Schritt hilft dir bei Kritik am meisten?\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Familiar Roads (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-31T11:00:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-31T11:05:06.389Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7725422303340662055",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2026-12-31-1200.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b3431168c7ad6599ffa32d4_video.mp4"
         }
       ]
     },
