@@ -1,0 +1,76 @@
+{
+  "series": "Jori & Flimm",
+  "season": "Neustart",
+  "episode_number": 76,
+  "series_version": "relaunch-v2",
+  "title": "Das Blatt mit der Kerbe",
+  "hook": "Es klingelte noch einmal. Jori hielt ihre kleine Glocke fest. Hinter der bernsteinfarbenen Tür wippte der silberne Farn. An seiner Spitze saß eine helle Perle. Sie tippte gegen das Glas. Daher kam das Klingeln.",
+  "story": "Flimm strich den Reif von einem Sims neben der Tür. Drei kleine Blätter aus Messing kamen zum Vorschein. Jori entdeckte darüber eine Mulde in Blattform. Links am Rand ragte eine kleine Zacke hinein.",
+  "question": "Welches Blatt passt genau in die Mulde?",
+  "answer": "C, das Blatt mit der Kerbe links!",
+  "after": "C, das Blatt mit der Kerbe links! Dort hat die Zacke Platz. Flimm reichte Jori das Blatt. Sie drückte es in die Mulde. Es klickte leise, und die Glastür öffnete sich. Dahinter lag ein runder Garten voller violetter Farne. Der Sternenvogel flog zu einem Weg aus flachen Steinen. Jori und Flimm folgten seinem goldenen Licht. Auf dem Boden schwebte ein bisschen Nebel. Als Jori den Kopf zu Flimm drehte, schimmerte hinter ihr ein Stein golden auf. Sie schaute zurück. Das Licht blieb. Mitten auf dem Stein glühte der Abdruck eines kleinen Fußes.",
+  "cliff": "Da hob sich der Stein vom Boden. Darunter war kein Stiel und keine Schnur. Er stieg langsam höher, bis er vor Joris Knie in der Luft stand. Was hielt den Stein dort oben?",
+  "narration": "Es klingelte noch einmal. Jori hielt ihre kleine Glocke fest. Hinter der bernsteinfarbenen Tür wippte der silberne Farn. An seiner Spitze saß eine helle Perle. Sie tippte gegen das Glas. Daher kam das Klingeln. [[SEGMENT]] Flimm strich den Reif von einem Sims neben der Tür. Drei kleine Blätter aus Messing kamen zum Vorschein. Jori entdeckte darüber eine Mulde in Blattform. Links am Rand ragte eine kleine Zacke hinein. [[SEGMENT]] A war am Rand glatt. B hatte rechts eine Kerbe. C hatte links eine Kerbe. Die Zacke der Mulde brauchte genau dort Platz. Welches Blatt passt genau in die Mulde? A, B oder C? [[PAUSE:7]] C, das Blatt mit der Kerbe links! Dort hat die Zacke Platz. Flimm reichte Jori das Blatt. Sie drückte es in die Mulde. Es klickte leise, und die Glastür öffnete sich. [[SEGMENT]] Dahinter lag ein runder Garten voller violetter Farne. Der Sternenvogel flog zu einem Weg aus flachen Steinen. Jori und Flimm folgten seinem goldenen Licht. Auf dem Boden schwebte ein bisschen Nebel. [[SEGMENT]] Als Jori den Kopf zu Flimm drehte, schimmerte hinter ihr ein Stein golden auf. Sie schaute zurück. Das Licht blieb. Mitten auf dem Stein glühte der Abdruck eines kleinen Fußes. [[SEGMENT]] Da hob sich der Stein vom Boden. Darunter war kein Stiel und keine Schnur. Er stieg langsam höher, bis er vor Joris Knie in der Luft stand. Was hielt den Stein dort oben?",
+  "narration_tts": "Es klingelte noch einmal. Jori hielt ihre kleine Glocke fest. Hinter der bernsteinfarbenen Tür wippte der silberne Farn. An seiner Spitze saß eine helle Perle. Sie tippte gegen das Glas. Daher kam das Klingeln. [[SEGMENT]] Flimm strich den Reif von einem Sims neben der Tür. Drei kleine Blätter aus Messing kamen zum Vorschein. Jori entdeckte darüber eine Mulde in Blattform. Links am Rand ragte eine kleine Zacke hinein. [[SEGMENT]] A war am Rand glatt. B hatte rechts eine Kerbe. C hatte links eine Kerbe. Die Zacke der Mulde brauchte genau dort Platz. Welches Blatt passt genau in die Mulde? A, B oder C? [[PAUSE:7]] C, das Blatt mit der Kerbe links! Dort hat die Zacke Platz. Flimm reichte Jori das Blatt. Sie drückte es in die Mulde. Es klickte leise, und die Glastür öffnete sich. [[SEGMENT]] Dahinter lag ein runder Garten voller violetter Farne. Der Sternenvogel flog zu einem Weg aus flachen Steinen. Jori und Flimm folgten seinem goldenen Licht. Auf dem Boden schwebte ein bisschen Nebel. [[SEGMENT]] Als Jori den Kopf zu Flimm drehte, schimmerte hinter ihr ein Stein golden auf. Sie schaute zurück. Das Licht blieb. Mitten auf dem Stein glühte der Abdruck eines kleinen Fußes. [[SEGMENT]] Da hob sich der Stein vom Boden. Darunter war kein Stiel und keine Schnur. Er stieg langsam höher, bis er vor Joris Knie in der Luft stand. Was hielt den Stein dort oben?",
+  "previous_cliffhanger": "Jori ging zwei Schritte auf die Tür zu. Hinter dem Glas glomm ein Farn silbern auf. Dann kam von drinnen noch ein Klingeln. Ihre Glocke stand dabei ganz still. Wer hatte ihr geantwortet?",
+  "previous_regular_episode": 75,
+  "continuity": "Beginnt unmittelbar vor derselben bernsteinfarbenen Glastür, die auf die stille Blütenglocke mit einem Klingeln antwortet. Jori findet die Perle am silbernen Farn und erkennt die Mulde. Flimm findet und reicht die Blätter.",
+  "riddle": {
+    "type": "match_leaf_notch_to_inset",
+    "question": "Welches Blatt passt genau in die Mulde?",
+    "answer": "C, das Blatt mit der Kerbe links!",
+    "evidence_in_story": "Die Mulde hat eine Zacke vom linken Rand nach innen. A ist glatt, B hat die Aussparung rechts und nur C hat links Platz für die Zacke. Alle Blätter zeigen mit der Spitze nach oben.",
+    "pause_seconds": 7
+  },
+  "clues": [
+    "A: glatter Rand",
+    "B: Kerbe rechts",
+    "C: Kerbe links"
+  ],
+  "correct": 2,
+  "clue_mode": "visual_three_choices",
+  "voice": {
+    "provider": "Gemini TTS 3.8",
+    "model": "gemini-3.8-flash-lite-tts",
+    "speaker_id": "Sulafat"
+  },
+  "status": "draft_for_preview_qc",
+  "tts_status": "free_tier_sulafat_required",
+  "visuals": [
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-076-v1/scene-01.jpg",
+      "scene": 1,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-076-v1/scene-02.jpg",
+      "scene": 2,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-076-v1/scene-03.jpg",
+      "scene": 3,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-076-v1/scene-04.jpg",
+      "scene": 4,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-076-v1/scene-05.jpg",
+      "scene": 5,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-076-v1/scene-06.jpg",
+      "scene": 6,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-076-v1/scene-07.jpg",
+      "scene": 7,
+      "generated": true
+    }
+  ]
+}
