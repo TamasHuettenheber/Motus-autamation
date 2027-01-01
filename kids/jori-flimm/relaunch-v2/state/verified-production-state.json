@@ -1,28 +1,28 @@
 {
   "series": "Jori & Flimm",
   "branch": "feature/jori-flimm-neustart-folge001",
-  "updated_at": "2026-12-31T08:26:58.532+01:00",
-  "latest_fully_qc_episode": 76,
-  "latest_scheduled_episode": 76,
-  "next_episode_number": 77,
-  "latest_title": "Das Blatt mit der Kerbe",
-  "next_continuity_anchor": "Folge 077 beginnt im selben violetten Farngarten. Der goldene Stein mit einem kleinen leuchtenden Fußabdruck schwebt vor Joris Knie in der Luft. Jori, Flimm und der Sternenvogel sehen zu; unter dem Stein ist kein Stiel und keine Schnur.",
-  "video_path": "published/jori-flimm-2027-01-05-e076-v1.mp4",
+  "updated_at": "2027-01-01T08:27:30.009+01:00",
+  "latest_fully_qc_episode": 77,
+  "latest_scheduled_episode": 77,
+  "next_episode_number": 78,
+  "latest_title": "Der Atem unter den Steinen",
+  "next_continuity_anchor": "Folge 078 beginnt auf der obersten schwebenden Stufe am bernsteinfarbenen Bogen. Der Sternenvogel steht im Lichtschleier mitten im Flügelschlag still, während eine kleine blaue Feder weiter durch den Schleier fällt. Jori und Flimm stehen unter dem Bogen und sehen zu.",
+  "video_path": "published/jori-flimm-2027-01-06-e077-v1.mp4",
   "buffer": {
-    "post_id": "6b3603ac6fcef7f14c679f86",
+    "post_id": "6b3755331ce30ac4b7e513a7",
     "status": "scheduled",
     "channel": "@jori.flimm",
     "channel_id": "6ad948ea778b240e2f839607",
-    "due_at": "2027-01-05T13:00:00.000Z",
-    "local_time": "2027-01-05T14:00:00+01:00"
+    "due_at": "2027-01-06T13:00:00.000Z",
+    "local_time": "2027-01-06T14:00:00+01:00"
   },
   "evidence": {
-    "queue_precheck_run_id": 52921484328,
-    "preview_run_id": 52923073392,
-    "final_qc_run_id": 52923073392,
-    "release_run_id": 52923329161,
-    "postcheck_run_id": 52923449010,
-    "final_qc_artifact_id": 18312501924
+    "queue_precheck_run_id": 53105149311,
+    "preview_run_id": 53106405753,
+    "final_qc_run_id": 53106405753,
+    "release_run_id": 53106656271,
+    "postcheck_run_id": 53106834072,
+    "final_qc_artifact_id": 18388835823
   },
   "episode_064_holiday_exception": {
     "status": "scheduled_exactly_once",
@@ -48,9 +48,11 @@
       "expected_episode_if_daily_contiguous": 71,
       "fulfilled_by_episode": 71,
       "buffer_post_id": "6b2f6c40b240e18b87d5c29e",
-      "publication_status": "scheduled",
+      "publication_status": "published",
       "due_at": "2026-12-31T13:00:00.000Z",
-      "verification_run_id": 51915482175
+      "verification_run_id": 53106834072,
+      "sent_at": "2026-12-31T13:08:26.140Z",
+      "external_link": "https://tiktok.com/@jori.flimm/video/7725454127504903463"
     },
     "source_commit": "469aeac5c3e8ad6c501269ae600ed290f998eefa"
   },
@@ -150,5 +152,16 @@
     "actual_mp4_visual_spotcheck": true,
     "video_sha256": "0c131eb81b3cf476f418ad7351fc6bc4ef1d84b0b1e008732883d7c43eef130e",
     "render_commit": "2983fec008cffd06f30ca46a9f8c348b43081561"
+  },
+  "episode_077_standard": {
+    "status": "scheduled_exactly_once",
+    "duration_seconds": 132.87,
+    "seven_unique_new_scenes": true,
+    "measured_pause_seconds": 7,
+    "safe_zone": "x=60..540",
+    "sulafat_free_tier": true,
+    "actual_mp4_visual_spotcheck": true,
+    "video_sha256": "a12102973746baab2e2368b025fa054664ed601d888eda78d4327326df3549ea",
+    "render_commit": "8048ec8b217a1fa623140fd114fb7f203ec842ef"
   }
 }
