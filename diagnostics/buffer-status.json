@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2027-01-01T15:44:09.651348+00:00",
+  "checked_at_utc": "2027-01-01T22:08:41.668228+00:00",
   "organization": {
     "id": "6ab500dfc949088b0ba1e58f",
     "name": "My organization"
@@ -73,30 +73,30 @@
     {
       "id": "6b358ca5066df54c82c20246",
       "text": "Ein bestimmtes Gespräch von heute beschäftigt dich noch immer, und du findest einfach keine klare Antwort auf deine Fragen. Dieses ständige Grübeln hält dich wach. Erlaube dir stattdessen, die Frage für diese Nacht ganz bewusst offen zu lassen. Manche Erkenntnisse und Lösungen reifen erst dann heran, wenn du dem Verstand eine Pause gönnst und den inneren Druck nimmst. Folge unserem Kanal für tägliche Impulse zu mehr innerer Ruhe.\n\n#motus #innereruhe #mentaleklarheit #alltagspsychologie #selbstentwicklung\n\nMusik: Tanner Helland – Fate (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2027-01-01T21:00:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2027-01-01T21:04:47.088Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7725947898050940193",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2027-01-01-2200.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b358ca5066df54c82c20246_video.mp4"
         }
       ]
     },
     {
       "id": "6b358d0b1ce30ac4b72984bc",
       "text": "Eine nette Einladung erreicht dich, doch du brauchst heute Abend dringend Zeit für dich. Antworte freundlich, aber klar. Echte Nähe bedeutet schliesslich nicht, jederzeit verfügbar zu sein. Teile diesen Gedanken mit jemandem, der heute auch eine Pause braucht.\n\n#motus #alltagspsychologie #selbstentwicklung #mentaleklarheit #mindset\n\nMusik: Tanner Helland – Faith (CC BY 4.0)",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2027-01-01T17:30:00.000Z",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2027-01-01T17:35:32.042Z",
+      "externalLink": "https://tiktok.com/@motus614/video/7725893829324311847",
       "channelId": "6ab5124fea19ca0bded4aa0b",
       "assets": [
         {
           "mimeType": "video/mp4",
-          "source": "https://raw.githubusercontent.com/TamasHuettenheber/Motus-autamation/main/published/motus-2027-01-01-1830.mp4"
+          "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6ab500dfc949088b0ba1e58f/6ab5124fea19ca0bded4aa0b/6b358d0b1ce30ac4b72984bc_video.mp4"
         }
       ]
     },
