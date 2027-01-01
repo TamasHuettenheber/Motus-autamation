@@ -1,0 +1,63 @@
+{
+  "items": [
+    {
+      "kind": "speech",
+      "text": "Der goldene Stein schwebte weiter vor Joris Knie. Unter ihm glänzte ein kleines Gitter. Flimm hielt einen losen Farnzipfel darüber. Sofort flatterte die Spitze nach oben. Aus dem Gitter blies Luft.",
+      "start": 0.0,
+      "end": 17.9,
+      "duration": 17.9
+    },
+    {
+      "kind": "speech",
+      "text": "Jori probierte es mit zwei gleich schweren Kieseln in einer leichten Schale. Die Schale sank. Mit nur einem Kiesel schwebte sie. Neben dem Gitter lag eine Waage. Welcher Stein war leicht genug für die Luft?",
+      "start": 17.9,
+      "end": 35.79,
+      "duration": 17.89
+    },
+    {
+      "kind": "speech",
+      "text": "Die Waage zeigte: Rot war schwerer als zwei Kiesel. Grün war so leicht wie ein Kiesel. Blau war genau so schwer wie zwei. Welcher Stein ist leichter als zwei Kiesel? A, rot? B, grün? Oder C, blau?",
+      "start": 35.79,
+      "end": 57.38,
+      "duration": 21.59
+    },
+    {
+      "kind": "pause",
+      "text": "",
+      "start": 57.38,
+      "end": 64.38,
+      "duration": 7.0
+    },
+    {
+      "kind": "speech",
+      "text": "B, der grüne Stein! Er wog nur so viel wie ein Kiesel. Jori schob den grünen Stein über das freie Gitter. Der Stein hob sich. Flimm drehte am Messingring. Neben ihnen gingen noch mehr Gitter auf.",
+      "start": 64.38,
+      "end": 81.25,
+      "duration": 16.87
+    },
+    {
+      "kind": "speech",
+      "text": "Ein Stein nach dem anderen stieg hoch. Zusammen bildeten sie Stufen zu einem bernsteinfarbenen Bogen. Flimm sprang auf die erste Stufe. Sie hielt. Jori stieg hinter Flimm hinauf.",
+      "start": 81.25,
+      "end": 97.05,
+      "duration": 15.8
+    },
+    {
+      "kind": "speech",
+      "text": "Der Sternenvogel flog zu dem Bogen. Dort hing ein dünner Schleier aus bernsteinfarbenem Licht. Als der Vogel ihn berührte, hielt er mitten im Flügelschlag an. Jori blieb auf der letzten Stufe stehen.",
+      "start": 97.05,
+      "end": 113.45,
+      "duration": 16.4
+    },
+    {
+      "kind": "speech",
+      "text": "Kein Flügel rührte sich. Doch unter dem Sternenvogel löste sich eine kleine blaue Feder. Sie fiel ganz langsam durch den Lichtschleier. Warum konnte die Feder weiterfallen, wenn der Vogel festhing?",
+      "start": 113.45,
+      "end": 132.47,
+      "duration": 19.02
+    }
+  ],
+  "duration": 132.47,
+  "provider": "Gemini TTS 3.8",
+  "speaker_id": "Sulafat"
+}
