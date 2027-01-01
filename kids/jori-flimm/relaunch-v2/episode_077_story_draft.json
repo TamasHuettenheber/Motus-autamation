@@ -1,0 +1,76 @@
+{
+  "series": "Jori & Flimm",
+  "season": "Neustart",
+  "episode_number": 77,
+  "series_version": "relaunch-v2",
+  "title": "Der Atem unter den Steinen",
+  "hook": "Der goldene Stein schwebte weiter vor Joris Knie. Unter ihm glänzte ein kleines Gitter. Flimm hielt einen losen Farnzipfel darüber. Sofort flatterte die Spitze nach oben. Aus dem Gitter blies Luft.",
+  "story": "Jori probierte es mit zwei gleich schweren Kieseln in einer leichten Schale. Die Schale sank. Mit nur einem Kiesel schwebte sie. Neben dem Gitter lag eine Waage. Welcher Stein war leicht genug für die Luft?",
+  "question": "Welcher Stein ist leichter als zwei Kiesel?",
+  "answer": "B, der grüne Stein!",
+  "after": "B, der grüne Stein! Er wog nur so viel wie ein Kiesel. Jori schob den grünen Stein über das freie Gitter. Der Stein hob sich. Flimm drehte am Messingring. Neben ihnen gingen noch mehr Gitter auf. Ein Stein nach dem anderen stieg hoch. Zusammen bildeten sie Stufen zu einem bernsteinfarbenen Bogen. Flimm sprang auf die erste Stufe. Sie hielt. Jori stieg hinter Flimm hinauf. Der Sternenvogel flog zu dem Bogen. Dort hing ein dünner Schleier aus bernsteinfarbenem Licht. Als der Vogel ihn berührte, hielt er mitten im Flügelschlag an. Jori blieb auf der letzten Stufe stehen.",
+  "cliff": "Kein Flügel rührte sich. Doch unter dem Sternenvogel löste sich eine kleine blaue Feder. Sie fiel ganz langsam durch den Lichtschleier. Warum konnte die Feder weiterfallen, wenn der Vogel festhing?",
+  "narration": "Der goldene Stein schwebte weiter vor Joris Knie. Unter ihm glänzte ein kleines Gitter. Flimm hielt einen losen Farnzipfel darüber. Sofort flatterte die Spitze nach oben. Aus dem Gitter blies Luft. [[SEGMENT]] Jori probierte es mit zwei gleich schweren Kieseln in einer leichten Schale. Die Schale sank. Mit nur einem Kiesel schwebte sie. Neben dem Gitter lag eine Waage. Welcher Stein war leicht genug für die Luft? [[SEGMENT]] Die Waage zeigte: Rot war schwerer als zwei Kiesel. Grün war so leicht wie ein Kiesel. Blau war genau so schwer wie zwei. Welcher Stein ist leichter als zwei Kiesel? A, rot? B, grün? Oder C, blau? [[PAUSE:7]] B, der grüne Stein! Er wog nur so viel wie ein Kiesel. Jori schob den grünen Stein über das freie Gitter. Der Stein hob sich. Flimm drehte am Messingring. Neben ihnen gingen noch mehr Gitter auf. [[SEGMENT]] Ein Stein nach dem anderen stieg hoch. Zusammen bildeten sie Stufen zu einem bernsteinfarbenen Bogen. Flimm sprang auf die erste Stufe. Sie hielt. Jori stieg hinter Flimm hinauf. [[SEGMENT]] Der Sternenvogel flog zu dem Bogen. Dort hing ein dünner Schleier aus bernsteinfarbenem Licht. Als der Vogel ihn berührte, hielt er mitten im Flügelschlag an. Jori blieb auf der letzten Stufe stehen. [[SEGMENT]] Kein Flügel rührte sich. Doch unter dem Sternenvogel löste sich eine kleine blaue Feder. Sie fiel ganz langsam durch den Lichtschleier. Warum konnte die Feder weiterfallen, wenn der Vogel festhing?",
+  "narration_tts": "Der goldene Stein schwebte weiter vor Joris Knie. Unter ihm glänzte ein kleines Gitter. Flimm hielt einen losen Farnzipfel darüber. Sofort flatterte die Spitze nach oben. Aus dem Gitter blies Luft. [[SEGMENT]] Jori probierte es mit zwei gleich schweren Kieseln in einer leichten Schale. Die Schale sank. Mit nur einem Kiesel schwebte sie. Neben dem Gitter lag eine Waage. Welcher Stein war leicht genug für die Luft? [[SEGMENT]] Die Waage zeigte: Rot war schwerer als zwei Kiesel. Grün war so leicht wie ein Kiesel. Blau war genau so schwer wie zwei. Welcher Stein ist leichter als zwei Kiesel? A, rot? B, grün? Oder C, blau? [[PAUSE:7]] B, der grüne Stein! Er wog nur so viel wie ein Kiesel. Jori schob den grünen Stein über das freie Gitter. Der Stein hob sich. Flimm drehte am Messingring. Neben ihnen gingen noch mehr Gitter auf. [[SEGMENT]] Ein Stein nach dem anderen stieg hoch. Zusammen bildeten sie Stufen zu einem bernsteinfarbenen Bogen. Flimm sprang auf die erste Stufe. Sie hielt. Jori stieg hinter Flimm hinauf. [[SEGMENT]] Der Sternenvogel flog zu dem Bogen. Dort hing ein dünner Schleier aus bernsteinfarbenem Licht. Als der Vogel ihn berührte, hielt er mitten im Flügelschlag an. Jori blieb auf der letzten Stufe stehen. [[SEGMENT]] Kein Flügel rührte sich. Doch unter dem Sternenvogel löste sich eine kleine blaue Feder. Sie fiel ganz langsam durch den Lichtschleier. Warum konnte die Feder weiterfallen, wenn der Vogel festhing?",
+  "previous_cliffhanger": "Da hob sich der Stein vom Boden. Darunter war kein Stiel und keine Schnur. Er stieg langsam höher, bis er vor Joris Knie in der Luft stand. Was hielt den Stein dort oben?",
+  "previous_regular_episode": 76,
+  "continuity": "Beginnt unmittelbar am schwebenden Stein mit Fußabdruck. Flimm findet den Luftstrom, Jori prüft das Gewicht und der Fund ermöglicht eine schwebende Treppe.",
+  "riddle": {
+    "type": "compare_stone_weights_with_two_pebbles",
+    "question": "Welcher Stein ist leichter als zwei Kiesel?",
+    "answer": "B, der grüne Stein!",
+    "evidence_in_story": "Zwei gleich schwere Kiesel dienen als Referenz. Die Waage zeigt A schwerer als zwei, C genau zwei und B genauso schwer wie ein Kiesel. Nur B liegt unter zwei.",
+    "pause_seconds": 7
+  },
+  "clues": [
+    "A rot: schwerer als zwei",
+    "B grün: wie ein Kiesel",
+    "C blau: so schwer wie zwei"
+  ],
+  "correct": 1,
+  "clue_mode": "visual_three_choices",
+  "voice": {
+    "provider": "Gemini TTS 3.8",
+    "model": "gemini-3.8-flash-lite-tts",
+    "speaker_id": "Sulafat"
+  },
+  "status": "draft_for_preview_qc",
+  "tts_status": "free_tier_sulafat_required",
+  "visuals": [
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-077-v1/scene-01.jpg",
+      "scene": 1,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-077-v1/scene-02.jpg",
+      "scene": 2,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-077-v1/scene-03.jpg",
+      "scene": 3,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-077-v1/scene-04.jpg",
+      "scene": 4,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-077-v1/scene-05.jpg",
+      "scene": 5,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-077-v1/scene-06.jpg",
+      "scene": 6,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-077-v1/scene-07.jpg",
+      "scene": 7,
+      "generated": true
+    }
+  ]
+}
