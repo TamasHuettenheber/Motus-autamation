@@ -1,0 +1,77 @@
+{
+  "series": "Jori & Flimm",
+  "season": "Neustart",
+  "episode_number": 78,
+  "series_version": "relaunch-v2",
+  "title": "Die Feder im Lichtschleier",
+  "hook": "Die blaue Feder fiel noch ein Stück und landete in Joris Hand. Der Sternenvogel hing weiter mitten im Flügelschlag. Jori betrachtete den goldenen Lichtschleier. Warum ließ er die Feder durch?",
+  "story": "Flimm fand zwei gleich große Knöpfe in der Tasche. Einer war blau, einer glänzte golden. Jori ließ beide nacheinander in den Schleier fallen. Der blaue Knopf fiel durch wie die Feder. Der goldene blieb in der Luft hängen.",
+  "question": "Was hält der Lichtschleier fest?",
+  "answer": "B, Dinge, die golden glänzen!",
+  "after": "B, Dinge, die golden glänzen! Jori zog ein graues Tuch aus der Tasche. Flimm hielt eine Ecke fest. Sie spannten das Tuch zwischen den Lichtschleier und den Sternenvogel. Sein Goldglanz verschwand im Schatten. Sofort schlug der Sternenvogel wieder mit den Flügeln. Er flog auf die dunkle Seite des Bogens. Jori ließ das Tuch sinken. Der goldene Knopf hing noch im Schleier. Flimm winkte dem Vogel zu. Hinter dem Bogen wurde der Boden glatt wie ein Spiegel. Flimm tappte voran. Über ihm leuchtete plötzlich eine goldene Spur an der Decke. Neben ihr erschien eine zweite, als wäre jemand kopfüber dort entlanggelaufen.",
+  "cliff": "Jori sah nach oben. Ein dritter Fußabdruck flammte auf. Genau davor zeigte sich der Umriss einer kleinen Tür mitten in der Decke. Der Sternenvogel zog einen Kreis darunter. Wer war dort oben bis zu der Tür gelaufen?",
+  "narration": "Die blaue Feder fiel noch ein Stück und landete in Joris Hand. Der Sternenvogel hing weiter mitten im Flügelschlag. Jori betrachtete den goldenen Lichtschleier. Warum ließ er die Feder durch? [[SEGMENT]] Flimm fand zwei gleich große Knöpfe in der Tasche. Einer war blau, einer glänzte golden. Jori ließ beide nacheinander in den Schleier fallen. Der blaue Knopf fiel durch wie die Feder. Der goldene blieb in der Luft hängen. [[SEGMENT]] Die Feder und der blaue Knopf kamen durch. Der kleine goldene Knopf und der große goldene Vogel blieben hängen. Was hält der Lichtschleier fest? A, nur Federn? B, Dinge, die golden glänzen? Oder C, nur große Dinge? [[PAUSE:7]] B, Dinge, die golden glänzen! Jori zog ein graues Tuch aus der Tasche. Flimm hielt eine Ecke fest. Sie spannten das Tuch zwischen den Lichtschleier und den Sternenvogel. Sein Goldglanz verschwand im Schatten. [[SEGMENT]] Sofort schlug der Sternenvogel wieder mit den Flügeln. Er flog auf die dunkle Seite des Bogens. Jori ließ das Tuch sinken. Der goldene Knopf hing noch im Schleier. Flimm winkte dem Vogel zu. [[SEGMENT]] Hinter dem Bogen wurde der Boden glatt wie ein Spiegel. Flimm tappte voran. Über ihm leuchtete plötzlich eine goldene Spur an der Decke. Neben ihr erschien eine zweite, als wäre jemand kopfüber dort entlanggelaufen. [[SEGMENT]] Jori sah nach oben. Ein dritter Fußabdruck flammte auf. Genau davor zeigte sich der Umriss einer kleinen Tür mitten in der Decke. Der Sternenvogel zog einen Kreis darunter. Wer war dort oben bis zu der Tür gelaufen?",
+  "narration_tts": "Die blaue Feder fiel noch ein Stück und landete in Joris Hand. Der Sternenvogel hing weiter mitten im Flügelschlag. Jori betrachtete den goldenen Lichtschleier. Warum ließ er die Feder durch? [[SEGMENT]] Flimm fand zwei gleich große Knöpfe in der Tasche. Einer war blau, einer glänzte golden. Jori ließ beide nacheinander in den Schleier fallen. Der blaue Knopf fiel durch wie die Feder. Der goldene blieb in der Luft hängen. [[SEGMENT]] Die Feder und der blaue Knopf kamen durch. Der kleine goldene Knopf und der große goldene Vogel blieben hängen. Was hält der Lichtschleier fest? A, nur Federn? B, Dinge, die golden glänzen? Oder C, nur große Dinge? [[PAUSE:7]] B, Dinge, die golden glänzen! Jori zog ein graues Tuch aus der Tasche. Flimm hielt eine Ecke fest. Sie spannten das Tuch zwischen den Lichtschleier und den Sternenvogel. Sein Goldglanz verschwand im Schatten. [[SEGMENT]] Sofort schlug der Sternenvogel wieder mit den Flügeln. Er flog auf die dunkle Seite des Bogens. Jori ließ das Tuch sinken. Der goldene Knopf hing noch im Schleier. Flimm winkte dem Vogel zu. [[SEGMENT]] Hinter dem Bogen wurde der Boden glatt wie ein Spiegel. Flimm tappte voran. Über ihm leuchtete plötzlich eine goldene Spur an der Decke. Neben ihr erschien eine zweite, als wäre jemand kopfüber dort entlanggelaufen. [[SEGMENT]] Jori sah nach oben. Ein dritter Fußabdruck flammte auf. Genau davor zeigte sich der Umriss einer kleinen Tür mitten in der Decke. Der Sternenvogel zog einen Kreis darunter. Wer war dort oben bis zu der Tür gelaufen?",
+  "previous_cliffhanger": "Kein Flügel rührte sich. Doch unter dem Sternenvogel löste sich eine kleine blaue Feder. Sie fiel ganz langsam durch den Lichtschleier. Warum konnte die Feder weiterfallen, wenn der Vogel festhing?",
+  "previous_regular_episode": 77,
+  "continuity": "Beginnt unmittelbar bei der fallenden blauen Feder und dem bewegungslosen Sternenvogel im Lichtschleier. Jori prüft mit zwei gleich großen Knöpfen; Flimm findet die Knöpfe und hält das Tuch.",
+  "riddle": {
+    "type": "infer_shared_property_by_button_experiment",
+    "question": "Was hält der Lichtschleier fest?",
+    "answer": "B, Dinge, die golden glänzen!",
+    "evidence_in_story": "Die blaue Feder und der blaue Knopf kommen durch. Der kleine goldene Knopf und der größere goldene Vogel hängen fest. Nur die Goldfarbe erklärt alle Beobachtungen.",
+    "pause_seconds": 7
+  },
+  "clues": [
+    "Blaue Feder: kommt durch",
+    "Blauer Knopf: kommt durch",
+    "Goldener Knopf: hängt fest",
+    "Goldener Vogel: hängt fest"
+  ],
+  "correct": 1,
+  "clue_mode": "visual_three_choices",
+  "voice": {
+    "provider": "Gemini TTS 3.8",
+    "model": "gemini-3.8-flash-lite-tts",
+    "speaker_id": "Sulafat"
+  },
+  "status": "draft_for_preview_qc",
+  "tts_status": "free_tier_sulafat_required",
+  "visuals": [
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-078-v1/scene-01.jpg",
+      "scene": 1,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-078-v1/scene-02.jpg",
+      "scene": 2,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-078-v1/scene-03.jpg",
+      "scene": 3,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-078-v1/scene-04.jpg",
+      "scene": 4,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-078-v1/scene-05.jpg",
+      "scene": 5,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-078-v1/scene-06.jpg",
+      "scene": 6,
+      "generated": true
+    },
+    {
+      "path": "kids/jori-flimm/relaunch-v2/assets/episode-078-v1/scene-07.jpg",
+      "scene": 7,
+      "generated": true
+    }
+  ]
+}
