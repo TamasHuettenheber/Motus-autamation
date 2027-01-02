@@ -206,3 +206,5 @@ jobs:
 # E077 Jori read-only post-schedule exact-once check 2027-01-01.
 
 # E078 Jori queue precheck 2027-01-02.
+
+# E078 Jori read-only post-schedule exact-once check 2027-01-02.
