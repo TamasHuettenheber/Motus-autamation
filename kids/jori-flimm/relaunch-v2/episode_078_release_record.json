@@ -2,8 +2,8 @@
   "episode_number": 78,
   "episode_type": "standard",
   "title": "Die Feder im Lichtschleier",
-  "status": "READY_FOR_BUFFER",
-  "publication_state": "awaiting_buffer",
+  "status": "SCHEDULED",
+  "publication_state": "planned_not_published",
   "target_due_at": "2027-01-07T14:00:00+01:00",
   "target_channel": "@jori.flimm",
   "approved_for_buffer": true,
@@ -69,5 +69,15 @@
   "tts_model": "gemini-3.8-flash-lite-tts",
   "tts_voice": "Sulafat",
   "tts_new_requests": 7,
-  "tts_request_spacing_seconds": 22
+  "tts_request_spacing_seconds": 22,
+  "buffer_post_id": "6b38a69b5491fab35095334f",
+  "buffer_status": "scheduled",
+  "buffer_channel_id": "6ad948ea778b240e2f839607",
+  "buffer_due_at": "2027-01-07T13:00:00.000Z",
+  "buffer_local_time": "2027-01-07T14:00:00+01:00",
+  "buffer_external_link": null,
+  "buffer_release_run_id": 53265981286,
+  "scheduler_release_commit": "9ecd23b64849c78b600a43ca5ca0ae098511fc33",
+  "buffer_postcheck_run_id": 53266090448,
+  "buffer_postcheck_verified_exactly_once": true
 }

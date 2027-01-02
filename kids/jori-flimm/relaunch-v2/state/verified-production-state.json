@@ -1,28 +1,28 @@
 {
   "series": "Jori & Flimm",
   "branch": "feature/jori-flimm-neustart-folge001",
-  "updated_at": "2027-01-01T08:27:30.009+01:00",
-  "latest_fully_qc_episode": 77,
-  "latest_scheduled_episode": 77,
-  "next_episode_number": 78,
-  "latest_title": "Der Atem unter den Steinen",
-  "next_continuity_anchor": "Folge 078 beginnt auf der obersten schwebenden Stufe am bernsteinfarbenen Bogen. Der Sternenvogel steht im Lichtschleier mitten im Flügelschlag still, während eine kleine blaue Feder weiter durch den Schleier fällt. Jori und Flimm stehen unter dem Bogen und sehen zu.",
-  "video_path": "published/jori-flimm-2027-01-06-e077-v1.mp4",
+  "updated_at": "2027-01-02T08:26:41.509+01:00",
+  "latest_fully_qc_episode": 78,
+  "latest_scheduled_episode": 78,
+  "next_episode_number": 79,
+  "latest_title": "Die Feder im Lichtschleier",
+  "next_continuity_anchor": "Folge 079 beginnt hinter dem bernsteinfarbenen Bogen. Jori und Flimm sehen an der spiegelnden Decke drei kopfüber leuchtende Fußabdrücke vor dem Umriss einer kleinen Tür. Der wieder freie Sternenvogel kreist darunter.",
+  "video_path": "published/jori-flimm-2027-01-07-e078-v1.mp4",
   "buffer": {
-    "post_id": "6b3755331ce30ac4b7e513a7",
+    "post_id": "6b38a69b5491fab35095334f",
     "status": "scheduled",
     "channel": "@jori.flimm",
     "channel_id": "6ad948ea778b240e2f839607",
-    "due_at": "2027-01-06T13:00:00.000Z",
-    "local_time": "2027-01-06T14:00:00+01:00"
+    "due_at": "2027-01-07T13:00:00.000Z",
+    "local_time": "2027-01-07T14:00:00+01:00"
   },
   "evidence": {
-    "queue_precheck_run_id": 53105149311,
-    "preview_run_id": 53106405753,
-    "final_qc_run_id": 53106405753,
-    "release_run_id": 53106656271,
-    "postcheck_run_id": 53106834072,
-    "final_qc_artifact_id": 18388835823
+    "queue_precheck_run_id": 53264859868,
+    "preview_run_id": 53265452533,
+    "final_qc_run_id": 53265452533,
+    "release_run_id": 53265981286,
+    "postcheck_run_id": 53266090448,
+    "final_qc_artifact_id": 18452708032
   },
   "episode_064_holiday_exception": {
     "status": "scheduled_exactly_once",
@@ -163,5 +163,16 @@
     "actual_mp4_visual_spotcheck": true,
     "video_sha256": "a12102973746baab2e2368b025fa054664ed601d888eda78d4327326df3549ea",
     "render_commit": "8048ec8b217a1fa623140fd114fb7f203ec842ef"
+  },
+  "episode_078_standard": {
+    "status": "scheduled_exactly_once",
+    "duration_seconds": 139.78,
+    "seven_unique_new_scenes": true,
+    "measured_pause_seconds": 6.99575,
+    "safe_zone": "x=60..540",
+    "sulafat_free_tier": true,
+    "actual_mp4_visual_spotcheck": true,
+    "video_sha256": "668643729f42f3ef9731a511db646ef8da075b49cd0210e50ec7c8dd6a7e4dd1",
+    "render_commit": "858506953f819a83b6946cc2dc6f459d2144535d"
   }
 }
