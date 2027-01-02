@@ -1,0 +1,63 @@
+{
+  "items": [
+    {
+      "kind": "speech",
+      "text": "Die blaue Feder fiel noch ein Stück und landete in Joris Hand. Der Sternenvogel hing weiter mitten im Flügelschlag. Jori betrachtete den goldenen Lichtschleier. Warum ließ er die Feder durch?",
+      "start": 0.0,
+      "end": 16.95,
+      "duration": 16.95
+    },
+    {
+      "kind": "speech",
+      "text": "Flimm fand zwei gleich große Knöpfe in der Tasche. Einer war blau, einer glänzte golden. Jori ließ beide nacheinander in den Schleier fallen. Der blaue Knopf fiel durch wie die Feder. Der goldene blieb in der Luft hängen.",
+      "start": 16.95,
+      "end": 36.56,
+      "duration": 19.61
+    },
+    {
+      "kind": "speech",
+      "text": "Die Feder und der blaue Knopf kamen durch. Der kleine goldene Knopf und der große goldene Vogel blieben hängen. Was hält der Lichtschleier fest? A, nur Federn? B, Dinge, die golden glänzen? Oder C, nur große Dinge?",
+      "start": 36.56,
+      "end": 56.64,
+      "duration": 20.08
+    },
+    {
+      "kind": "pause",
+      "text": "",
+      "start": 56.64,
+      "end": 63.64,
+      "duration": 7.0
+    },
+    {
+      "kind": "speech",
+      "text": "B, Dinge, die golden glänzen! Jori zog ein graues Tuch aus der Tasche. Flimm hielt eine Ecke fest. Sie spannten das Tuch zwischen den Lichtschleier und den Sternenvogel. Sein Goldglanz verschwand im Schatten.",
+      "start": 63.64,
+      "end": 82.74,
+      "duration": 19.1
+    },
+    {
+      "kind": "speech",
+      "text": "Sofort schlug der Sternenvogel wieder mit den Flügeln. Er flog auf die dunkle Seite des Bogens. Jori ließ das Tuch sinken. Der goldene Knopf hing noch im Schleier. Flimm winkte dem Vogel zu.",
+      "start": 82.74,
+      "end": 99.86,
+      "duration": 17.12
+    },
+    {
+      "kind": "speech",
+      "text": "Hinter dem Bogen wurde der Boden glatt wie ein Spiegel. Flimm tappte voran. Über ihm leuchtete plötzlich eine goldene Spur an der Decke. Neben ihr erschien eine zweite, als wäre jemand kopfüber dort entlanggelaufen.",
+      "start": 99.86,
+      "end": 119.47,
+      "duration": 19.61
+    },
+    {
+      "kind": "speech",
+      "text": "Jori sah nach oben. Ein dritter Fußabdruck flammte auf. Genau davor zeigte sich der Umriss einer kleinen Tür mitten in der Decke. Der Sternenvogel zog einen Kreis darunter. Wer war dort oben bis zu der Tür gelaufen?",
+      "start": 119.47,
+      "end": 139.38,
+      "duration": 19.91
+    }
+  ],
+  "duration": 139.38,
+  "provider": "Gemini TTS 3.8",
+  "speaker_id": "Sulafat"
+}
